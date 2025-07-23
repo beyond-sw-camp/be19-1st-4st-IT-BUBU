@@ -8,8 +8,8 @@
 | 이름   | 역할       | GitHub 프로필                         |
 |--------|------------------|---------------------------------------|
 | 김진호 |       | [pilltong22](https://github.com/pilltong22) |
-| 송형석 |       | *(추가 예정)*                         |
-| 배태용 |       | [HoodRyan](https://github.com/HoodRyan)                       |
+| 송형석 |       | [thdgudtjr0415](https://github.com/thdgudtjr0415) |
+| 배태용 |       | [HoodRyan](https://github.com/HoodRyan) |
 | 김윤지 |      | *(추가 예정)*                         |
 | 허창훈 |       | *(추가 예정)*                         |
 
