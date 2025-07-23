@@ -10,13 +10,8 @@
 | 김진호 |       | [pilltong22](https://github.com/pilltong22) |
 | 송형석 |       | [thdgudtjr0415](https://github.com/thdgudtjr0415) |
 | 배태용 |       | [HoodRyan](https://github.com/HoodRyan) |
-| 김윤지 |      | *(추가 예정)*                         |
+| 김윤지 |      | [yunji458](https://github.com/Yunji458)                       |
 | 허창훈 |       | *(추가 예정)*                         |
-
-## 📌프로젝트 소개
-
-
-## 👥 조원 소개
 
 
 ## 🚀 주요 기능
