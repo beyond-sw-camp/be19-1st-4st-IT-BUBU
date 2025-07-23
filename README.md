@@ -11,7 +11,7 @@
 | 송형석 |       | [thdgudtjr0415](https://github.com/thdgudtjr0415) |
 | 배태용 |       | [HoodRyan](https://github.com/HoodRyan) |
 | 김윤지 |      | [yunji458](https://github.com/Yunji458)                       |
-| 허창훈 |       | *(추가 예정)*                         |
+| 허창훈 |       | [huni2](https://github.com/huni2)  |
 
 
 ## 🚀 주요 기능
