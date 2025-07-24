@@ -37,7 +37,7 @@
       </td>
       <td>
         <a href="https://github.com/thdgudtjr0415" target="_blank">
-          <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fjjalbot.com%2Fjjals%2F8hlg9ax8Vf&psig=AOvVaw07iyRznc-BrPE4bvjyuDfG&ust=1753422952723000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCIDZu9rn1I4DFQAAAAAdAAAAABAL" 
+          <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fjjalbot.com%2Fjjals%2F8hlg9ax8Vf&psig=AOvVaw07iyRznc-BrPE4bvjyuDfG&ust=1753422952723000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCIDZu9rn1I4DFQAAAAAdAAAAABAL](https://r2.jjalbot.com/2023/03/cBoF02SUG1.jpeg" 
             width="100px" alt="송형석 프로필" style="border-radius:50%"/><br/>
           <b>송형석</b>
         </a>
