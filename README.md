@@ -31,7 +31,7 @@
       </td>
       <td>
         <a href="https://github.com/HoodRyan" target="_blank">
-          <img src="@@" width="100px" alt="배태용 프로필" style="border-radius:50%"/><br/>
+          <img src="https://i.namu.wiki/i/ZogbltHyK04eTu2NPNWvK9iX3X3Rge5JmaD5y2WvuZWf_jysIij8FmDEoOUfYOnYTTD-z84nvoTZ8HHlStPwpw.webp" width="100px" alt="배태용 프로필" style="border-radius:50%"/><br/>
           <b>배태용</b>
         </a>
       </td>
