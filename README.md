@@ -24,7 +24,7 @@
         </a>
       </td>
       <td>
-        <a href="https://github.com/Inhwa1003" target="_blank">
+        <a href="https://github.com/pilltong22" target="_blank">
           <img src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA1MDlfODEg%2FMDAxNjIwNDg4NTgwODUx.hjU2s6bLflkLU0IdbkIC4P8QV82sPFcUZFo2RHC1BKMg.wjzdf9woxbYPlqS-hoGefXvN-t2Ld2OaW5ocfDxRBTwg.PNG.hksong4907%2FKakaoTalk_20210509_003923593_21.png&type=ff332_332" width="100px" alt="김진호 프로필" style="border-radius:50%"/><br/>
           <b>김진호</b>
         </a>
