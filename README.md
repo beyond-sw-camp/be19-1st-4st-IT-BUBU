@@ -44,7 +44,7 @@
       </td>
       <td>
         <a href="https://github.com/huni2" target="_blank">
-          <img src="@@" width="100px" alt="허창훈 프로필" style="border-radius:50%"/><br/>
+          <img src="https://mblogthumb-phinf.pstatic.net/MjAyMTA4MjJfMzMg/MDAxNjI5NTYxNTc3NDMw.7riwbpY2GBf3fDkZKRn2ZcQCr175OpO1iGvJjFbIAZ8g.QPUGevGXt5DBFDmgRV7a1_d0jbqlubauJtNCP3t9mHkg.JPEG.chooddingg/IMG_5764.JPG?type=w800" width="100px" alt="허창훈 프로필" style="border-radius:50%"/><br/>
           <b>허창훈</b>
         </a>
       </td>      
