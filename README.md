@@ -19,7 +19,7 @@
     <tr align="center">
       <td>
         <a href="https://github.com/Yunji458" target="_blank">
-          <img src="@@" width="100px" alt="김윤지 프로필" style="border-radius:50%"/><br/>
+          <img src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA2MTBfMjA3%2FMDAxNzE4MDI5OTA1NzI4.RSKA7rjFVY8n4Zi2wUzlakJGgeUKq0zuiF_yhrDebTcg.hRl-TQCTrjwGayAPRsjojqpOjGPEUWvldyx2FJ5NDksg.JPEG%2F1718029903817.jpg&type=sc960_832" width="100px" alt="김윤지 프로필" style="border-radius:50%"/><br/>
           <b>김윤지</b>
         </a>
       </td>
