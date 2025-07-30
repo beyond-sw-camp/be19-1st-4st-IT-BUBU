@@ -1,9 +1,8 @@
-# ✨ 4조_4st IT (포스트잇)
-한화시스템 BEYOND SW 19기 4조_4st IT의 첫 번째 팀 프로젝트입니다.  
-
+## BUBU  : "나의 꿈, 너의 도전, 우리의 BUBU"
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:70%;" />
 ## 📌프로젝트 소개
 
-## BUBU - : "나의 꿈, 너의 도전, 우리의 BUBU"
+
 
 
 **인생에서 꼭 이루고 싶은 소중한 목표들을 담아내는 버킷리스트 플랫폼입니다.**
