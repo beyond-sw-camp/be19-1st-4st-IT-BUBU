@@ -11,28 +11,44 @@
 
 **BUBU**는  ‘하고 싶은 일’을 잊지 않고 기록하고, 함께 도전하며, 그 여정을 나눌 수 있는 버킷리스트 기반 웹 커뮤니티입니다. 
 
+<br>
 
-🎯 **버킷리스트 중심**: 하고 싶은 일을 카테고리별로 정리하고, 기록하고, 달성해보세요.
+🎯 **버킷리스트 중심**: 하고 싶은 일을 카테고리별로 정리하고, 기록하고, 달성해보세요.<br>
 
-👥 **함께 만드는 커뮤니티**: 같이 할 친구들을 모집하거나, 다른 사람의 목표를 보며 영감을 얻고 공감할 수 있어요.
+<br>
 
-📈 **참여 기반 랭킹 시스템**: 활동량, 달성률 등에 따라 랭킹이 부여되어 도전의 재미를 더합니다.
+👥 **함께 만드는 커뮤니티**: 같이 할 친구들을 모집하거나, 다른 사람의 목표를 보며 영감을 얻고 공감할 수 있어요.<br>
 
-💡 **맞춤형 목표 추천**: MBTI나 성향을 바탕으로 나에게 맞는 버킷리스트를 추천받을 수 있어요.
+<br>
 
-📅 **꾸준한 실천을 돕는 기능들**: 마일스톤 설정, 달성 체크, 타임라인 시각화 등으로 실천을 도와줍니다.
+📈 **참여 기반 랭킹 시스템**: 활동량, 달성률 등에 따라 랭킹이 부여되어 도전의 재미를 더합니다.<br>
+
+<br>
+
+💡 **맞춤형 목표 추천**: MBTI나 성향을 바탕으로 나에게 맞는 버킷리스트를 추천받을 수 있어요.<br>
+
+<br>
+
+📅 **꾸준한 실천을 돕는 기능들**: 마일스톤 설정, 달성 체크, 타임라인 시각화 등으로 실천을 도와줍니다.<br>
 
 
 
 
 # 🪣 프로젝트 배경
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%B0%B0%EA%B2%BD%20%EC%82%AC%EC%A7%84.jpg" width="300" />
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%84%A4%EB%AC%B82.jpg" width="300" />
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%B0%B0%EA%B2%BD%20%EC%82%AC%EC%A7%84.jpg" width="300" />
+</div>
 
-## (1) 
+## (1) 버킷리스트의 개인화된 관리에 대한 수요 증가
+- 사람들이 자신만의 목표와 꿈을 정리하고, 체계적으로 관리하길 원하지만 마땅한 플랫폼이 부족함.
 
-## (2)
+## (2) 성향 기반 콘텐츠 추천 트렌드의 확산
 
-## (3)
+- MBTI, 취향 기반 추천이 일상화되면서, 나와 맞는 목표와 사람들을 연결해주는 기능에 대한 수요가 증가.
+
+## (3) 목표 달성 과정을 시각적으로 기록하고 공유하고 싶은 니즈
+- 최근 SNS의 발달으로 사진, 후기, 기록 등 자신의 버킷리스트 도전 과정을 SNS처럼 시각적으로 공유하고 싶어하는 사용자가 많아짐.
 
 ## 😊 조원 소개
 <table style="width:100%;">
@@ -112,16 +128,127 @@
 </table>
 
 
-## 🚀 주요 기능
+## ⭐ 주요 기능
 
 
+### 🎯 버킷리스트 설정 및 관리
+
+<details>
+<summary><b> &nbsp; 함께하는 버킷리스트 </b></summary>
+<div markdown=1>
+
+- 친구와 함께 버킷리스트를 만들어 함께할 수 있습니다.
+- 게시판에서 같이 할 참여자들을 모아 함께할 수 있습니다.
+</div>
+</details>
+
+<details>
+<summary><b> &nbsp; 마일스톤 기능 제공 </b></summary>
+<div markdown=1>
+
+- 일별/월별 달성률 제공
+- 친구와 함께 하는 데일리 버킷리스트 체크 여부 
+  
+</div>
+</details>
+
+<details>
+<summary><b> &nbsp; 버킷리스트 관리 </b></summary>
+<div markdown=1>
+
+- 버킷리스트 추가/수정/삭제
+- 버킷리스트 찜하기/초대하기
+  
+</div>
+</details>
+
+
+### 📰 커뮤니티 기능
+
+<details>
+<summary><b>&nbsp;자신의 성향/취향에 맞는 게시판</b></summary>
+<div markdown=1>
+
+- 이용자의 MBTI / 성향에 맞는 버킷리스트 추천 게시판 제공
+
+</div>
+</details>
+
+<details>
+<summary><b>&nbsp;참여자 모집</b></summary>
+<div markdown=1>
+
+- 참여자 모집을 위한 게시판 기능
+
+</div>
+</details>
+
+
+<details>
+<summary><b> &nbsp; 사진 공유/댓글 </summary>
+<div markdown=1>
+
+ - 게시물 사진 기능 제공으로 더 자세한 정보 게시 가능
+ - 댓글로 의견 공유/친구만들기
+
+</div>
+</details>
+
+### 👤 **마이페이지 및 프로필 관리**
+
+<details>
+<summary><b> &nbsp; 회원 정보 관리 </summary>
+<div markdown=1>
+
+- 회원 정보 조회/수정/탈퇴 기능
+
+</div>
+</details>
+<details>
+<summary><b> &nbsp; 게시글 조회 </summary>
+<div markdown=1>
+
+- 본인이 쓴 게시글 목록 조회 기능
+
+</div>
+</details>
+<details>
+<summary><b> &nbsp; 성향 검사 </summary>
+<div markdown=1>
+
+- 성향 검사(mbti/ 테토,에겐) 결과 조회
+- 성향 검사 재실시
+
+</div>
+</details>
+<details>
+<summary><b> &nbsp; 프로필 관리 </summary>
+<div markdown=1>
+
+- 닉네임, 사진, 한 줄 소개, 등급, 친구구 수 조회
+
+</div>
+</details>
+
+
+
+---
 ## 🛠️ 기술 스택
-
+<img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/intellij-F08705?style=for-the-badge&logo=diagrams.net&logoColor=black" />
 
 ## 📁 프로젝트 구조
 
 
 ## 📊 요구사항 명세서
 
+
+
+# 🔗 UML
+
+## 유스케이스 다이어그램
+
+
+
+<br/>
 
 ## 📑 테이블 정의서
