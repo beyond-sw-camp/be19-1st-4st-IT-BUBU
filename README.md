@@ -258,8 +258,11 @@
 ## 📊 DB 설계
 
 # 논리 ERD
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%82%AC%EC%A7%84.png" style="width:85%;" />
 
 # 물리 ERD
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/ERDCLOUD%EC%A0%84%EC%B2%B4.png" style="width:85%;" />
 
 <br/>
 
