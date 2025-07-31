@@ -160,7 +160,44 @@ CALL RecommendBucketList(4, 21); -- user_no = 4, bucket_id = 21
 SELECT bucket_rec FROM bucketlist WHERE bucket_id = 21;
 
 -- ----------------------------------------------------------
--- 
+-- 버킷리스트를 북마크하기
+DELIMITER //
 
+CREATE PROCEDURE AddBookmark (
+    IN p_user_no INT,
+    IN p_bucket_id INT
+)
+BEGIN
+    -- 변수 선언은 BEGIN 바로 아래에서만 가능
+    DECLARE new_no INT;
 
+    -- 중복 여부 확인
+    IF EXISTS (
+        SELECT 1 FROM BookMark
+        WHERE user_no = p_user_no AND bucket_id = p_bucket_id
+    ) THEN
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '이미 북마크에 추가된 버킷리스트입니다.';
+    ELSE
+        -- 새 bookmark_no 생성 (AUTO_INCREMENT 없이 MAX+1)
+        SELECT IFNULL(MAX(bookmark_no), 0) + 1 INTO new_no FROM BookMark;
+
+        INSERT INTO BookMark (bookmark_no, bucket_id, user_no)
+        VALUES (new_no, p_bucket_id, p_user_no);
+    END IF;
+END //
+
+DELIMITER ;
+
+-- 1. 버킷리스트를 북마크 하기
+CALL AddBookmark(1, 15);  -- 1번 유저가 23번 버킷을 북마크
+
+-- 2. 유저의 북마크 목록 조회
+SELECT 
+       b.user_no
+	  , b.bucket_id
+     , bl.bucket_title
+  FROM 
+    bookmark b JOIN BucketList bl ON b.bucket_id = bl.bucket_id
+ WHERE b.user_no = 1;	-- 1번 유저의 북마크 목록 확인
 
