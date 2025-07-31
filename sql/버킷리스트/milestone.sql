@@ -52,6 +52,28 @@ SELECT *
  where milestone_id = @new_mid;
 
 -- -------------------------------------------------------------- 
+-- MileStone 조회 기능
+DELIMITER //
+
+CREATE PROCEDURE GetMilestone (
+    IN p_milestone_id INT
+)
+BEGIN
+    -- 해당 마일스톤 ID의 정보 조회
+    SELECT *
+    FROM MileStone
+    WHERE milestone_id = p_milestone_id;
+END //
+
+DELIMITER ;
+
+
+-- 1. 마일스톤 조회
+CALL GetMilestone(20);
+ 
+
+
+-- -------------------------------------------------------------- 
 -- MileStone 수정 기능(마일스톤 제목, 내용 수정)
 DELIMITER //
 
@@ -189,8 +211,32 @@ CALL CompleteMilestoneSimple(22);
 SELECT * FROM bucketlist WHERE bucket_id = 21;
 
 -- -------------------------------------------------------------- 
+-- MileStone 삭제 기능
+DELIMITER //
 
+CREATE PROCEDURE DeleteMilestone (
+    IN p_milestone_id INT
+)
+BEGIN
+    -- 삭제 전에 해당 마일스톤이 존재하는지 확인
+    IF EXISTS (SELECT 1 FROM MileStone WHERE milestone_id = p_milestone_id) THEN
 
+        DELETE FROM MileStone
+        WHERE milestone_id = p_milestone_id;
 
+        SELECT CONCAT('마일스톤 ID ', p_milestone_id, ' 이(가) 삭제되었습니다.') AS message;
+
+    ELSE
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '해당 마일스톤 ID가 존재하지 않습니다.';
+    END IF;
+END //
+
+DELIMITER ;
+
+-- 1. 마일스톤 삭제 실행
+CALL DeleteMilestone(22);
+
+-- -----------------------------
 
 
