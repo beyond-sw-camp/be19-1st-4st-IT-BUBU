@@ -108,7 +108,7 @@ CREATE TABLE IF NOT EXISTS ReportContent  (
 ) ENGINE=INNODB COMMENT '신고내용';
 
 CREATE TABLE IF NOT EXISTS Schedule  (
-	 schedule_no 	INT	NOT NULL,
+	 schedule_no 	INT	NOT NULL AUTO_INCREMENT,
 	 schedule_title 	varchar(255)	NOT NULL,
 	 schedule_contents 	TEXT	NOT NULL,
 	 schedule_startdate 	DATETIME	NULL,
