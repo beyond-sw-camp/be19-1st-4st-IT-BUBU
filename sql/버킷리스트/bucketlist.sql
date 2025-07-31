@@ -201,3 +201,48 @@ SELECT
     bookmark b JOIN BucketList bl ON b.bucket_id = bl.bucket_id
  WHERE b.user_no = 1;	-- 1번 유저의 북마크 목록 확인
 
+-- ----------------------------------------------------------
+-- 북마크에 있는 버킷리스트 삭제하기
+
+DELIMITER //
+
+CREATE PROCEDURE DeleteBookmark (
+    IN p_user_no INT,
+    IN p_bucket_id INT
+)
+BEGIN
+    -- 존재 여부 확인
+    IF EXISTS (
+        SELECT 1 FROM BookMark
+        WHERE user_no = p_user_no AND bucket_id = p_bucket_id
+    ) THEN
+        DELETE FROM BookMark
+        WHERE user_no = p_user_no AND bucket_id = p_bucket_id;
+    ELSE
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '해당 북마크가 존재하지 않습니다.';
+    END IF;
+END //
+
+DELIMITER ;
+
+-- 1. 북마크 목록에서 버킷리스트 삭제하기
+CALL DeleteBookmark(1, 20);  -- 1번 유저가 20번 버킷을 북마크에서 제거
+
+-- 2. 북마크 목록에서 버킷리스트 삭제 여부 확인
+SELECT 
+       b.user_no
+	  , b.bucket_id
+     , bl.bucket_title
+  FROM 
+    bookmark b JOIN BucketList bl ON b.bucket_id = bl.bucket_id
+ WHERE b.user_no = 1;	-- 1번 유저의 북마크 목록 확인
+
+
+
+
+
+
+
+
+
