@@ -30,7 +30,7 @@ DROP TABLE IF EXISTS User CASCADE;
 -- 테이블 생성
 CREATE TABLE IF NOT EXISTS User  (
 	 user_no 	INT	NOT NULL AUTO_INCREMENT ,
-	 user_id 	INT	NOT NULL,
+	 user_id 	VARCHAR(255)	NOT NULL,
 	 user_pw 	VARCHAR(255)	NOT NULL,
 	 user_name 	VARCHAR(255)	NOT NULL,
 	 user_gender 	CHAR(1)	NOT NULL,
@@ -52,7 +52,6 @@ CREATE TABLE IF NOT EXISTS Category  (
 
 CREATE TABLE if NOT EXISTS Friend  (
 	 friend_no 	INT	NOT NULL AUTO_INCREMENT,
-	 friend_id 	INT	NOT NULL,
 	 friend_name 	VARCHAR(255)	NOT NULL,
 	 friend_date 	DATETIME	NOT NULL,
 	 user_no 	INT	NOT NULL,
