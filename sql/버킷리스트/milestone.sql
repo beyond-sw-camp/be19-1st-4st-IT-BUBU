@@ -4,28 +4,28 @@
 DELIMITER //
 
 CREATE PROCEDURE CreateMilestone (
-    IN p_title VARCHAR(255),
-    IN p_contents TEXT,
-    IN p_end_date DATETIME,
-    IN p_progress INT,
-    IN p_bucket_id INT,
-    OUT new_milestone_id INT
+       IN p_title VARCHAR(255)
+     , IN p_contents TEXT
+     , IN p_end_date DATETIME
+     , IN p_progress INT
+     , IN p_bucket_id INT
+     , OUT new_milestone_id INT
 )
 BEGIN
     INSERT INTO MileStone (
-        milestone_title,
-        milestone_contents,
-        milestone_date,
-        milestone_end_date,
-        milestone_progress,
-        bucket_id
+          milestone_title
+        , milestone_contents
+        , milestone_date
+        , milestone_end_date
+        , milestone_progress
+        , bucket_id
     ) VALUES (
-        p_title,
-        p_contents,
-        NOW(),              -- 생성 시간은 현재 시간
-        p_end_date,			 -- 종료 시간은 default 0 
-        IFNULL(p_progress, 0), -- 기본값 0
-        p_bucket_id
+          p_title
+        , p_contents
+        , NOW()                  -- 생성 시간은 현재 시간
+        , p_end_date			      -- 종료 시간은 default 0 
+        , IFNULL(p_progress, 0)  -- 기본값 0
+        , p_bucket_id
     );
 
     SET new_milestone_id = LAST_INSERT_ID(); -- 생성된 milestone_id 반환
@@ -38,12 +38,12 @@ SET @new_mid = 0;
 
 -- 마일스톤 생성 호출
 CALL CreateMilestone(
-    '마일스톤에 데이터 넣기4',
-    '마일스톤 내용입니다4',
-    NULL,
-    NULL,
-    21,        -- bucket_id
-    @new_mid
+    '마일스톤에 데이터 넣기4'
+  , '마일스톤 내용입니다4'
+  , NULL
+  , NULL
+  , 21        -- bucket_id
+  , @new_mid
 );
 
 -- 결과 확인
@@ -78,18 +78,18 @@ CALL GetMilestone(20);
 DELIMITER //
 
 CREATE PROCEDURE UpdateMilestone (
-    IN p_milestone_id INT,
-    IN p_title VARCHAR(255),
-    IN p_contents TEXT
+       IN p_milestone_id INT
+     , IN p_title VARCHAR(255)
+     , IN p_contents TEXT
 )
 BEGIN
     -- 제목과 내용만 수정
     UPDATE MileStone
     SET
-        milestone_title = p_title,
-        milestone_contents = p_contents
+          milestone_title = p_title
+        , milestone_contents = p_contents
     WHERE
-        milestone_id = p_milestone_id;
+          milestone_id = p_milestone_id;
 
     -- 수정된 마일스톤 확인
     SELECT * FROM MileStone WHERE milestone_id = p_milestone_id;
@@ -99,9 +99,9 @@ DELIMITER ;
 
 -- 1. 마일스톤 제목,내용 수정하기
 CALL UpdateMilestone(
-    22,                        -- 수정할 milestone_id
-    '마일스톤 제목 수정하기',
-    '수정된 내용입니다.'
+       22                        -- 수정할 milestone_id
+     , '마일스톤 제목 수정하기'
+     , '수정된 내용입니다.'
 );
 
 -- 2. 수정된 제목과 내용 확인
@@ -113,8 +113,8 @@ SELECT * FROM milestone WHERE milestone_id = 22;
 DELIMITER //
 
 CREATE PROCEDURE UpdateMilestoneProgress (
-    IN p_milestone_id INT,
-    IN p_new_progress INT
+       IN p_milestone_id INT
+     , IN p_new_progress INT
 )
 BEGIN
     DECLARE v_current_progress INT DEFAULT NULL;
@@ -122,8 +122,12 @@ BEGIN
     DECLARE v_error_message VARCHAR(255);
 
     -- 1. milestone_id 유효성 체크 및 현재 진행률, 버킷ID 가져오기
-    SELECT milestone_progress, bucket_id
-    INTO v_current_progress, v_bucket_id
+    SELECT 
+	       milestone_progress
+		  , bucket_id
+    INTO 
+	       v_current_progress
+		  , v_bucket_id
     FROM MileStone
     WHERE milestone_id = p_milestone_id;
 
@@ -147,8 +151,8 @@ BEGIN
         -- 5. 마일스톤 업데이트
         UPDATE MileStone
         SET 
-            milestone_progress = p_new_progress,
-            milestone_end_date = IF(p_new_progress = 100, NOW(), milestone_end_date)
+             milestone_progress = p_new_progress
+           , milestone_end_date = IF(p_new_progress = 100, NOW(), milestone_end_date)
         WHERE milestone_id = p_milestone_id;
 
         -- 6. 버킷리스트도 함께 업데이트
