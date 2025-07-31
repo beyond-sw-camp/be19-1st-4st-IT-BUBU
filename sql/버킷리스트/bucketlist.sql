@@ -67,7 +67,7 @@ CALL CreateBucketList(
 
 -- -----------------------------------------------------------------
 -- 버킷리스트 수정 기능(제목,내용)
-DELIMITER $$
+DELIMITER //
 
 CREATE PROCEDURE UpdateBucketList (
     IN p_bucket_id INT,
@@ -82,7 +82,7 @@ BEGIN
         bucket_createdAt = NOW()
     WHERE
         bucket_id = p_bucket_id;
-END $$
+END //
 
 DELIMITER ;
 
@@ -116,5 +116,51 @@ CALL DeleteBucketList(3);	-- 삭제할 bucket_id
 
 -- 2. 버킷리스트 삭제 여부 조회
 SELECT * FROM BucketList WHERE bucket_id = 3;
+
+-- ----------------------------------------------------------
+-- 버킷리스트 추천 기능 (한 사람이 여러번 추천은 할 수 없음)
+
+DELIMITER //
+
+CREATE PROCEDURE RecommendBucketList (
+    IN p_user_no INT,
+    IN p_bucket_id INT
+)
+BEGIN
+    -- 이미 추천했는지 확인
+    IF EXISTS (
+        SELECT 1
+        FROM Recommend
+        WHERE user_no = p_user_no AND bucket_id = p_bucket_id
+    ) THEN
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '이미 이 버킷리스트를 추천했습니다.';
+    ELSE
+        -- 추천 기록 INSERT
+        INSERT INTO Recommend (user_no, bucket_id)
+        VALUES (p_user_no, p_bucket_id);
+
+        -- 버킷리스트 추천 수 증가
+        UPDATE BucketList
+        SET bucket_rec = IFNULL(bucket_rec, 0) + 1
+        WHERE bucket_id = p_bucket_id;
+
+        -- 추천 결과 확인
+        SELECT CONCAT('추천 완료: bucket_id = ', p_bucket_id) AS message;
+    END IF;
+END //
+
+DELIMITER ;
+
+
+-- 1. 버킷리스트 추천 누르기
+CALL RecommendBucketList(4, 21); -- user_no = 4, bucket_id = 21
+
+-- 2. 추천수 증가 확인
+SELECT bucket_rec FROM bucketlist WHERE bucket_id = 21;
+
+-- ----------------------------------------------------------
+-- 
+
 
 
