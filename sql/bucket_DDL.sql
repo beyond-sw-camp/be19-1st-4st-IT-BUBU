@@ -112,30 +112,6 @@ CREATE TABLE IF NOT EXISTS Participant  (
 	 CONSTRAINT  FK_PARTICIPANT_USER FOREIGN KEY (user_no) REFERENCES User(user_no)
 ) ENGINE=INNODB comment '신청및참여자';
 
-CREATE TABLE IF NOT EXISTS Participant  (
-	 join_no 	INT	NOT NULL,
-	 join_name 	VARCHAR(255)	NULL,
-	 join_limit 	INT	NULL,
-	 join_period 	DATETIME	NULL,
-	 join_title 	varchar(255)	NULL,
-	 join_contents 	TEXT	NULL,
-	 join_confirmedYN 	CHAR(1)	NULL,
-	 bucket_id 	INT	NOT NULL,
-	 friend_no 	INT	NOT NULL,
-	 user_no 	INT	NOT NULL,
-	 CONSTRAINT  PK_PARTICIPANT  PRIMARY KEY (join_no)
-) ENGINE=INNODB COMMENT '신청및참여자';
-
-CREATE TABLE IF NOT EXISTS MileStone  (
-	 milestone_id 	INT	NOT NULL,
-	 milestone_title 	varchar(255)	NOT NULL,
-	 milestone_contents 	TEXT	NOT NULL,
-	 milestone_date 	DATETIME	NULL,
-	 milestone_progress 	INT	NULL,
-	 bucket_id 	INT	NOT NULL,
-	 CONSTRAINT  PK_MILESTONE  PRIMARY KEY (milestone_id)
-) ENGINE=INNODB comment '마일스톤';
-
 CREATE TABLE IF NOT EXISTS Comment  (
 	 comment_id 	INT	NOT NULL,
 	 board_no 	INT	NOT NULL,
@@ -210,16 +186,6 @@ CREATE TABLE IF NOT EXISTS TimeLine  (
 	 CONSTRAINT  PK_TIMELINE  PRIMARY KEY (time_id),
 	 CONSTRAINT FK_TimeLine_Schedule FOREIGN KEY (schedule_no) REFERENCES Schedule(schedule_no)
 ) ENGINE=INNODB comment '타임라인';
-
-CREATE TABLE IF NOT EXISTS BucketListComment  (
-	 bcomment_id 	INT	NOT NULL,
-	 bucket_comment 	TEXT	NOT NULL,
-	 bcomment_date 	DATETIME	NOT NULL,
-	 bucket_id 	INT	NOT NULL,
-	 join_no 	INT	NOT NULL,
-	 user_no 	INT	NOT NULL,
-	 CONSTRAINT  PK_BUCKETLISTCOMMENT  PRIMARY KEY (bcomment_id)
-) ENGINE=INNODB COMMENT '버킷리스트댓글';
 
 CREATE TABLE IF NOT EXISTS MileStone  (
     milestone_id    INT   NOT NULL,
