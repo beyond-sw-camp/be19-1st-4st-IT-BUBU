@@ -1,1 +1,6 @@
-회원
+CREATE TABLE 회원 (
+    회원ID INT PRIMARY KEY,
+    이름 VARCHAR(50),
+    이메일 VARCHAR(100) UNIQUE,
+    가입일 DATE DEFAULT CURRENT_DATE
+);
