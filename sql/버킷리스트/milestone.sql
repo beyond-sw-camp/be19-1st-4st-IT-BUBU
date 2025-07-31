@@ -1,8 +1,4 @@
 -- MileStone Query
-
-SELECT * 
-  FROM milestone;
-
 -- -------------------------------------------------------------- 
 -- MileStone 생성 기능
 DELIMITER //
@@ -46,7 +42,7 @@ CALL CreateMilestone(
     '마일스톤 내용입니다4',
     NULL,
     NULL,
-    23,        -- bucket_id
+    21,        -- bucket_id
     @new_mid
 );
 
@@ -56,5 +52,145 @@ SELECT *
  where milestone_id = @new_mid;
 
 -- -------------------------------------------------------------- 
+-- MileStone 수정 기능(마일스톤 제목, 내용 수정)
+DELIMITER //
+
+CREATE PROCEDURE UpdateMilestone (
+    IN p_milestone_id INT,
+    IN p_title VARCHAR(255),
+    IN p_contents TEXT
+)
+BEGIN
+    -- 제목과 내용만 수정
+    UPDATE MileStone
+    SET
+        milestone_title = p_title,
+        milestone_contents = p_contents
+    WHERE
+        milestone_id = p_milestone_id;
+
+    -- 수정된 마일스톤 확인
+    SELECT * FROM MileStone WHERE milestone_id = p_milestone_id;
+END //
+
+DELIMITER ;
+
+-- 1. 마일스톤 제목,내용 수정하기
+CALL UpdateMilestone(
+    22,                        -- 수정할 milestone_id
+    '마일스톤 제목 수정하기',
+    '수정된 내용입니다.'
+);
+
+-- 2. 수정된 제목과 내용 확인
+SELECT * FROM milestone WHERE milestone_id = 22;
+
+
+-- -------------------------------------------------------------
+-- MileStone 진행률 변경(기존보다 낮게 불가능, 0~100 사이의 값만 가능)
+DELIMITER //
+
+CREATE PROCEDURE UpdateMilestoneProgress (
+    IN p_milestone_id INT,
+    IN p_new_progress INT
+)
+BEGIN
+    DECLARE v_current_progress INT DEFAULT NULL;
+    DECLARE v_bucket_id INT;
+    DECLARE v_error_message VARCHAR(255);
+
+    -- 1. milestone_id 유효성 체크 및 현재 진행률, 버킷ID 가져오기
+    SELECT milestone_progress, bucket_id
+    INTO v_current_progress, v_bucket_id
+    FROM MileStone
+    WHERE milestone_id = p_milestone_id;
+
+    -- 2. milestone_id 존재하지 않으면 에러
+    IF v_current_progress IS NULL THEN
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '해당 milestone_id가 존재하지 않습니다.';
+
+    -- 3. 진행률 범위 확인
+    ELSEIF p_new_progress < 0 OR p_new_progress > 100 THEN
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '진행률은 0에서 100 사이의 값이어야 합니다.';
+
+    -- 4. 기존보다 낮은 값이면 에러
+    ELSEIF p_new_progress < v_current_progress THEN
+        SET v_error_message = CONCAT('진행률은 기존보다 낮을 수 없습니다. 현재 진행률: ', CAST(v_current_progress AS CHAR));
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = v_error_message;
+
+    ELSE
+        -- 5. 마일스톤 업데이트
+        UPDATE MileStone
+        SET 
+            milestone_progress = p_new_progress,
+            milestone_end_date = IF(p_new_progress = 100, NOW(), milestone_end_date)
+        WHERE milestone_id = p_milestone_id;
+
+        -- 6. 버킷리스트도 함께 업데이트
+        UPDATE BucketList
+        SET bucket_milestoneRate = p_new_progress
+        WHERE bucket_id = v_bucket_id;
+
+        -- 7. 결과 반환
+        SELECT * FROM MileStone WHERE milestone_id = p_milestone_id;
+    END IF;
+END //
+
+DELIMITER ;
+
+
+-- 1. MileStone의 진행률 변경
+CALL UpdateMilestoneProgress(17, 100);  -- milestone_id=17 → 100%로 진행률 수정
+
+-- 2. 버킷리스트의 MileStone 진행률 변경 확인
+SELECT * FROM bucketlist WHERE bucket_id = 6;
+
+-- -------------------------------------------------------------- 
+-- MileStone 완료 기능(종료일, 진행도 100)
+DELIMITER //
+
+CREATE PROCEDURE CompleteMilestoneSimple (
+    IN p_milestone_id INT
+)
+BEGIN
+    DECLARE v_bucket_id INT;
+
+    -- 1. MileStone 종료 처리 및 bucket_id 가져오기
+    SELECT bucket_id INTO v_bucket_id
+    FROM MileStone
+    WHERE milestone_id = p_milestone_id;
+
+    -- 2. MileStone 종료 처리
+    UPDATE MileStone
+    SET 
+        milestone_end_date = NOW(),
+        milestone_progress = 100
+    WHERE
+        milestone_id = p_milestone_id;
+
+    -- 3. 버킷리스트에 진행률 반영
+    UPDATE BucketList
+    SET bucket_milestoneRate = 100
+    WHERE bucket_id = v_bucket_id;
+
+    -- 4. 결과 확인
+    SELECT * FROM MileStone WHERE milestone_id = p_milestone_id;
+END //
+
+DELIMITER ;
+
+-- 1. MileStone 완료 처리
+CALL CompleteMilestoneSimple(22); 
+
+-- 2. 버킷리스트의 마일스톤 진행률이 100인지 확인
+SELECT * FROM bucketlist WHERE bucket_id = 21;
+
+-- -------------------------------------------------------------- 
+
+
+
 
 

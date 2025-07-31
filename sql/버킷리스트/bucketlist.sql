@@ -1,3 +1,5 @@
+-- BucketList Query
+-- -----------------------------------------------------------------
 -- 버킷리스트 조회 기능
 -- 조회 시 bucket_views 버킷리스트 조회수 1씩증가
 
@@ -5,14 +7,15 @@ START TRANSACTION;
 
 UPDATE BucketList
 SET bucket_views = IFNULL(bucket_views, 0) + 1
-WHERE bucket_id = 23;
+WHERE bucket_id = 21;
 
 SELECT * 
   FROM BucketList
-WHERE bucket_id = 23;
+WHERE bucket_id = 21;
 
 COMMIT;
 
+-- -----------------------------------------------------------------
 -- 버킷리스트 생성 기능
 DELIMITER //
 
@@ -23,9 +26,14 @@ CREATE PROCEDURE CreateBucketList (
     IN p_views INT,
     IN p_participants INT,
     IN p_milestoneRate INT,
-    IN p_rec INT
+    IN p_rec INT,
+    OUT new_bucket_id INT
 )
 BEGIN
+    -- 기본값 처리 (필요 시 NULL → 0 설정 가능)
+    SET p_views = IFNULL(p_views, 0);
+
+    -- INSERT 실행
     INSERT INTO BucketList (
         bucket_title, bucket_contents, bucket_createdAt,
         bucket_views, bucket_participants, bucket_milestoneRate, bucket_rec, user_no
@@ -33,25 +41,31 @@ BEGIN
         p_title, p_contents, NOW(),
         p_views, p_participants, p_milestoneRate, p_rec, p_user_no
     );
-END //
 
+    -- 생성된 PK 반환
+    SET new_bucket_id = LAST_INSERT_ID();
+
+    -- 해당 레코드 전체 반환
+    SELECT * FROM BucketList WHERE bucket_id = new_bucket_id;
+END //
 DELIMITER ;
 
+-- OUT 파라미터 받을 변수 선언
+SET @new_id = 0;
+
+-- 프로시저 호출
 CALL CreateBucketList(
     '전국 맛집 투어',
     '8도의 맛집 탐방하고 작성한 내용',
-    1,          -- user_no
-    NULL,          -- bucket_views
-    NULL,       -- participants
-    NULL,       -- milestoneRate
-    NULL        -- rec
+    1,         -- user_no
+    NULL,      -- bucket_views (자동으로 0 처리됨)
+    NULL,      -- participants
+    NULL,      -- milestoneRate
+    NULL,      -- rec
+    @new_id    -- 생성된 bucket_id 반환
 );
 
--- SELECT *
---   FROM bucketlist
---  WHERE bucket_title = '전국 맛집 투어'; 
-
-
+-- -----------------------------------------------------------------
 -- 버킷리스트 수정 기능(제목,내용)
 DELIMITER $$
 
@@ -72,17 +86,18 @@ END $$
 
 DELIMITER ;
 
+-- 1. 버킷리스트 수정 실행
 CALL UpdateBucketList(
-    23, -- 수정할 bucket_id 
+    21, -- 수정할 bucket_id 
     '버킷 제목 수정',
     '내용도 수정!'
 );
 
--- SELECT * 
---   FROM BucketList
--- WHERE bucket_id = 23;
+-- 2. 수정된 버킷리스트 전체 정보 확인
+SELECT * FROM BucketList WHERE bucket_id = 21;
 
 
+-- ----------------------------------------------------------
 -- 버킷리스트 삭제 기능  
 DELIMITER //
 
@@ -96,10 +111,10 @@ END //
 
 DELIMITER ;
 
-CALL DeleteBucketList(23);	-- 삭제할 bucket_id 
+-- 1. 버킷리스트 삭제 실행 (bucket_id로 삭제)
+CALL DeleteBucketList(3);	-- 삭제할 bucket_id 
 
--- SELECT * 
---   FROM BucketList
--- WHERE bucket_id = 23;
+-- 2. 버킷리스트 삭제 여부 조회
+SELECT * FROM BucketList WHERE bucket_id = 3;
 
 
