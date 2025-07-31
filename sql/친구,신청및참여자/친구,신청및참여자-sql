@@ -1,1 +1,30 @@
-0000000000000000000000000000000000000000 7ecdff7dd8eab9edf7fefc7f3ccfc5538bb75976 김진호 <rlawlsgh6@naver.com> 1753867726 +0900	branch: Created from HEAD
+CREATE TABLE  Friend  (
+	 friend_no 	INT	NOT NULL,
+	 friend_id 	INT	NOT NULL,
+	 friend_name 	VARCHAR(255)	NOT NULL,
+	 friend_shared 	VARCHAR(255)	NOT NULL,
+	 friend_date 	DATETIME	NOT NULL,
+	 user_no 	INT	NOT NULL,
+	 CONSTRAINT  PK_FRIEND  PRIMARY KEY (friend_no),
+	 CONSTRAINT  FK_FRIEND_USER  FOREIGN KEY (user_no) REFERENCES User(user_no)
+) ENGINE=INNODB COMMENT '친구';
+
+
+
+
+CREATE TABLE  Participant  (
+	 join_no 	INT	NOT NULL,
+	 join_name 	VARCHAR(255)	NULL,
+	 join_limit 	INT	NULL,
+	 join_period 	DATETIME	NULL,
+	 join_title 	varchar(255)	NULL,
+	 join_contents 	TEXT	NULL,
+	 join_confirmedYN 	CHAR(1)	NULL,
+	 bucket_id 	INT	NOT NULL,
+	 friend_no 	INT	NOT NULL,
+	 user_no 	INT	NOT NULL,
+	 CONSTRAINT  PK_PARTICIPANT  PRIMARY KEY (join_no),
+	 CONSTRAINT  FK_PARTICIPANT_BUCKET FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id),
+	 CONSTRAINT  FK_PARTICIPANT_FRIEND FOREIGN KEY (friend_id) REFERENCES Friend(friend_no),
+	 CONSTRAINT  FK_PARTICIPANT_USER FOREIGN KEY (user_id) REFERENCES User(user_no)
+) ENGINE=INNODB COMMENT '신청및참여자';
