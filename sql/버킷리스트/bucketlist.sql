@@ -238,11 +238,149 @@ SELECT
     bookmark b JOIN BucketList bl ON b.bucket_id = bl.bucket_id
  WHERE b.user_no = 1;	-- 1번 유저의 북마크 목록 확인
 
+-- ----------------------------------------------------------
+-- 버킷리스트에 댓글 달기
+
+
+DELIMITER //
+
+CREATE PROCEDURE AddBucketListComment (
+    IN p_bucket_comment TEXT,
+    IN p_bucket_id INT,
+    IN p_user_no INT,
+    IN p_join_no INT
+)
+BEGIN
+    DECLARE v_valid_participant INT DEFAULT 0;
+
+    -- 해당 join_no가 bucket_id에 속하고, 승인된 참여자(join_confirmedYN = 'Y')인지 확인
+    SELECT COUNT(*)
+    INTO v_valid_participant
+    FROM Participant
+    WHERE join_no = p_join_no
+      AND bucket_id = p_bucket_id
+      AND join_confirmedYN = 'Y';
+
+    -- 조건 미충족 시 에러 발생
+    IF v_valid_participant = 0 THEN
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = '댓글을 달 수 있는 유효한 참여자가 아닙니다. (승인된 참여자만 가능)';
+    ELSE
+        -- 댓글 삽입 (bcomment_id는 AUTO_INCREMENT, bcomment_date는 NOW() 기본값 사용)
+        INSERT INTO BucketListComment (
+            bucket_comment, bucket_id, join_no, user_no
+        )
+        VALUES (
+            p_bucket_comment, p_bucket_id, p_join_no, p_user_no
+        );
+
+        -- 마지막으로 삽입된 댓글 확인
+        SELECT *
+        FROM BucketListComment
+        WHERE bcomment_id = LAST_INSERT_ID();
+    END IF;
+END //
+
+DELIMITER ;
+
+-- 1) 권한 없는 사람이 댓글 달 때
+CALL AddBucketListComment(
+    '여기 진짜 가보고 싶어요!',
+    19,   -- bucket_id
+    1,    -- user_no
+    3     -- join_no (참여자 join_no)
+);
+
+-- 2) 권한이 있는 사람이 댓글 달기
+CALL AddBucketListComment(
+    '여기 진짜 가보고 싶어요!3333',
+    19,   -- bucket_id
+    1,    -- user_no
+    19     -- join_no (참여자 join_no)
+);
+
+-- 3) 작성한 댓글 목록 확인
+SELECT * FROM BucketListComment WHERE bucket_id = 19;
 
 
 
+-- ----------------------------------------------------------
+-- 버킷리스트 작성한 댓글 수정(댓글을 작성한 사람만 수정 가능)
+DELIMITER //
 
+CREATE PROCEDURE UpdateBucketListComment (
+    IN p_bcomment_id INT,
+    IN p_user_no INT,
+    IN p_new_comment TEXT
+)
+BEGIN
+    -- 본인 댓글인지 확인
+    IF EXISTS (
+        SELECT 1
+        FROM BucketListComment
+        WHERE bcomment_id = p_bcomment_id AND user_no = p_user_no
+    ) THEN
+        UPDATE BucketListComment
+        SET bucket_comment = p_new_comment,
+            bcomment_date = NOW()
+        WHERE bcomment_id = p_bcomment_id;
+        
+        SELECT '댓글이 성공적으로 수정되었습니다.' AS message;
+    ELSE
+        SELECT '오류: 본인이 작성한 댓글만 수정할 수 있습니다.' AS error;
+    END IF;
+END //
 
+DELIMITER ;
 
+-- 1) 댓글 수정
+CALL UpdateBucketListComment(7, 1, '수정된 댓글 내용입니다');
 
+-- 2) 수정된 댓글 확인하기
+SELECT * FROM BucketListComment WHERE bucket_id = 19;
+
+-- -----------------------------------------------------------
+-- 버킷리스트에 작성한 댓글 삭제(댓글 작성한 사람만 삭제 가능) 
+DELIMITER //
+
+CREATE PROCEDURE DeleteBucketListComment (
+    IN p_bcomment_id INT,
+    IN p_user_no INT
+)
+BEGIN
+    -- 댓글 존재 여부 확인
+    IF NOT EXISTS (
+        SELECT 1
+        FROM BucketListComment
+        WHERE bcomment_id = p_bcomment_id
+    ) THEN
+        SELECT '오류: 해당 댓글이 존재하지 않습니다.' AS error;
+
+    -- 작성자 본인인지 확인
+    ELSEIF NOT EXISTS (
+        SELECT 1
+        FROM BucketListComment
+        WHERE bcomment_id = p_bcomment_id AND user_no = p_user_no
+    ) THEN
+        SELECT '오류: 본인이 작성한 댓글만 삭제할 수 있습니다.' AS error;
+
+    -- 삭제 실행
+    ELSE
+        DELETE FROM BucketListComment
+        WHERE bcomment_id = p_bcomment_id;
+
+        SELECT '댓글이 성공적으로 삭제되었습니다.' AS message;
+    END IF;
+END //
+
+DELIMITER ;
+
+-- 1) 없는 댓글을 삭제하려고 할 때
+CALL DeleteBucketListComment(77, 1);
+-- 2) 남의 댓글을 삭제하려고 할 때
+CALL DeleteBucketListComment(7, 2);
+-- 3) 내가 작성한 댓글을 삭제할 때
+CALL DeleteBucketListComment(7, 1);
+-- 4) 댓글 삭제 여부 확인
+SELECT * FROM BucketListComment WHERE bucket_id = 19;
 
