@@ -1,6 +1,6 @@
 -- 테이블 삭제
+
 DROP TABLE if EXISTS recommend CASCADE;
-DROP TABLE IF EXISTS TimeLine CASCADE;
 DROP TABLE IF EXISTS Report CASCADE;
 DROP TABLE IF EXISTS Push CASCADE;
 DROP TABLE IF EXISTS BucketListComment CASCADE;
@@ -8,13 +8,22 @@ DROP TABLE IF EXISTS MileStone CASCADE;
 DROP TABLE IF EXISTS BookMark CASCADE;
 DROP TABLE IF EXISTS Comment CASCADE;
 DROP TABLE IF EXISTS Upload CASCADE;
+
+DROP TABLE IF EXISTS JoinRequest CASCADE;
+DROP TABLE IF EXISTS Participant CASCADE;
+
 DROP TABLE IF EXISTS Participant CASCADE;
 DROP TABLE IF EXISTS Post CASCADE;
+
+
+DROP TABLE IF EXISTS goalshared CASCADE;
 DROP TABLE IF EXISTS Friend CASCADE;
+
 DROP TABLE IF EXISTS BucketList CASCADE;
 DROP TABLE IF EXISTS Schedule CASCADE;
 DROP TABLE IF EXISTS ReportContent CASCADE;
 DROP TABLE IF EXISTS Category CASCADE;
+
 DROP TABLE IF EXISTS User CASCADE;
 
 
@@ -41,16 +50,17 @@ CREATE TABLE IF NOT EXISTS Category  (
 	 CONSTRAINT  PK_CATEGORY  PRIMARY KEY (category_code)
 ) ENGINE=INNODB comment '카테고리';
 
-CREATE TABLE IF NOT EXISTS Friend  (
-	 friend_no 	INT	NOT NULL,
+CREATE TABLE if NOT EXISTS Friend  (
+	 friend_no 	INT	NOT NULL AUTO_INCREMENT,
 	 friend_id 	INT	NOT NULL,
 	 friend_name 	VARCHAR(255)	NOT NULL,
-	 friend_shared 	VARCHAR(255)	NOT NULL,
 	 friend_date 	DATETIME	NOT NULL,
 	 user_no 	INT	NOT NULL,
 	 CONSTRAINT  PK_FRIEND  PRIMARY KEY (friend_no),
 	 CONSTRAINT  FK_FRIEND_USER  FOREIGN KEY (user_no) REFERENCES User(user_no)
-) ENGINE=INNODB comment '친구';
+) ENGINE=INNODB COMMENT '친구';
+
+
 
 CREATE TABLE IF NOT EXISTS Post  (
 	 board_no 	INT	NOT NULL,
@@ -81,6 +91,16 @@ CREATE TABLE IF NOT EXISTS BucketList  (
     CONSTRAINT FK_BucketList_User FOREIGN KEY (user_no) REFERENCES user(user_no)
 ) ENGINE=INNODB comment '버킷리스트';
 
+
+CREATE TABLE if NOT EXISTS Goalshared (
+   friend_no 	INT  NOT NULL,
+	bucket_id   INT  NOT NULL, 
+   CONSTRAINT PK_GOALSHARED PRIMARY KEY (friend_no, bucket_id),
+	CONSTRAINT FK_GOALSHARED_FRIEND FOREIGN KEY (friend_no) REFERENCES  Friend(friend_no),
+	CONSTRAINT FK_GOALSHARED_BUCKET FOREIGN KEY (bucket_id) REFERENCES BucketList(bucket_id) ON DELETE CASCADE
+) ENGINE=INNODB COMMENT '친구와공유한목표';
+
+
 CREATE TABLE IF NOT EXISTS ReportContent  (
 	 recon_no 	INT	NOT NULL,
 	 re_content 	varchar(255)	NULL,
@@ -98,22 +118,33 @@ CREATE TABLE IF NOT EXISTS Schedule  (
 	 CONSTRAINT FK_Schedule_User FOREIGN KEY (user_no) REFERENCES user(user_no)
 ) ENGINE=INNODB COMMENT '개인일정';
 
+
+
 CREATE TABLE IF NOT EXISTS Participant  (
-	 join_no 	INT	NOT NULL,
+	 join_no 	INT	NOT NULL AUTO_INCREMENT ,
 	 join_name 	VARCHAR(255)	NULL,
 	 join_limit 	INT	NULL,
 	 join_period 	DATETIME	NULL,
 	 join_title 	varchar(255)	NULL,
 	 join_contents 	TEXT	NULL,
-	 join_confirmedYN 	CHAR(1)	NULL,
 	 bucket_id 	INT	NOT NULL,
-	 friend_no 	INT	NOT NULL,
 	 user_no 	INT	NOT NULL,
 	 CONSTRAINT  PK_PARTICIPANT  PRIMARY KEY (join_no),
 	 CONSTRAINT  FK_PARTICIPANT_BUCKET FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id),
-	 CONSTRAINT  FK_PARTICIPANT_FRIEND FOREIGN KEY (friend_no) REFERENCES Friend(friend_no),
 	 CONSTRAINT  FK_PARTICIPANT_USER FOREIGN KEY (user_no) REFERENCES User(user_no)
-) ENGINE=INNODB comment '신청및참여자';
+) ENGINE=INNODB COMMENT '참여자';
+
+
+CREATE TABLE IF NOT EXISTS JoinRequest (
+   request_no   INT NOT NULL AUTO_INCREMENT,
+   user_no      INT NOT NULL, 
+   bucket_id    INT NOT NULL, 
+   confirmedYN CHAR(1) DEFAULT 'Y',
+   request_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+   CONSTRAINT  PK_JOINREQUEST        PRIMARY KEY (request_no),
+   CONSTRAINT  FK_JOINREQUEST_USER   FOREIGN KEY (user_no)   REFERENCES USER(user_no),
+   CONSTRAINT  FK_JOINREQUEST_BUCKET FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id) 
+) ENGINE=INNODB COMMENT '참여신청';
 
 
 CREATE TABLE IF NOT EXISTS Comment  (
@@ -179,15 +210,6 @@ CREATE TABLE IF NOT EXISTS Push  (
 	 CONSTRAINT  FK_PUSH_post  FOREIGN KEY (board_no) REFERENCES Post(board_no)
 ) ENGINE=INNODB COMMENT '회원별추천';
 
-CREATE TABLE IF NOT EXISTS TimeLine  (
-	 time_id 	INT	NOT NULL,
-	 time_title 	varchar(255)	NOT NULL,
-	 time_contents 	TEXT	NOT NULL,
-	 time_date 	DATETIME	NOT NULL,
-	 schedule_no 	INT	NOT NULL,
-	 CONSTRAINT  PK_TIMELINE  PRIMARY KEY (time_id),
-	 CONSTRAINT FK_TimeLine_Schedule FOREIGN KEY (schedule_no) REFERENCES Schedule(schedule_no)
-) ENGINE=INNODB comment '타임라인';
 
 CREATE TABLE IF NOT EXISTS BucketListComment  (
 	 bcomment_id 	INT	NOT NULL,
