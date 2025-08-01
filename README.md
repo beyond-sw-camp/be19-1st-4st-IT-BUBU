@@ -399,6 +399,28 @@
   </details>
 </details>
 
+### 🎈 개인일정
+
+<details>
+  <summary>개인일정 삭제</summary>
+  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20삭제(del_schedule).gif" width="600" />
+</details>
+
+<details>
+  <summary>개인일정 생성</summary>
+  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20생성.gif" width="600" />
+</details>
+
+<details>
+  <summary>개인일정 수정</summary>
+  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20수정.gif" width="600" />
+</details>
+
+<details>
+  <summary>개인일정 조회</summary>
+  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20조회(check_schedule).gif" width="600" />
+</details>
+
 
 ---
 
