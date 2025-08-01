@@ -1,4 +1,6 @@
 -- 테이블 삭제
+SET FOREIGN_KEY_CHECKS = 0;
+
 DROP TABLE if EXISTS recommend CASCADE;
 DROP TABLE IF EXISTS Report CASCADE;
 DROP TABLE IF EXISTS Push CASCADE;
@@ -18,6 +20,7 @@ DROP TABLE IF EXISTS ReportContent CASCADE;
 DROP TABLE IF EXISTS Category CASCADE;
 DROP TABLE IF EXISTS User CASCADE;
 
+SET FOREIGN_KEY_CHECKS = 1;
 -- 테이블 생성
 CREATE TABLE IF NOT EXISTS User  (
 	 user_no 	INT	NOT NULL AUTO_INCREMENT,
@@ -199,8 +202,13 @@ CREATE TABLE IF NOT EXISTS MileStone  (
     milestone_id INT NOT NULL AUTO_INCREMENT,
     milestone_title varchar(255) NOT NULL,
     milestone_contents TEXT NOT NULL,
+<<<<<<< HEAD
+    milestone_date DATETIME,
+    milestone_end_date DATETIME,
+=======
     milestone_date DATETIME ,
     milestone_end_date DATETIME ,
+>>>>>>> cd21e3338567fa88ca3f5aed26197bb270075a37
     milestone_progress INT NOT NULL DEFAULT 0,
     bucket_id INT NOT NULL,
     CONSTRAINT PK_MILESTONE  PRIMARY KEY (milestone_id),
