@@ -73,10 +73,10 @@ CREATE TABLE IF NOT EXISTS BucketList  (
     bucket_title    varchar(255)   NOT NULL,
     bucket_contents    TEXT   NOT NULL,
     bucket_createdAt    DATETIME   NOT NULL,
-    bucket_views    INT NOT NULL DEFAULT 0,
+    bucket_views    INT NOT null DEFAULT 0,
     bucket_participants    INT   NULL,
     bucket_milestoneRate    INT   NULL,
-    bucket_rec    INT   NOT NULL DEFAULT 0,
+    bucket_rec    INT NOT NULL DEFAULT 0,
     user_no    INT   NOT NULL,
     CONSTRAINT  PK_BUCKETLIST  PRIMARY KEY (bucket_id),
     CONSTRAINT FK_BucketList_User FOREIGN KEY (user_no) REFERENCES user(user_no)
@@ -202,8 +202,13 @@ CREATE TABLE IF NOT EXISTS MileStone  (
     milestone_id INT NOT NULL AUTO_INCREMENT,
     milestone_title varchar(255) NOT NULL,
     milestone_contents TEXT NOT NULL,
+<<<<<<< HEAD
     milestone_date DATETIME,
     milestone_end_date DATETIME,
+=======
+    milestone_date DATETIME ,
+    milestone_end_date DATETIME ,
+>>>>>>> cd21e3338567fa88ca3f5aed26197bb270075a37
     milestone_progress INT NOT NULL DEFAULT 0,
     bucket_id INT NOT NULL,
     CONSTRAINT PK_MILESTONE  PRIMARY KEY (milestone_id),
@@ -538,26 +543,28 @@ VALUES
 -- BucketListComment 테이블에 데이터 삽입 
 INSERT INTO BucketListComment (bcomment_id, bucket_comment, bcomment_date, bucket_id, join_no, user_no) 
 VALUES
-(1, '저도 이 버킷 하고 있어요! 화이팅!', '2025-07-01 10:15:00', 1, 1, 2),
-(2, '정말 멋진 도전이에요 👍', '2025-07-01 12:10:00', 2, 2, 3),
-(3, '저도 함께 해보고 싶네요!', '2025-07-02 09:00:00', 3, 3, 4),
-(4, '사진 보고 감동받았어요 ㅠㅠ', '2025-07-02 14:40:00', 1, 4, 5),
-(5, '같이 하면 더 재밌을 것 같아요!', '2025-07-03 08:30:00',2 ,5 ,6),
-(6, '응원합니다~!', '2025-07-03 10:50:00', 3, 6, 7),
-(7, '버킷 너무 좋아요. 저도 도전!', '2025-07-04 11:15:00', 1, 7, 8),
-(8, '힘들지만 해내보겠습니다!', '2025-07-04 13:30:00', 2, 8, 9),
-(9, '혼자보다 같이가 좋아요!', '2025-07-05 15:00:00', 3, 9, 10),
-(10, '오늘 시작했어요!', '2025-07-05 18:25:00', 1, 10, 11),
-(11, '다음에 함께해요~', '2025-07-06 07:00:00', 3, 11, 12),
-(12, '꾸준히 하는 게 쉽지 않네요 😅', '2025-07-06 09:45:00', 2, 12, 13),
-(13, '다들 대단해요!!', '2025-07-06 11:30:00', 1, 13, 14),
-(14, '버킷 인증 너무 멋져요!', '2025-07-07 10:10:00', 2, 14, 15),
-(15, '응원 댓글 남기고 갑니다~', '2025-07-07 12:00:00', 3, 15, 16),
-(16, '함께라서 더 의미 있네요', '2025-07-08 08:20:00', 2, 16, 17),
-(17, '완료 인증 기대할게요!', '2025-07-08 13:45:00', 1, 17, 18),
-(18, '어떻게 시작해야 할지 고민 중이에요', '2025-07-09 16:10:00', 2, 18, 19),
-(19, '혼자지만 열심히 해보려구요!', '2025-07-09 18:35:00', 3, 19, 20),
-(20, '오늘도 도전 성공!', '2025-07-10 07:50:00', 1, 20, 1);
+(null, '저도 이 버킷 하고 있어요! 화이팅!', '2025-07-01 10:15:00', 1, 1, 2),
+(null, '도전 성공 1일차!', '2025-07-10 07:50:00', 1, 20, 1),
+(null, '도전 성공 2일차!', '2025-07-11 07:50:00', 1, 20, 1),
+(null, '정말 멋진 도전이에요 👍', '2025-07-01 12:10:00', 2, 2, 3),
+(null, '저도 함께 해보고 싶네요!', '2025-07-02 09:00:00', 3, 3, 4),
+(null, '사진 보고 감동받았어요 ㅠㅠ', '2025-07-02 14:40:00', 1, 4, 5),
+(null, '같이 하면 더 재밌을 것 같아요!', '2025-07-03 08:30:00',2 ,5 ,6),
+(null, '응원합니다~!', '2025-07-03 10:50:00', 3, 6, 7),
+(null, '버킷 너무 좋아요. 저도 도전!', '2025-07-04 11:15:00', 1, 7, 8),
+(null, '힘들지만 해내보겠습니다!', '2025-07-04 13:30:00', 2, 8, 9),
+(null, '혼자보다 같이가 좋아요!', '2025-07-05 15:00:00', 3, 9, 10),
+(null, '오늘 시작했어요!', '2025-07-05 18:25:00', 1, 10, 11),
+(null, '다음에 함께해요~', '2025-07-06 07:00:00', 3, 11, 12),
+(null, '꾸준히 하는 게 쉽지 않네요 😅', '2025-07-06 09:45:00', 2, 12, 13),
+(null, '다들 대단해요!!', '2025-07-06 11:30:00', 1, 13, 14),
+(null, '버킷 인증 너무 멋져요!', '2025-07-07 10:10:00', 2, 14, 15),
+(null, '응원 댓글 남기고 갑니다~', '2025-07-07 12:00:00', 3, 15, 16),
+(null, '함께라서 더 의미 있네요', '2025-07-08 08:20:00', 2, 16, 17),
+(null, '완료 인증 기대할게요!', '2025-07-08 13:45:00', 1, 17, 18),
+(null, '어떻게 시작해야 할지 고민 중이에요', '2025-07-09 16:10:00', 2, 18, 19),
+(null, '혼자지만 열심히 해보려구요!', '2025-07-09 18:35:00', 3, 19, 20),
+(null, '오늘도 도전 성공!', '2025-07-10 07:50:00', 1, 20, 1);
 
 -- Push 테이블에 데이터 삽입
 INSERT INTO Push (rec_no, user_no, board_no)
