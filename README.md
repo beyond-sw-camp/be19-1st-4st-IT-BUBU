@@ -442,6 +442,8 @@
 
 ## 📑 테이블 정의서
 
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%AC%BC%EB%A6%AC%EB%AA%A8%EB%8D%B8%EB%A7%81.png" style="width:65%;" />
+
 ---
 
 ## 🔭 동료 평가
