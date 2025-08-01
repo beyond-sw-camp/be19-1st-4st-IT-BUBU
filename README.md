@@ -271,8 +271,8 @@
 ---
 
 ## 📊 요구사항 명세서
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:85%;" />
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_2.png" style="width:85%;" />
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:70%;" />
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_2.png" style="width:70%;" />
 
  ▶︎ [요구사항 명세서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?gid=0#gid=0)
 
