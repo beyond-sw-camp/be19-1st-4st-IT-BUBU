@@ -1,14 +1,4 @@
 
-SELECT *
-  FROM
-JoinRequest;
-
-SELECT *
-  FROM
-Participant;
-
-
-
 -- 참여 신청  ----------------------------------------------------------
 
 
@@ -91,7 +81,7 @@ BEGIN
             -- 중복이 없으면 INSERT
             INSERT INTO Participant (join_name, join_limit, join_period, bucket_id, user_no)
             SELECT 
-                v_join_name,
+                u.user_name,
                 10,
                 NOW(),
                 v_bucket_id,
@@ -122,7 +112,7 @@ CALL HandleJoinRequest(1, 'y');
 
 -- 참여자 관리 ----------------------------------------------------------
 
-
+-- 특정 버킷리스트에 참여 중인 참여자 목록 조회
 SELECT 
     p.join_name      AS 참여자명,
     p.user_no        AS 회원번호,
