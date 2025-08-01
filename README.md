@@ -261,6 +261,8 @@
 
 ## 📊 DB 설계
 
+ ▶︎ [DA# 모델링](https://github.com/4st-IT/4st-IT/tree/feature/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95-sql/modeling)
+
 # 논리 ERD
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B0%94%EC%BB%A4%ED%91%9C%EA%B8%B0%EB%B2%95.png" style="width:85%;" />
