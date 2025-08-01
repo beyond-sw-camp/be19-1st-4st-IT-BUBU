@@ -1,4 +1,4 @@
-## BUBU  : "나의 꿈, 너의 도전, 우리의 BUBU"
+## BUBU  : 나의 꿈, 너의 도전, 우리의 BUBU
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:50%;" />
 
 
