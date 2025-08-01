@@ -32,6 +32,35 @@ END //
 DELIMITER ;
 
 CALL ViewBucketList(21);
+-- ----------------------------------------------------------------
+-- 버킷리스트 참여인원수 조회
+DROP PROCEDURE GetBucketParticipantCount;
+
+DELIMITER //
+
+CREATE PROCEDURE GetBucketParticipantCount (
+    IN p_bucket_id INT
+)
+BEGIN
+    SELECT 
+        b.bucket_id,
+        b.bucket_title,
+        COUNT(p.join_no) AS participant_count
+    FROM 
+        BucketList b
+    LEFT JOIN 
+        Participant p 
+        ON b.bucket_id = p.bucket_id
+    WHERE 
+        b.bucket_id = p_bucket_id
+    GROUP BY 
+        b.bucket_id, b.bucket_title;
+END //
+
+DELIMITER ;
+
+
+CALL GetBucketParticipantCount(3);
 
 -- -----------------------------------------------------------------
 -- 버킷리스트 생성 기능
