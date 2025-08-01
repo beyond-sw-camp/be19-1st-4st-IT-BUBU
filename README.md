@@ -7,7 +7,7 @@
 #### [🪣 프로젝트 배경](#-프로젝트-배경)  <br>
 #### [😊 조원 소개](#-조원-소개)  <br>
 #### [⭐ 주요 기능](#-주요-기능)  <br>
-#### [🛠️ 기술 스택](#-기술-스택)  <br>
+#### [🛠️ 기술 스택](#🛠️-기술-스택)  <br>
 #### [📁 프로젝트 구조](#-프로젝트-구조)  <br>
 #### [📊 요구사항 명세서](#-요구사항-명세서)  <br>
 #### [🔗 UML](#-uml)  <br>
@@ -252,8 +252,9 @@
 
 
 
----
 ## 🛠️ 기술 스택
+
+
 <img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/IntelliJIDEA-4CAF50.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
 
 
