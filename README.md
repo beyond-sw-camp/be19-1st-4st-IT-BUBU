@@ -294,7 +294,6 @@
 
 ## 🧪 테스트 케이스 시연
 
-
 ### 🎈 QUERY
 <details>
 <summary><b>회원</b></summary>
@@ -492,6 +491,7 @@
 
 <details>
   <summary><b>스터디 모집 게시판</b> </summary>
+	
   <details><summary> 스터디 모집 게시글 목록 조회</summary>
     <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-032_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
   </details>
@@ -636,21 +636,72 @@
     <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Object/procedure_view_increase_basic.gif?raw=true", width="600"> </img>
   </details>
 
-### 🎈 CONSTRAINTS
+### 🎈 친구 및 참여자
 <details>
-  <summary><b>NOT NULL</b></summary>
-    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Constraint/not_null.gif?raw=true", width="600"> </img>
+  <summary><b>친구</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>친구 추가, 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/친구%20추가,삭제.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>친구 상세정보 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/친구%20상세정보조회.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>친구 목록 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/친구%20목록%20조회.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유한 버킷리스트 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유한%20버킷리스트%20조회.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유 버킷리스트 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유%20버킷리스트%20수정.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유 버킷리스트 생성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유%20버킷리스트%20생성.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유 버킷리스트 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유%20버킷리스트%20삭제.gif" width="600" />
+  </details>
+
+  </div>
 </details>
 
 <details>
-  <summary><b>CHECK</b></summary>
-    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Constraint/check.gif?raw=true", width="600"> </img>
+  <summary><b>참여자</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>참여자 관리</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/신청,%20참여자/참여자%20관리.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>참여 신청</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/신청,%20참여자/참여%20신청.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>참여 승인 및 거절</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/신청,%20참여자/참여%20승인%20및%20거절.gif" width="600" />
+  </details>
+
+  </div>
 </details>
 
-<details>
-  <summary><b>DATA TYPE</b></summary>
-    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Constraint/data_type.gif?raw=true", width="600"> </img>
-</details>
+
 
 ---
 
