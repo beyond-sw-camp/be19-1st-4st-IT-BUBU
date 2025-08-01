@@ -88,8 +88,8 @@ SET @new_id = 0;
 
 -- 프로시저 호출
 CALL CreateBucketList(
-       '전국 맛집 투어'
-     , '8도의 맛집 탐방하고 작성한 내용'
+       '세계 여행을 떠나자'
+     , '세계 여행을 떠나고 싶다~'
      , 1         -- user_no
      , NULL      -- bucket_views (자동으로 0 처리됨)
      , NULL      -- participants
@@ -127,9 +127,9 @@ DELIMITER ;
 
 -- 1. 버킷리스트 수정 실행
 CALL UpdateBucketList(
-       21 -- 수정할 bucket_id 
-     , '버킷 제목 수정23'
-     , '내용도 수정23!'
+       28 -- 수정할 bucket_id 
+     , '경기 맛집 투어'
+     , '서울에서 경기도 맛집으로!'
 );
 
 
@@ -167,10 +167,13 @@ END //
 DELIMITER ;
  
 -- 1. 버킷리스트 삭제 실행 (bucket_id로 삭제)
-CALL DeleteBucketList(2);	-- 삭제할 bucket_id 
+CALL DeleteBucketList(28);	-- 삭제할 bucket_id 
 
 -- 2. 버킷리스트 삭제 여부 조회
-SELECT * FROM BucketList WHERE bucket_id = 2;
+SELECT * FROM BucketList WHERE bucket_id = 28;
+
+
+
 -- ----------------------------------------------------------
 -- 버킷리스트 추천 기능 (한 사람이 여러번 추천은 할 수 없음)
 DROP PROCEDURE RecommendBucketList;
@@ -221,7 +224,10 @@ DELIMITER ;
 
 -- 1. 버킷리스트 추천 누르기
 -- 이미 추천 누른 사람은 추천 불가능
-CALL RecommendBucketList(12, 21); -- user_no (추천누르는사람 번호) / bucket_id  (버킷번호)
+CALL RecommendBucketList(2, 30); -- user_no (추천누르는사람 번호) / bucket_id  (버킷번호)
+
+-- 2. 추천 안 한 사람이 추천 누르기
+CALL RecommendBucketList(5, 30);
 
 
 
@@ -258,7 +264,7 @@ DELIMITER ;
 
 SELECT * FROM bookmark;
 -- 1. 버킷리스트를 북마크 하기
-CALL AddBookmark(20, 15);  -- 20번 유저가 15번 버킷을 북마크
+CALL AddBookmark(10, 10);  -- user_no / bucket_id
 
 -- 2. 유저의 북마크 목록 조회
 SELECT 
@@ -267,7 +273,7 @@ SELECT
      , bl.bucket_title AS '버킷리스트 제목'
   FROM 
     bookmark b JOIN BucketList bl ON b.bucket_id = bl.bucket_id
- WHERE b.user_no = 20;	-- 20번 유저의 북마크 목록 확인
+ WHERE b.user_no = 10;	-- 10번 유저의 북마크 목록 확인
 
 -- ----------------------------------------------------------
 -- 북마크에 있는 버킷리스트 삭제하기
@@ -296,7 +302,7 @@ END //
 DELIMITER ;
 
 -- 1. 북마크 목록에서 버킷리스트 삭제하기
-CALL DeleteBookmark(20, 13);  -- 20번 유저가 11번 버킷을 북마크에서 제거
+CALL DeleteBookmark(10, 10);  -- user_no / bucket_id
 
 -- 2. 북마크 목록에서 버킷리스트 삭제 여부 확인
 SELECT 
@@ -305,7 +311,7 @@ SELECT
      , bl.bucket_title  AS '버킷리스트 제목'
   FROM 
     bookmark b JOIN BucketList bl ON b.bucket_id = bl.bucket_id
- WHERE b.user_no = 20;	-- 1번 유저의 북마크 목록 확인
+ WHERE b.user_no = 10;	-- 10번 유저의 북마크 목록 확인
 
 -- ----------------------------------------------------------
 -- 버킷리스트에 댓글 달기
@@ -366,7 +372,7 @@ CALL AddBucketListComment(
 
 -- 2) 권한이 있는 사람이 댓글 달기
 CALL AddBucketListComment(
-       '여기 진짜 가보고 싶어요!1111'
+       '저도 돈만 있으면 가고 싶어요....'
      , 1    -- bucket_id
      , 1    -- user_no
      , 1    -- join_no (참여자 join_no)
@@ -375,7 +381,8 @@ CALL AddBucketListComment(
 
 -- 3) 버킷리스트에 작성된 댓글 확인
 SELECT 
-       b.bucket_title   AS '글제목'
+       c.bcomment_id    AS '댓글번호'
+     , b.bucket_title   AS '글제목'
      , c.bucket_comment AS '댓글내용'
      , c.bcomment_date  AS '작성시간'
      , u.user_id        AS '댓글작성자ID'
@@ -414,14 +421,14 @@ END //
 DELIMITER ;
 
 -- 1) 남의 댓글 수정 시도
-CALL UpdateBucketListComment(1, 1, '수정된 댓글 내용입니다');
+CALL UpdateBucketListComment(1, 1, '남의 댓글 수정 눌러버리기');
 
 -- 2) 본인이 직접 댓글 수정
-CALL UpdateBucketListComment(1, 2, '댓글 내용 수정12345!!');
+CALL UpdateBucketListComment(1, 2, '댓글 내용 수정합니다!!!!!!');
 
 -- 2) 수정된 댓글 확인하기
 SELECT 
-       b.bucket_title   AS '글제목'
+       c.bcomment_id    AS '댓글번호'
      , c.bucket_comment AS '댓글내용'
      , c.bcomment_date  AS '작성시간'
      , u.user_id        AS '댓글작성자ID'
@@ -471,7 +478,7 @@ SELECT * FROM bucketlistcomment;
 -- 1) 남의 댓글을 삭제하려고 할 때
 CALL DeleteBucketListComment(2, 2); -- bcomment_id , user_no
 -- 2) 내가 작성한 댓글을 삭제할 때
-CALL DeleteBucketListComment(3, 1); -- bcomment_id , user_no
+CALL DeleteBucketListComment(1, 2); -- bcomment_id , user_no
 -- 3) 댓글 삭제 여부 확인
 SELECT 
        b.bcomment_id

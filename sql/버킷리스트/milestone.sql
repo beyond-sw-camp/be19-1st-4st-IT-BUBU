@@ -41,12 +41,12 @@ SET @new_mid = 0;
 
 -- 마일스톤 생성 호출
 CALL CreateMilestone(
-    '마일스톤에 데이터 넣기6'
-  , '마일스톤 내용입니다6'
+    '세계여행 - 일본여행'
+  , '일본 여행중~'
   , NOW()     -- 시작날짜
   , NULL      -- 종료날짜
   , NULL      -- 진행률
-  , 20        -- bucket_id
+  , 1        -- bucket_id
   , @new_mid
 );
 
@@ -58,7 +58,6 @@ SELECT *
 SELECT 
        b.bucket_id           AS '버킷번호'
      , b.bucket_title        AS '버킷제목'
-     , m.milestone_id        AS '마일스톤번호'
      , m.milestone_title     AS '마일스톤제목'
      , m.milestone_contents  AS '마일스톤내용'
      , m.milestone_date      AS '시작일'
@@ -69,8 +68,9 @@ FROM
 JOIN 
     MileStone m ON b.bucket_id = m.bucket_id
 WHERE 
-    b.bucket_id = 20;  -- 보고 싶은 버킷리스트 ID
+    b.bucket_id = 1;  -- 보고 싶은 버킷리스트 ID
 
+SELECT * FROM milestone;
 -- -------------------------------------------------------------- 
 -- MileStone 조회 기능
 DELIMITER //
@@ -89,7 +89,7 @@ DELIMITER ;
 
 
 -- 1. 마일스톤 조회
-CALL GetMilestone(1);
+CALL GetMilestone(19);
  
 
 
@@ -119,9 +119,9 @@ DELIMITER ;
 
 -- 1. 마일스톤 제목,내용 수정하기
 CALL UpdateMilestone(
-       21                        -- 수정할 milestone_id
-     , '마일스톤 제목 수정하기'
-     , '수정된 내용입니다.'
+       22                        -- 수정할 milestone_id
+     , '동아시아 여행 - 중국'
+     , '일본이 아니라 중국으로 여행을 갑니다~'
 );
 
 -- -------------------------------------------------------------
@@ -159,7 +159,8 @@ BEGIN
 
     -- 4. 기존보다 낮은 값이면 에러
     ELSEIF p_new_progress < v_current_progress THEN
-        SET v_error_message = CONCAT('진행률은 기존보다 낮을 수 없습니다. 현재 진행률: ', CAST(v_current_progress AS CHAR));
+        SET v_error_message = CONCAT('진행률은 기존보다 낮을 수 없습니다. 현재 진행률: '
+		                        , CAST(v_current_progress AS CHAR));
         SIGNAL SQLSTATE '45000'
         SET MESSAGE_TEXT = v_error_message;
 
@@ -185,10 +186,10 @@ DELIMITER ;
 
 
 -- 1. MileStone의 진행률 변경
-CALL UpdateMilestoneProgress(25, 76);  -- milestone_id / milestone_progress, 
+CALL UpdateMilestoneProgress(22, 58);  -- milestone_id / milestone_progress, 
 
 -- 2. 기존 진행률보다 낮은 값 입력 -> error
-CALL UpdateMilestoneProgress(25, 60);  -- milestone_id / milestone_progress, 
+CALL UpdateMilestoneProgress(22, 40);  -- milestone_id / milestone_progress, 
 
 
 
@@ -227,7 +228,7 @@ END //
 DELIMITER ;
 
 -- 1. MileStone 완료 처리
-CALL CompleteMilestoneSimple(25); 
+CALL CompleteMilestoneSimple(22); 
 
 
 
@@ -256,9 +257,9 @@ END //
 DELIMITER ;
 
 -- 1. 마일스톤 삭제 실행
-CALL DeleteMilestone(25);
+CALL DeleteMilestone(22);
 -- 2. 삭제 여부 확인
-CALL GetMilestone(25);
--- -----------------------------
+CALL GetMilestone(22);
+
 
 
