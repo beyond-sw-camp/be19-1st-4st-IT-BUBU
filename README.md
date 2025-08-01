@@ -16,6 +16,9 @@
 #### [📑 테이블 정의서](#-테이블-정의서)  <br>
 #### [🔭 동료 평가](#-동료-평가)  <br>
 
+---
+
+
 
 ## 📌 **프로젝트 소개**
 
@@ -48,7 +51,7 @@
 📅 **꾸준한 실천을 돕는 기능들**: 마일스톤 설정, 달성 체크, 타임라인 시각화 등으로 실천을 도와줍니다.<br>
 
 
-
+----
 
 ## 🪣 프로젝트 배경
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -68,6 +71,8 @@
 ## (3) 목표 달성 과정을 시각적으로 기록하고 공유하고 싶은 니즈
 - SNS가 생활의 중요한 부분이 되면서, 많은 사용자가 자신의 버킷리스트 도전 과정을 사진, 후기, 동영상 등 시각적인 형태로 기록하고 공유하기를 원합니다.
 - 단순한 목표 달성을 넘어, 그 과정 자체를 즐기고 다른 사람들과 소통하며 동기부여를 받는 문화가 확산되고 있습니다. 이에 따라, 사용자들이 쉽고 매력적으로 경험을 공유할 수 있는 플랫폼의 필요성이 증가하고 있습니다.
+
+---
 
 ## 😊 조원 소개
 <table style="width:100%;">
@@ -147,6 +152,8 @@
 </table>
 
 <br>
+
+---
 
 ## ⭐ 주요 기능
 
@@ -250,16 +257,18 @@
 </div>
 </details>
 
-
+---
 
 ## 🛠️ 기술 스택
 
 
 <img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/IntelliJIDEA-4CAF50.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
 
+---
 
 ## 📁 프로젝트 구조
 
+---
 
 ## 📊 요구사항 명세서
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:85%;" />
@@ -267,7 +276,7 @@
 
  ▶︎ [요구사항 명세서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?gid=0#gid=0)
 
-
+---
 
 ## 🔗 UML
 
@@ -275,8 +284,12 @@
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%82%AC%EC%A7%84.png" style="width:73%;" />
 
+
+---
+
 ## 📊 테스트 CASE
 
+---
 
 ## 📊 DB 설계
 
@@ -292,8 +305,11 @@
 
 <br/>
 
+---
+
 ## 📑 테이블 정의서
 
+---
 
 ## 🔭 동료 평가
 
