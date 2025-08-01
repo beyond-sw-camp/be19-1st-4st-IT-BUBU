@@ -1,5 +1,5 @@
 -- 테이블 삭제
-DROP TABLE IF EXISTS TimeLine CASCADE;
+DROP TABLE if EXISTS recommend CASCADE;
 DROP TABLE IF EXISTS Report CASCADE;
 DROP TABLE IF EXISTS Push CASCADE;
 DROP TABLE IF EXISTS BucketListComment CASCADE;
@@ -7,74 +7,57 @@ DROP TABLE IF EXISTS MileStone CASCADE;
 DROP TABLE IF EXISTS BookMark CASCADE;
 DROP TABLE IF EXISTS Comment CASCADE;
 DROP TABLE IF EXISTS Upload CASCADE;
+DROP TABLE IF EXISTS JoinRequest CASCADE;
 DROP TABLE IF EXISTS Participant CASCADE;
 DROP TABLE IF EXISTS Post CASCADE;
-DROP TABLE IF EXISTS Goalshared CASCADE;
+DROP TABLE IF EXISTS goalshared CASCADE;
 DROP TABLE IF EXISTS Friend CASCADE;
-DROP TABLE IF EXISTS Goal CASCADE;
 DROP TABLE IF EXISTS BucketList CASCADE;
 DROP TABLE IF EXISTS Schedule CASCADE;
 DROP TABLE IF EXISTS ReportContent CASCADE;
 DROP TABLE IF EXISTS Category CASCADE;
 DROP TABLE IF EXISTS User CASCADE;
 
-
 -- 테이블 생성
 CREATE TABLE IF NOT EXISTS User  (
-	 user_no 	INT	NOT NULL,
-	 user_id 	INT	NOT NULL,
+	 user_no 	INT	NOT NULL AUTO_INCREMENT,
+	 user_id 	VARCHAR(255)	NOT NULL,
 	 user_pw 	VARCHAR(255)	NOT NULL,
 	 user_name 	VARCHAR(255)	NOT NULL,
 	 user_gender 	CHAR(1)	NOT NULL,
 	 user_phone 	VARCHAR(255)	NOT NULL,
 	 user_img 	TEXT	NULL,
 	 user_interest 	VARCHAR(255)	NULL,
-	 user_withdrawal 	CHAR(1)	NOT NULL,
-	 user_blacklistYN 	CHAR(1)	NOT NULL,
-	 CONSTRAINT  PK_USER  PRIMARY KEY (user_no)
+	 user_withdrawal 	CHAR(1)	NOT NULL DEFAULT 'n' COMMENT '탈퇴여부' CHECK(user_withdrawal IN ('y', 'n')),
+	 user_blacklistYN 	CHAR(1)	NOT NULL DEFAULT 'n' COMMENT '블랙리스트여부' CHECK(user_blacklistYN IN ('y', 'n')),
+	 CONSTRAINT  PK_USER  PRIMARY KEY (user_no),
+	 CONSTRAINT UC_USER_ID UNIQUE (user_id),
+	 CONSTRAINT UC_USER_PHONE UNIQUE (user_phone)
 ) ENGINE=INNODB comment '회원';
 
 CREATE TABLE IF NOT EXISTS Category  (
-	 category_code INT	NOT NULL,
-	 category_name VARCHAR(255)	NOT NULL,
+	 category_code INT NOT NULL,
+	 category_name VARCHAR(255) NOT NULL,
 	 CONSTRAINT  PK_CATEGORY  PRIMARY KEY (category_code)
 ) ENGINE=INNODB comment '카테고리';
 
 CREATE TABLE if NOT EXISTS Friend  (
-	 friend_no 	INT	NOT NULL AUTO_INCREMENT,
-	 friend_id 	INT	NOT NULL,
-	 friend_name 	VARCHAR(255)	NOT NULL,
-	 friend_date 	DATETIME	NOT NULL,
-	 user_no 	INT	NOT NULL,
+	 friend_no INT NOT NULL AUTO_INCREMENT,
+	 friend_name VARCHAR(255) NOT NULL,
+	 friend_date DATETIME	NOT NULL DEFAULT NOW(),
+	 user_no INT NOT NULL,
 	 CONSTRAINT  PK_FRIEND  PRIMARY KEY (friend_no),
 	 CONSTRAINT  FK_FRIEND_USER  FOREIGN KEY (user_no) REFERENCES User(user_no)
 ) ENGINE=INNODB COMMENT '친구';
 
-
-CREATE TABLE if NOT EXISTS Goal (
-   goal_no    INT NOT NULL AUTO_INCREMENT,
-	goal_title VARCHAR(255) NOT NULL,   
-	CONSTRAINT PK_GOAL PRIMARY KEY (goal_no)
-) ENGINE=INNODB comment '목표';
-
-
-CREATE TABLE if NOT EXISTS Goalshared (
-   friend_no 	INT	NOT NULL,
-   goal_no     INT NOT NULL, 
-   CONSTRAINT PK_GOALSHARED PRIMARY KEY (friend_no, goal_no),
-	CONSTRAINT FK_GOALSHARED_FRIEND FOREIGN KEY (friend_no) REFERENCES  Friend(friend_no),
-	CONSTRAINT FK_GOALSHARED_GOAL FOREIGN KEY (goal_no) REFERENCES Goal(goal_no)
-) ENGINE=INNODB comment '친구와공유한목표';
-
-
 CREATE TABLE IF NOT EXISTS Post  (
-	 board_no 	INT	NOT NULL,
+	 board_no 	INT	NOT NULL AUTO_INCREMENT,
 	 board_title 	varchar(255)	NULL,
 	 board_content 	varchar(255)	NULL,
-	 board_date 	DATETIME	NULL,
-	 board_replyYN 	CHAR(1)	NULL,
-	 board_seq 	INT	NULL,
-	 board_partYN 	CHAR(1)	NULL,
+	 board_date 	DATETIME	NOT NULL DEFAULT NOW(),
+	 board_replyYN 	CHAR(1) NOT NULL DEFAULT 'n' COMMENT '댓글여부' CHECK(board_replyYN IN ('y', 'n')),
+	 board_seq 	INT	NOT NULL DEFAULT 0,
+	 board_partYN 	CHAR(1)	NOT NULL DEFAULT 'n' COMMENT '참여자모집여부' CHECK(board_partYN IN ('y', 'n')),
 	 category_code 	INT	NOT NULL,
 	 user_no 	INT	NOT NULL,
 	 CONSTRAINT PK_POST PRIMARY KEY (board_no),
@@ -83,27 +66,38 @@ CREATE TABLE IF NOT EXISTS Post  (
 ) ENGINE=INNODB COMMENT '게시글';
 
 CREATE TABLE IF NOT EXISTS BucketList  (
-    bucket_id    INT   NOT NULL,
+    bucket_id    INT NOT NULL AUTO_INCREMENT,
     bucket_title    varchar(255)   NOT NULL,
     bucket_contents    TEXT   NOT NULL,
     bucket_createdAt    DATETIME   NOT NULL,
-    bucket_views    INT   NULL,
+    bucket_views    INT NOT NULL DEFAULT 0,
     bucket_participants    INT   NULL,
     bucket_milestoneRate    INT   NULL,
-    bucket_rec    INT   NULL,
+    bucket_rec    INT    NULL DEFAULT 0,
     user_no    INT   NOT NULL,
     CONSTRAINT  PK_BUCKETLIST  PRIMARY KEY (bucket_id),
     CONSTRAINT FK_BucketList_User FOREIGN KEY (user_no) REFERENCES user(user_no)
 ) ENGINE=INNODB comment '버킷리스트';
 
+
+CREATE TABLE if NOT EXISTS Goalshared (
+   friend_no 	INT  NOT NULL,
+	bucket_id   INT  NOT NULL, 
+	shared_status ENUM('WAITING', 'ACCEPTED', 'REJECTED') NOT NULL DEFAULT 'WAITING'
+      COMMENT '공유 요청 상태: 대기, 수락, 거절',
+   CONSTRAINT PK_GOALSHARED PRIMARY KEY (friend_no, bucket_id),
+	CONSTRAINT FK_GOALSHARED_FRIEND FOREIGN KEY (friend_no) REFERENCES  Friend(friend_no),
+	CONSTRAINT FK_GOALSHARED_BUCKET FOREIGN KEY (bucket_id) REFERENCES BucketList(bucket_id) ON DELETE CASCADE
+) ENGINE=INNODB COMMENT '친구와공유한목표';
+
 CREATE TABLE IF NOT EXISTS ReportContent  (
-	 recon_no 	INT	NOT NULL,
+	 recon_no 	INT	NOT NULL AUTO_INCREMENT,
 	 re_content 	varchar(255)	NULL,
 	 CONSTRAINT  PK_REPORTCONTENT  PRIMARY KEY (recon_no)
 ) ENGINE=INNODB COMMENT '신고내용';
 
 CREATE TABLE IF NOT EXISTS Schedule  (
-	 schedule_no 	INT	NOT NULL,
+	 schedule_no 	INT	NOT NULL AUTO_INCREMENT,
 	 schedule_title 	varchar(255)	NOT NULL,
 	 schedule_contents 	TEXT	NOT NULL,
 	 schedule_startdate 	DATETIME	NULL,
@@ -114,34 +108,44 @@ CREATE TABLE IF NOT EXISTS Schedule  (
 ) ENGINE=INNODB COMMENT '개인일정';
 
 CREATE TABLE IF NOT EXISTS Participant  (
-	 join_no 	INT	NOT NULL,
+	 join_no 	INT	NOT NULL AUTO_INCREMENT ,
 	 join_name 	VARCHAR(255)	NULL,
 	 join_limit 	INT	NULL,
 	 join_period 	DATETIME	NULL,
 	 join_title 	varchar(255)	NULL,
 	 join_contents 	TEXT	NULL,
-	 join_confirmedYN 	CHAR(1)	NULL,
 	 bucket_id 	INT	NOT NULL,
-	 friend_no 	INT	NOT NULL,
 	 user_no 	INT	NOT NULL,
 	 CONSTRAINT  PK_PARTICIPANT  PRIMARY KEY (join_no),
 	 CONSTRAINT  FK_PARTICIPANT_BUCKET FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id),
-	 CONSTRAINT  FK_PARTICIPANT_FRIEND FOREIGN KEY (friend_no) REFERENCES Friend(friend_no),
 	 CONSTRAINT  FK_PARTICIPANT_USER FOREIGN KEY (user_no) REFERENCES User(user_no)
-) ENGINE=INNODB comment '신청및참여자';
+) ENGINE=INNODB COMMENT '참여자';
+
+
+CREATE TABLE IF NOT EXISTS JoinRequest (
+   request_no   INT NOT NULL AUTO_INCREMENT,
+   user_no      INT NOT NULL, 
+   bucket_id    INT NOT NULL, 
+   confirmedYN CHAR(1) NOT NULL DEFAULT 'n' COMMENT '승인여부' CHECK(confirmedYN IN ('y', 'n')),
+   request_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+   CONSTRAINT  PK_JOINREQUEST        PRIMARY KEY (request_no),
+   CONSTRAINT  FK_JOINREQUEST_USER   FOREIGN KEY (user_no)   REFERENCES USER(user_no),
+   CONSTRAINT  FK_JOINREQUEST_BUCKET FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id) 
+) ENGINE=INNODB COMMENT '참여신청';
+
 
 CREATE TABLE IF NOT EXISTS Comment  (
-	 comment_id 	INT	NOT NULL,
+	 comment_id 	INT	NOT NULL AUTO_INCREMENT,
 	 board_no 	INT	NOT NULL,
 	 comment_contents 	TEXT	NOT NULL,
-	 reg_date 	DATETIME	NOT NULL,
+	 reg_date 	DATETIME	NOT NULL DEFAULT NOW(),
 	 user_no 	INT	NOT NULL,
 	 CONSTRAINT PK_COMMENT  PRIMARY KEY (comment_id),
 	 CONSTRAINT FK_Comment_Post FOREIGN KEY (board_no) REFERENCES Post(board_no),
 	 CONSTRAINT FK_Comment_User FOREIGN KEY (user_no) REFERENCES user(user_no)
 ) ENGINE=INNODB COMMENT '게시물댓글';
 
-CREATE TABLE IF NOT EXISTS Upload  (
+CREATE TABLE IF NOT EXISTS upload  (
 	 file_number 	INT	NOT NULL,
 	 file_content 	varchar(255)	NULL,
 	 file_location 	VARCHAR(255)	NULL,
@@ -151,23 +155,21 @@ CREATE TABLE IF NOT EXISTS Upload  (
 ) ENGINE=INNODB COMMENT '파일업로드';
 
 CREATE TABLE IF NOT EXISTS BookMark  (
-	 bookmark_no 	INT	NOT NULL,
-	 board_no 	INT	NOT NULL,
-	 bucket_id 	INT	NOT NULL,
-	 user_no 	INT	NOT NULL,
+	 bookmark_no INT NOT NULL AUTO_INCREMENT,
+	 bucket_id INT NOT NULL,
+	 user_no  INT NOT NULL,
 	 CONSTRAINT  PK_BOOKMARK  PRIMARY KEY (bookmark_no),
-	 CONSTRAINT FK_BookMark_Post FOREIGN KEY (board_no) REFERENCES Post(board_no),
 	 CONSTRAINT FK_BookMark_BucketList FOREIGN KEY (bucket_id) REFERENCES BucketList(bucket_id),
 	 CONSTRAINT FK_BookMark_User FOREIGN KEY (user_no) REFERENCES user(user_no)
 ) ENGINE=INNODB comment '북마크';
 
 CREATE TABLE IF NOT EXISTS BucketListComment  (
-    bcomment_id    INT   NOT NULL,
-    bucket_comment    TEXT   NOT NULL,
-    bcomment_date    DATETIME   NOT NULL,
-    bucket_id    INT   NOT NULL,
-    join_no    INT   NOT NULL,
-    user_no    INT   NOT NULL,
+    bcomment_id INT NOT NULL AUTO_INCREMENT,
+    bucket_comment TEXT NOT NULL,
+    bcomment_date DATETIME NOT NULL DEFAULT NOW(),
+    bucket_id INT NOT NULL,
+    join_no INT NOT NULL,
+    user_no INT NOT NULL,
     CONSTRAINT  PK_BUCKETLISTCOMMENT  PRIMARY KEY (bcomment_id),
     CONSTRAINT FK_BucketListComment_BucketList FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id),
     CONSTRAINT FK_BucketListComment_Participant FOREIGN KEY (join_no) REFERENCES Participant(join_no),
@@ -175,48 +177,47 @@ CREATE TABLE IF NOT EXISTS BucketListComment  (
 ) ENGINE=INNODB COMMENT '버킷리스트댓글';
 
 CREATE TABLE IF NOT EXISTS Report  (
-	 report_id 	INT	NOT NULL,
-	 report_date 	DATETIME	NULL,
-	 recon_no 	INT	NOT NULL,
-	 user_no 	INT	NOT NULL,
-	 board_no 	INT	NOT NULL,
-	 CONSTRAINT  PK_REPORT  PRIMARY KEY (report_id),
-	 CONSTRAINT  FK_REPORT_ReportContent  FOREIGN KEY (recon_no) REFERENCES ReportContent(recon_no),
-	 CONSTRAINT  FK_REPORT_USER  FOREIGN KEY (user_no) REFERENCES User(user_no),	 
-	 CONSTRAINT  FK_REPORT_post  FOREIGN KEY (board_no) REFERENCES Post(board_no)	 	 
+	 report_id INT NOT NULL AUTO_INCREMENT,
+	 report_date DATETIME	NOT NULL DEFAULT NOW(),
+	 recon_no INT NOT NULL,
+	 user_no INT NOT NULL,
+	 board_no INT NOT NULL,
+	 CONSTRAINT PK_REPORT  PRIMARY KEY (report_id),
+	 CONSTRAINT FK_REPORT_ReportContent  FOREIGN KEY (recon_no) REFERENCES ReportContent(recon_no),
+	 CONSTRAINT FK_REPORT_USER  FOREIGN KEY (user_no) REFERENCES User(user_no),	 
+	 CONSTRAINT FK_REPORT_post  FOREIGN KEY (board_no) REFERENCES Post(board_no)	 	 
 ) ENGINE=INNODB COMMENT '게시글신고이력';
 
 CREATE TABLE IF NOT EXISTS Push  (
-	 rec_no 	INT	NOT NULL,
-	 user_no 	INT	NOT NULL,
-	 board_no 	INT	NOT NULL,
+	 rec_no INT NOT NULL AUTO_INCREMENT,
+	 user_no INT NOT NULL,
+	 board_no INT NOT NULL,
 	 CONSTRAINT  PK_PUSH  PRIMARY KEY (rec_no),
 	 CONSTRAINT  FK_PUSH_user  FOREIGN KEY (user_no) REFERENCES User(user_no),
 	 CONSTRAINT  FK_PUSH_post  FOREIGN KEY (board_no) REFERENCES Post(board_no)
 ) ENGINE=INNODB COMMENT '회원별추천';
 
-CREATE TABLE IF NOT EXISTS TimeLine  (
-	 time_id 	INT	NOT NULL,
-	 time_title 	varchar(255)	NOT NULL,
-	 time_contents 	TEXT	NOT NULL,
-	 time_date 	DATETIME	NOT NULL,
-	 schedule_no 	INT	NOT NULL,
-	 CONSTRAINT  PK_TIMELINE  PRIMARY KEY (time_id),
-	 CONSTRAINT FK_TimeLine_Schedule FOREIGN KEY (schedule_no) REFERENCES Schedule(schedule_no)
-) ENGINE=INNODB comment '타임라인';
-
 CREATE TABLE IF NOT EXISTS MileStone  (
-    milestone_id    INT   NOT NULL,
-    milestone_title    varchar(255)   NOT NULL,
-    milestone_contents    TEXT   NOT NULL,
-    milestone_date    DATETIME   NULL,
-    milestone_progress    INT   NULL,
-    bucket_id    INT   NOT NULL,
-    CONSTRAINT  PK_MILESTONE  PRIMARY KEY (milestone_id),
+    milestone_id INT NOT NULL AUTO_INCREMENT,
+    milestone_title varchar(255) NOT NULL,
+    milestone_contents TEXT NOT NULL,
+    milestone_date DATETIME NOT NULL DEFAULT 0,
+    milestone_end_date DATETIME,
+    milestone_progress INT NOT NULL DEFAULT 0,
+    bucket_id INT NOT NULL,
+    CONSTRAINT PK_MILESTONE  PRIMARY KEY (milestone_id),
     CONSTRAINT FK_MileStone_BucketList FOREIGN KEY (bucket_id) REFERENCES bucketlist(bucket_id)
 ) ENGINE=INNODB COMMENT '마일스톤';
 
-
+CREATE TABLE IF NOT EXISTS Recommend (
+    rec_no INT NOT NULL AUTO_INCREMENT,
+    user_no INT NOT NULL,
+    bucket_id INT NOT NULL,
+    CONSTRAINT PK_RECOMMEND PRIMARY KEY (rec_no),
+    CONSTRAINT FK_Recommend_User FOREIGN KEY (user_no) REFERENCES user(user_no),
+    CONSTRAINT FK_Recommend_Bucket FOREIGN KEY (bucket_id) REFERENCES BucketList(bucket_id),
+    CONSTRAINT UC_Recommend_Unique UNIQUE (user_no, bucket_id)  -- 중복 추천 방지
+) ENGINE=INNODB COMMENT '회원별 추천 기록';
 
 
 -- -----------------------------------------------------------------------------------------------------
@@ -225,26 +226,26 @@ CREATE TABLE IF NOT EXISTS MileStone  (
 -- User 테이블에 데이터 삽입  
 INSERT INTO User (user_no, user_id, user_pw, user_name, user_gender, user_phone, user_img, user_interest, user_withdrawal, user_blacklistYN)
 VALUES
-(1, 1001, 'pw1234', '김민지', 'F', '010-1234-5678', NULL, '여행', 'N', 'N'),
-(2, 1002, 'pass5678', '이준호', 'M', '010-2345-6789', NULL, '운동', 'N', 'N'),
-(3, 1003, 'abc123', '박지후', 'F', '010-3456-7890', NULL, '요리', 'N', 'Y'),
-(4, 1004, 'securepw', '최유리', 'F', '010-4567-8901', NULL, '독서', 'Y', 'N'),
-(5, 1005, 'mypw01', '정하늘', 'M', '010-5678-9012', NULL, '영화감상', 'N', 'N'),
-(6, 1006, 'loveu22', '강서윤', 'F', '010-6789-0123', NULL, '그림', 'N', 'N'),
-(7, 1007, 'pw777', '오지훈', 'M', '010-7890-1234', NULL, '등산', 'N', 'N'),
-(8, 1008, 'passworld', '윤소희', 'F', '010-8901-2345', NULL, '맛집탐방', 'N', 'N'),
-(9, 1009, 'pword123', '배도현', 'M', '010-9012-3456', NULL, '사진', 'Y', 'Y'),
-(10, 1010, 'pw2025', '임지민', 'F', '010-9123-4567', NULL, '명상', 'N', 'N'),
-(11, 1011, 'pwpwpw', '고승민', 'M', '010-1111-2222', NULL, '보드게임', 'N', 'Y'),
-(12, 1012, 'codepass', '홍서진', 'F', '010-3333-4444', NULL, '코딩', 'N', 'N'),
-(13, 1013, 'funlife1', '서하은', 'F', '010-4444-5555', NULL, '산책', 'N', 'N'),
-(14, 1014, 'moviebuff', '남지호', 'M', '010-5555-6666', NULL, '영화', 'N', 'N'),
-(15, 1015, 'mypasswd', '유하림', 'F', '010-6666-7777', NULL, '베이킹', 'N', 'N'),
-(16, 1016, 'myfavpw', '문하진', 'F', '010-7777-8888', NULL, '디자인', 'Y', 'N'),
-(17, 1017, 'hiking4', '정시우', 'M', '010-8888-9999', NULL, '등산', 'N', 'N'),
-(18, 1018, 'pw54321', '노윤재', 'M', '010-9999-0000', NULL, '기타연주', 'N', 'Y'),
-(19, 1019, 'secretpw', '안서영', 'F', '010-1212-3434', NULL, '플로리스트', 'N', 'N'),
-(20, 1020, 'pwadmin1', '관리자', 'M', '010-1313-4545', NULL, '시스템관리', 'N', 'N');
+(1, 'userid1', 'pw1234', '김민지', 'F', '010-1234-5678', NULL, '여행', 'N', 'N'),
+(2, 'userid2', 'pass5678', '이준호', 'M', '010-2345-6789', NULL, '운동', 'N', 'N'),
+(3, 'userid3', 'abc123', '박지후', 'F', '010-3456-7890', NULL, '요리', 'N', 'Y'),
+(4, 'userid4', 'securepw', '최유리', 'F', '010-4567-8901', NULL, '독서', 'Y', 'N'),
+(5, 'userid5', 'mypw01', '정하늘', 'M', '010-5678-9012', NULL, '영화감상', 'N', 'N'),
+(6, 'userid6', 'loveu22', '강서윤', 'F', '010-6789-0123', NULL, '그림', 'N', 'N'),
+(7, 'userid7', 'pw777', '오지훈', 'M', '010-7890-1234', NULL, '등산', 'N', 'N'),
+(8, 'userid8', 'passworld', '윤소희', 'F', '010-8901-2345', NULL, '맛집탐방', 'N', 'N'),
+(9, 'userid9', 'pword123', '배도현', 'M', '010-9012-3456', NULL, '사진', 'Y', 'Y'),
+(10, 'userid10', 'pw2025', '임지민', 'F', '010-9123-4567', NULL, '명상', 'N', 'N'),
+(11, 'userid11', 'pwpwpw', '고승민', 'M', '010-1111-2222', NULL, '보드게임', 'N', 'Y'),
+(12, 'userid12', 'codepass', '홍서진', 'F', '010-3333-4444', NULL, '코딩', 'N', 'N'),
+(13, 'userid13', 'funlife1', '서하은', 'F', '010-4444-5555', NULL, '산책', 'N', 'N'),
+(14, 'userid14', 'moviebuff', '남지호', 'M', '010-5555-6666', NULL, '영화', 'N', 'N'),
+(15, 'userid15', 'mypasswd', '유하림', 'F', '010-6666-7777', NULL, '베이킹', 'N', 'N'),
+(16, 'userid16', 'myfavpw', '문하진', 'F', '010-7777-8888', NULL, '디자인', 'Y', 'N'),
+(17, 'userid17', 'hiking4', '정시우', 'M', '010-8888-9999', NULL, '등산', 'N', 'N'),
+(18, 'userid18', 'pw54321', '노윤재', 'M', '010-9999-0000', NULL, '기타연주', 'N', 'Y'),
+(19, 'userid19', 'secretpw', '안서영', 'F', '010-1212-3434', NULL, '플로리스트', 'N', 'N'),
+(20, 'userid20', 'pwadmin1', '관리자', 'M', '010-1313-4545', NULL, '시스템관리', 'N', 'N');
 
 -- Category 테이블에 데이터 삽입
 INSERT INTO Category (category_code, category_name)
@@ -297,16 +298,16 @@ VALUES
   (8, '영화 관람', '친구들과 영화 관람', '2023-11-01 19:00:00', '2023-11-01 21:30:00', 2),
   (9, '요리 수업', '건강한 요리 수업 참여', '2023-12-01 18:30:00', '2023-12-01 20:30:00', 3),
   (10, '송년회', '회사 송년회 참석', '2023-12-31 19:00:00', '2023-12-31 22:00:00', 1),
-  (11, '새해 계획', '새해 계획 수립', '2024-01-01 10:00:00', '2024-01-01 12:00:00', 2),
+  (11, '새해 계획', '새해 계획 수립', '2024-01-01 10:00:00', '2024-01-01 12:00:00', 4),
   (12, '등산', '주말 등산 모임', '2024-02-01 08:00:00', '2024-02-01 13:00:00', 3),
   (13, '문화 행사', '지역 문화 행사 참여', '2024-03-01 15:00:00', '2024-03-01 18:00:00', 1),
   (14, '독서 모임', '책 읽기 모임 진행', '2024-04-01 19:30:00', '2024-04-01 21:30:00', 2),
-  (15, '자원봉사', '지역 봉사 활동 참여', '2024-05-01 09:00:00', '2024-05-01 12:00:00', 3),
+  (15, '자원봉사', '지역 봉사 활동 참여', '2024-05-01 09:00:00', '2024-05-01 12:00:00', 6),
   (16, '취미 활동', '취미 활동 시간 가지기', '2024-06-01 14:00:00', '2024-06-01 16:00:00', 1),
   (17, '여행 준비', '여름 휴가 여행 준비', '2024-07-01 20:00:00', '2024-07-01 22:00:00', 2),
-  (18, '건강 검진', '정기 건강 검진 받기', '2024-08-01 09:00:00', '2024-08-01 10:30:00', 3),
+  (18, '건강 검진', '정기 건강 검진 받기', '2024-08-01 09:00:00', '2024-08-01 10:30:00', 10),
   (19, '동호회 모임', '취미 동호회 모임 참여', '2024-09-01 19:00:00', '2024-09-01 21:00:00', 1),
-  (20, '교육 수강', '새로운 기술 교육 수강', '2024-10-01 14:00:00', '2024-10-01 17:00:00', 2);
+  (20, '교육 수강', '새로운 기술 교육 수강', '2024-10-01 14:00:00', '2024-10-01 17:00:00', 12);
 
 -- BucketList 테이블에 데이터 삽입  
 INSERT INTO BucketList (
@@ -335,73 +336,37 @@ INSERT INTO BucketList (
 (20, '마라톤 완주', '하프 마라톤부터 풀코스까지 도전!', '2025-05-05 10:50:00', 204, 5, 30, 21, 10);
 
 -- Friend 테이블에 데이터 삽입
-INSERT INTO Friend ( friend_id, friend_name, friend_date, user_no) VALUES
-(1001, '지수', '2025-05-01 12:00:00', 1),
-(1002, '민재', '2025-05-03 15:30:00', 1),
-(1003, '서현', '2025-05-05 11:20:00', 2),
-(1004, '유진', '2025-05-07 10:00:00', 2),
-(1005, '정후', '2025-05-10 09:10:00', 3),
-(1006, '하늘', '2025-05-12 13:40:00', 3),
-(1007, '지민', '2025-05-15 16:00:00', 4),
-(1008, '은비', '2025-05-16 17:20:00', 4),
-(1009, '태훈', '2025-05-20 14:00:00', 5),
-(1010, '유나','2025-05-21 09:30:00', 5),
-(1011, '시우','2025-05-25 12:10:00', 6),
-(1012, '다은','2025-05-27 10:45:00', 6),
-(1013, '도윤','2025-05-29 08:50:00', 7),
-(1014, '하람','2025-06-01 14:20:00', 7),
-(1015, '서준','2025-06-02 13:00:00', 8),
-(1016, '예린','2025-06-04 10:00:00', 8),
-(1017, '지한','2025-06-07 11:30:00', 9),
-(1018, '하영','2025-06-09 09:15:00', 9),
-(1019, '민서','2025-06-11 16:40:00', 10),
-(1020, '정민','2025-06-13 17:50:00', 10);
-
--- Goal 테이블에 데이터 삽입
-INSERT INTO Goal ( goal_title ) VALUES
-('세계 일주'),
-('매일 일기 쓰기'),
-('매주 책 한 권 읽기'),
-('5kg 감량하기'),
-('하루 1시간 운동'),
-('영어 회화 마스터'),
-('IT 자격증 따기'),
-('블로그 100일 연속 포스팅'),
-('친구에게 감사 표현하기'),
-('한 달간 커피 안 마시기'),
-('금연 도전하기'),
-('아침 6시 기상'),
-('하루 10,000보 걷기'),
-('하루 한 끼 샐러드 먹기'),
-('요리 10개 배우기'),
-('경제 뉴스 매일 보기'),
-('1년 예산 계획 세우기'),
-('카페인 줄이기'),
-('MBTI 친구들과 여행가기'),
-('가족과 캠핑가기');
+INSERT INTO Friend (friend_no, friend_name, friend_date, user_no) 
+VALUES
+(1, '지수', '2025-05-01 12:00:00', 1),
+(2, '민재', '2025-05-03 15:30:00', 1),
+(3, '서현', '2025-05-05 11:20:00', 2),
+(4, '유진', '2025-05-07 10:00:00', 2),
+(5, '정후', '2025-05-10 09:10:00', 3),
+(6, '하늘', '2025-05-12 13:40:00', 3),
+(7, '지민', '2025-05-15 16:00:00', 4),
+(8, '은비', '2025-05-16 17:20:00', 4),
+(9, '태훈', '2025-05-20 14:00:00', 5),
+(10, '유나', '2025-05-21 09:30:00', 5),
+(11, '시우', '2025-05-25 12:10:00', 6),
+(12, '다은', '2025-05-27 10:45:00', 6),
+(13, '도윤', '2025-05-29 08:50:00', 7),
+(14, '하람', '2025-06-01 14:20:00', 7),
+(15, '서준', '2025-06-02 13:00:00', 8),
+(16, '예린', '2025-06-04 10:00:00', 8),
+(17, '지한', '2025-06-07 11:30:00', 9),
+(18, '하영', '2025-06-09 09:15:00', 9),
+(19, '민서', '2025-06-11 16:40:00', 10),
+(20, '정민', '2025-06-13 17:50:00', 10);
 
 -- Goalshared 테이블에 데이터 삽입
-INSERT INTO Goalshared (friend_no, goal_no) VALUES
-(1, 1), (1, 2), (1, 3),
-(2, 2), (2, 4), (2, 5),
-(3, 1), (3, 6), (3, 7),
-(4, 3), (4, 8),
-(5, 4), (5, 9), (5, 10),
-(6, 6), (6, 11),
-(7, 7), (7, 12), (7, 13),
-(8, 5), (8, 14), (8, 15),
-(9, 8), (9, 16),
-(10, 9), (10, 17), (10, 18),
-(11, 10), (11, 19),
-(12, 11), (12, 20),
-(13, 12), (13, 13),
-(14, 14), (14, 15), (14, 1),
-(15, 16), (15, 2),
-(16, 17), (16, 3), (16, 4),
-(17, 18), (17, 5),
-(18, 19), (18, 6),
-(19, 20), (19, 7),
-(20, 1), (20, 2), (20, 8);
+INSERT INTO Goalshared (friend_no, bucket_id, shared_status)
+VALUES
+(1, 18, 'ACCEPTED'), (2, 12, 'WAITING'), (3, 16, 'REJECTED'), (4, 19, 'WAITING'),
+(12, 9, 'ACCEPTED'), (10, 2, 'ACCEPTED'), (7, 3, 'WAITING'), (14, 4, 'REJECTED'),
+(11, 5, 'REJECTED'), (19, 15, 'ACCEPTED'), (1, 7, 'ACCEPTED'), (1, 20, 'ACCEPTED'),
+(5, 11, 'WAITING'), (18, 13, 'WAITING'), (6, 5, 'REJECTED'), (1, 14, 'ACCEPTED'),
+(20, 8, 'WAITING'), (9, 6, 'ACCEPTED'), (15, 4, 'WAITING'), (8, 17, 'ACCEPTED');
 
 -- Post 테이블에 데이터 삽입
 INSERT INTO Post (board_no, board_title, board_content, board_date, board_replyYN, board_seq, board_partYN, category_code, user_no)
@@ -428,30 +393,54 @@ VALUES
   (20, '교육 수강 후기', '새로운 기술 교육 수강했습니다', '2024-10-01 14:30:00', 'Y', 1, 'Y', 10, 2);
   
 -- Participant 테이블에 데이터 삽입
-INSERT INTO Participant (join_no, join_name, join_limit, join_period, join_title, join_contents, join_confirmedYN, bucket_id, friend_no, user_no)
+INSERT INTO Participant (join_no, join_name, join_limit, join_period, join_title, join_contents, bucket_id, user_no)
 VALUES
-  (1, '홍길동', 10, '2023-04-01 10:00:00', '프로젝트 참여', '프로젝트 참여자 모집', 'Y', 1, 1, 1),
-  (2, '김철수', 8, '2023-05-01 15:00:00', '제주도 여행', '제주도 여행 참여자 모집', 'Y', 2, 2, 2),
-  (3, '이영희', 15, '2023-03-15 08:00:00', '운동 모임', '운동 모임 참여자 모집', 'Y', 3, 3, 3),
-  (4, '박민영', 12, '2023-06-01 14:00:00', '프로젝트 기획', '프로젝트 기획 팀 모집', 'Y', 4, 1, 2),
-  (5, '김수진', 9, '2023-07-15 18:00:00', '제주도 여행', '제주도 여행 추가 모집', 'Y', 5, 2, 3),
-  (6, '이철호', 18, '2023-08-01 09:30:00', '운동 클럽', '운동 클럽 회원 모집', 'Y', 6, 3, 1),
-  (7, '최영준', 14, '2023-09-30 13:00:00', '세미나 참여', '세미나 참여자 모집', 'Y', 7, 1, 2),
-  (8, '김지수', 11, '2023-10-15 19:30:00', '영화 관람', '영화 관람 모임 참여자 모집', 'Y', 8, 2, 3),
-  (9, '박소현', 16, '2023-11-01 18:00:00', '요리 모임', '요리 모임 회원 모집', 'Y', 9, 3, 1),
-  (10, '이민호', 13, '2023-12-20 18:30:00', '송년회', '송년회 참석자 모집', 'Y', 10, 1, 2),
-  (11, '김태우', 10, '2023-12-31 09:45:00', '새해 계획', '새해 계획 수립 모임', 'Y', 11, 2, 3),
-  (12, '박지영', 15, '2024-01-15 07:30:00', '등산 모임', '등산 모임 참여자 모집', 'Y', 12, 3, 1),
-  (13, '최민석', 12, '2024-02-01 14:45:00', '문화 행사', '문화 행사 참여자 모집', 'Y', 13, 1, 2),
-  (14, '김은지', 9, '2024-03-01 19:00:00', '독서 모임', '독서 모임 회원 모집', 'Y', 14, 2, 3),
-  (15, '이준호', 17, '2024-04-01 08:30:00', '봉사 활동', '봉사 활동 참여자 모집', 'Y', 15, 3, 1),
-  (16, '박민지', 11, '2024-05-01 13:30:00', '취미 활동', '취미 활동 모임 참여자 모집', 'Y', 16, 1, 2),
-  (17, '김성민', 14, '2024-06-15 19:30:00', '여행 준비', '여행 준비 모임 참여자 모집', 'Y', 17, 2, 3),
-  (18, '이지원', 10, '2024-07-15 08:45:00', '건강 검진', '건강 검진 참여자 모집', 'Y', 18, 3, 1),
-  (19, '최지혜', 13, '2024-08-01 18:30:00', '동호회 모임', '동호회 모임 참여자 모집', 'Y', 19, 1, 2),
-  (20, '김민수', 12, '2024-09-15 13:45:00', '교육 수강', '교육 수강 신청자 모집', 'Y', 20, 2, 3);
-  
-  -- Upload 테이블에 데이터 삽입
+  (1, '홍길동', 10, '2023-04-01 10:00:00', '프로젝트 참여', '프로젝트 참여자 모집',1, 1),
+  (2, '김철수', 8, '2023-05-01 15:00:00', '제주도 여행', '제주도 여행 참여자 모집',2, 2),
+  (3, '이영희', 15, '2023-03-15 08:00:00', '운동 모임', '운동 모임 참여자 모집',3, 3),
+  (4, '박민영', 12, '2023-06-01 14:00:00', '프로젝트 기획', '프로젝트 기획 팀 모집',1, 2),
+  (5, '김수진', 9, '2023-07-15 18:00:00', '제주도 여행', '제주도 여행 추가 모집',2, 3),
+  (6, '이철호', 18, '2023-08-01 09:30:00', '운동 클럽', '운동 클럽 회원 모집',3, 1),
+  (7, '최영준', 14, '2023-09-30 13:00:00', '세미나 참여', '세미나 참여자 모집',1, 2),
+  (8, '김지수', 11, '2023-10-15 19:30:00', '영화 관람', '영화 관람 모임 참여자 모집',2, 3),
+  (9, '박소현', 16, '2023-11-01 18:00:00', '요리 모임', '요리 모임 회원 모집',3, 1),
+  (10, '이민호', 13, '2023-12-20 18:30:00', '송년회', '송년회 참석자 모집',1, 2),
+  (11, '김태우', 10, '2023-12-31 09:45:00', '새해 계획', '새해 계획 수립 모임',2, 3),
+  (12, '박지영', 15, '2024-01-15 07:30:00', '등산 모임', '등산 모임 참여자 모집',3, 1),
+  (13, '최민석', 12, '2024-02-01 14:45:00', '문화 행사', '문화 행사 참여자 모집',1, 2),
+  (14, '김은지', 9, '2024-03-01 19:00:00', '독서 모임', '독서 모임 회원 모집',2, 3),
+  (15, '이준호', 17, '2024-04-01 08:30:00', '봉사 활동', '봉사 활동 참여자 모집',3, 1),
+  (16, '박민지', 11, '2024-05-01 13:30:00', '취미 활동', '취미 활동 모임 참여자 모집',1, 2),
+  (17, '김성민', 14, '2024-06-15 19:30:00', '여행 준비', '여행 준비 모임 참여자 모집',2, 3),
+  (18, '이지원', 10, '2024-07-15 08:45:00', '건강 검진', '건강 검진 참여자 모집',3, 1),
+  (19, '최지혜', 13, '2024-08-01 18:30:00', '동호회 모임', '동호회 모임 참여자 모집',1, 2),
+  (20, '김민수', 12, '2024-09-15 13:45:00', '교육 수강', '교육 수강 신청자 모집',2, 3);
+
+-- JoinRequest 테이블에 데이터 삽입
+ INSERT INTO JoinRequest (request_no, user_no, bucket_id, confirmedYN, request_date)
+ VALUES
+(1, 10, 4, 'Y', NOW()),
+(2, 3, 2, 'Y', NOW()),
+(3, 6, 4, 'Y', NOW()),
+(4, 15, 1, 'N', NOW()),
+(5, 14, 16, 'Y', NOW()),
+(6, 13, 20, 'N', NOW()),
+(7, 8, 10, 'N', NOW()),
+(8, 16, 18, 'Y', NOW()),
+(9, 17, 5, 'Y', NOW()),
+(10, 4, 11, 'Y', NOW()),
+(11, 6, 13, 'N', NOW()),
+(12, 3, 17, 'N', NOW()),
+(13, 2, 12, 'Y', NOW()),
+(14, 8, 14, 'N', NOW()),
+(15, 15, 16, 'N', NOW()),
+(16, 4, 1, 'Y', NOW()),
+(17, 7, 15, 'Y', NOW()),
+(18, 5, 8, 'Y', NOW()),
+(19, 20, 10, 'N', NOW()),
+(20, 15, 18, 'Y', NOW());
+ 
+-- Upload 테이블에 데이터 삽입
 INSERT INTO Upload (file_number, file_content, file_location, board_no)
 VALUES
   (1, '회의록.pdf', '/uploads/meeting/', 1),
@@ -500,54 +489,56 @@ VALUES
   (20, 2, '제주도 여행 즐겁게 다녀오세요.', '2023-06-22 17:00:00', 3);
   
   -- BookMark 테이블에 데이터 삽입
-INSERT INTO BookMark (bookmark_no, board_no, bucket_id, user_no)
+INSERT INTO BookMark (bookmark_no, bucket_id, user_no)
 VALUES
-  (1, 1, 1, 2),
-  (2, 2, 2, 3),
-  (3, 3, 3, 1),
-  (4, 4, 1, 3),
-  (5, 5, 2, 1),
-  (6, 6, 3, 2),
-  (7, 7, 1, 1),
-  (8, 8, 2, 3),
-  (9, 9, 3, 2),
-  (10, 10, 1, 3),
-  (11, 11, 2, 1),
-  (12, 12, 3, 2),
-  (13, 13, 1, 2),
-  (14, 14, 2, 3),
-  (15, 15, 3, 1),
-  (16, 16, 1, 3),
-  (17, 17, 2, 2),
-  (18, 18, 3, 1),
-  (19, 19, 1, 2),
-  (20, 20, 2, 3);
+  (1, 1, 2),
+  (2, 2, 3),
+  (3, 3, 1),
+  (4, 1, 3),
+  (5, 2, 1),
+  (6, 3, 2),
+  (7, 1, 1),
+  (8, 2, 3),
+  (9, 3, 2),
+  (10, 1, 3),
+  (11, 2, 1),
+  (12, 3, 2),
+  (13, 1, 2),
+  (14, 2, 3),
+  (15, 3, 1),
+  (16, 1, 3),
+  (17, 2, 2),
+  (18, 3, 1),
+  (19, 1, 2),
+  (20, 2, 3);
 
 -- MileStone 테이블에 데이터 삽입  
-INSERT INTO MileStone (milestone_id, milestone_title, milestone_contents, milestone_date, milestone_progress, bucket_id) VALUES
-(1, '여권 발급', '혼자 여행을 위한 여권을 발급받는다.', '2025-07-01 10:00:00', 100, 1),
-(2, '항공권 예약', '목적지까지의 항공권을 예약한다.', '2025-07-10 14:00:00', 80, 1),
-(3, '여행 경로 계획', '여행 동안 이동할 경로를 정한다.', '2025-07-15 09:30:00', 60, 1),
-(4, '체력 훈련 시작', '마라톤을 위한 체력 훈련을 시작한다.', '2025-06-01 07:00:00', 40, 2),
-(5, '10km 완주 연습', '10km 마라톤 완주 연습 실시.', '2025-06-15 06:30:00', 20, 2),
-(6, '마라톤 참가 신청', '풀코스 마라톤 대회에 참가 신청한다.', '2025-07-05 12:00:00', 0, 2),
-(7, '한식 조리사 학원 등록', '자격증을 위해 요리 학원 등록.', '2025-08-01 10:00:00', 100, 3),
-(8, '기초 실습 수료', '기초 요리 실습 수료 완료.', '2025-08-10 11:00:00', 100, 3),
-(9, '조리사 시험 접수', '조리사 자격증 시험에 접수한다.', '2025-08-20 13:00:00', 50, 3),
-(10, '영어 회화반 등록', '해외 취업을 위한 영어 회화 수업 등록.', '2025-06-10 17:00:00', 100, 4),
-(11, '이력서 영문 작성', '영문 이력서를 완성한다.', '2025-06-20 15:00:00', 70, 4),
-(12, '취업 사이트 가입', '링크드인, 잡서치 등에 가입한다.', '2025-07-01 11:00:00', 50, 4),
-(13, '자전거 구매', '산악 자전거를 구매한다.', '2025-05-01 10:00:00', 100, 5),
-(14, '주말 훈련 4회 완수', '총 4회 자전거 훈련을 완료한다.', '2025-05-25 09:00:00', 75, 5),
-(15, '강원도 라이딩 계획', '강원도로 라이딩 일정을 계획한다.', '2025-06-01 08:00:00', 30, 5),
-(16, '독서 리스트 정리', '1년간 읽고 싶은 책 리스트 작성.', '2025-01-05 18:00:00', 100, 6),
-(17, '월별 독서량 달성', '매월 2권 이상 책 읽기.', '2025-01-31 20:00:00', 80, 6),
-(18, '독후감 작성', '읽은 책들에 대한 독후감 정리.', '2025-02-28 19:00:00', 60, 6),
-(19, '사진 촬영 연습', '스튜디오에서 기본 촬영 기술 연습.', '2025-03-01 14:00:00', 100, 7),
-(20, '포트폴리오 제작', '사진 포트폴리오를 제작한다.', '2025-04-10 16:00:00', 70, 7);
+INSERT INTO MileStone (milestone_id, milestone_title, milestone_contents, milestone_date, milestone_end_date, milestone_progress, bucket_id) 
+VALUES
+(1, '여권 발급', '혼자 여행을 위한 여권을 발급받는다.', '2025-07-01 10:00:00', '2026-07-01 10:00:00', 100, 1),
+(2, '항공권 예약', '목적지까지의 항공권을 예약한다.', '2025-07-10 14:00:00', '2026-07-01 10:00:00', 80, 1),
+(3, '여행 경로 계획', '여행 동안 이동할 경로를 정한다.', '2025-07-15 09:30:00', '2026-07-01 10:00:00', 60, 1),
+(4, '체력 훈련 시작', '마라톤을 위한 체력 훈련을 시작한다.', '2025-06-01 07:00:00', '2027-07-01 10:00:00', 40, 2),
+(5, '10km 완주 연습', '10km 마라톤 완주 연습 실시.', '2025-06-15 06:30:00', '2030-07-01 10:00:00', 20, 2),
+(6, '마라톤 참가 신청', '풀코스 마라톤 대회에 참가 신청한다.', '2025-07-05 12:00:00', '2029-07-01 10:00:00', 0, 2),
+(7, '한식 조리사 학원 등록', '자격증을 위해 요리 학원 등록.', '2025-08-01 10:00:00', '2026-07-01 10:00:00', 100, 3),
+(8, '기초 실습 수료', '기초 요리 실습 수료 완료.', '2025-08-10 11:00:00', '2029-07-01 10:00:00', 100, 3),
+(9, '조리사 시험 접수', '조리사 자격증 시험에 접수한다.', '2025-08-20 13:00:00', '2028-07-01 10:00:00', 50, 3),
+(10, '영어 회화반 등록', '해외 취업을 위한 영어 회화 수업 등록.', '2025-06-10 17:00:00', '2027-07-01 10:00:00', 100, 4),
+(11, '이력서 영문 작성', '영문 이력서를 완성한다.', '2025-06-20 15:00:00', '2026-07-01 10:00:00', 70, 4),
+(12, '취업 사이트 가입', '링크드인, 잡서치 등에 가입한다.', '2025-07-01 11:00:00', '2028-07-01 10:00:00', 50, 4),
+(13, '자전거 구매', '산악 자전거를 구매한다.', '2025-05-01 10:00:00', '2027-07-01 10:00:00', 100, 5),
+(14, '주말 훈련 4회 완수', '총 4회 자전거 훈련을 완료한다.', '2025-05-25 09:00:00', '2026-07-01 10:00:00', 75, 5),
+(15, '강원도 라이딩 계획', '강원도로 라이딩 일정을 계획한다.', '2025-06-01 08:00:00', '2027-07-01 10:00:00', 30, 5),
+(16, '독서 리스트 정리', '1년간 읽고 싶은 책 리스트 작성.', '2025-01-05 18:00:00', '2028-07-01 10:00:00', 100, 6),
+(17, '월별 독서량 달성', '매월 2권 이상 책 읽기.', '2025-01-31 20:00:00', '2028-07-01 10:00:00', 80, 6),
+(18, '독후감 작성', '읽은 책들에 대한 독후감 정리.', '2025-02-28 19:00:00', '2028-07-01 10:00:00', 60, 6),
+(19, '사진 촬영 연습', '스튜디오에서 기본 촬영 기술 연습.', '2025-03-01 14:00:00', '2028-07-01 10:00:00', 100, 7),
+(20, '포트폴리오 제작', '사진 포트폴리오를 제작한다.', '2025-04-10 16:00:00', '2029-07-01 10:00:00', 70, 7);
 
 -- BucketListComment 테이블에 데이터 삽입 
-INSERT INTO BucketListComment (bcomment_id, bucket_comment, bcomment_date, bucket_id, join_no, user_no) VALUES
+INSERT INTO BucketListComment (bcomment_id, bucket_comment, bcomment_date, bucket_id, join_no, user_no) 
+VALUES
 (1, '저도 이 버킷 하고 있어요! 화이팅!', '2025-07-01 10:15:00', 1, 1, 2),
 (2, '정말 멋진 도전이에요 👍', '2025-07-01 12:10:00', 2, 2, 3),
 (3, '저도 함께 해보고 싶네요!', '2025-07-02 09:00:00', 3, 3, 4),
@@ -616,27 +607,50 @@ VALUES
   (18, '2024-08-01 09:30:00', 18, 1, 18),
   (19, '2024-09-01 16:00:00', 19, 2, 19),
   (20, '2024-10-01 14:15:00', 20, 3, 20);
-  
--- TimeLine 테이블에 데이터 삽입
-INSERT INTO TimeLine (time_id, time_title, time_contents, time_date, schedule_no)
-VALUES
-  (1, '회의 준비', '회의 자료 준비', '2023-04-30 09:30:00', 1),
-  (2, '생일 축하 메시지', '친구에게 생일 축하 메시지 보내기', '2023-06-15 18:00:00', 2),
-  (3, '운동 일지 작성', '운동 내용 기록하기', '2023-04-01 07:15:00', 3),
-  (4, '프로젝트 계획 수립', '프로젝트 일정 및 목표 수립', '2023-06-30 14:00:00', 4),
-  (5, '제주도 여행 준비', '여행 일정 및 숙소 예약', '2023-07-15 20:00:00', 5),
-  (6, '필라테스 클래스 참여', '필라테스 수업 참여', '2023-08-01 09:00:00', 6),
-  (7, '세미나 자료 정리', '세미나 내용 정리 및 공유', '2023-09-30 13:30:00', 7),
-  (8, '영화 관람 후 토론', '영화 관람 후 의견 공유', '2023-10-15 19:00:00', 8),
-  (9, '요리 레시피 공유', '건강한 요리법 공유', '2023-11-01 18:30:00', 9),
-  (10, '송년회 준비', '송년회 행사 준비', '2023-12-20 19:00:00', 10),
-  (11, '새해 계획 수립', '새해 계획 및 목표 설정', '2023-12-31 10:00:00', 11),
-  (12, '등산 코스 확인', '등산 코스 및 준비물 확인', '2024-01-15 08:00:00', 12),
-  (13, '문화 행사 참여', '지역 문화 행사 참여', '2024-02-01 15:00:00', 13),
-  (14, '독서 모임 준비', '독서 모임 진행 준비', '2024-03-01 19:30:00', 14),
-  (15, '봉사 활동 참여', '지역 봉사 활동 참여', '2024-04-01 09:00:00', 15),
-  (16, '취미 활동 계획', '취미 활동 계획 수립', '2024-05-01 14:00:00', 16),
-  (17, '여행 준비 점검', '여행 준비 사항 점검', '2024-06-15 20:00:00', 17),
-  (18, '건강 검진 예약', '정기 건강 검진 예약', '2024-07-15 09:00:00', 18),
-  (19, '동호회 모임 참여', '취미 동호회 모임 참여', '2024-08-01 19:00:00', 19),
-  (20, '교육 수강 준비', '새로운 기술 교육 수강 준비', '2024-09-15 14:00:00', 20);
+
+ -- recommend 테이블 데이터 삽입
+ INSERT INTO Recommend (rec_no, user_no, bucket_id)
+ VALUES
+(1, 6, 10),
+(2, 20, 2),
+(3, 7, 19),
+(4, 9, 10),
+(5, 5, 15),
+(6, 16, 4),
+(7, 4, 1),
+(8, 1, 13),
+(9, 17, 10),
+(10, 14, 12),
+(11, 1, 2),
+(12, 15, 10),
+(13, 4, 16),
+(14, 20, 15),
+(15, 8, 6),
+(16, 5, 13),
+(17, 3, 19),
+(18, 16, 2),
+(19, 14, 18),
+(20, 5, 8);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-- 참여제한인원수 조회
+-- 참여신청 여부
+-- 참여제한인원수 수정
+-- 참여자 모집 삭제
