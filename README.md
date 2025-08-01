@@ -289,7 +289,7 @@
 ▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
 ## 🧪 테스트 케이스 시연
 
-### 회원
+### 🙍‍♂️ 회원
 
 <details>
   <summary><b>회원</b></summary>
@@ -371,7 +371,7 @@
 </details>
 
 
-### 🎈 버킷리스트
+### 🪣 버킷리스트
 <details>
   <summary><b>버킷리스트</b></summary>
   <div markdown="1">
@@ -466,7 +466,7 @@
   </div>
 </details>
 
-### 🎈 친구 및 참여자
+### 🤝 친구 및 참여자
 <details>
   <summary><b>친구</b></summary>
   <div markdown="1">
@@ -531,7 +531,7 @@
   </div>
 </details>
 
-### 🎈 게시글
+### 📬 게시글
 <details>
   <summary> <b>게시글</b></summary>
 <div markdown="1">
