@@ -289,7 +289,100 @@
 ▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
 ## 🧪 테스트 케이스 시연
 
+### 🎈 버킷리스트
+<details>
+  <summary><b>버킷리스트</b></summary>
+  <div markdown="1">
 
+  <details>
+    <summary>버킷리스트 작성</summary>
+    <img src ="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 생성 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 조회 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 추천</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 추천 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 북마크 등록</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 북마크 추가 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 북마크 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 북마크 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트에 댓글 작성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 작성 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트의 댓글 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트의 댓글 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 삭제 기능.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+<details>
+  <summary><b>마일스톤</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>마일스톤 생성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 추가 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 조회 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 진행률 변경</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 진행률 변경 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 완료 처리</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 완료처리 기능.gif" width="600" />
+  </details>
+
+  </div>
+</details>
 
 ### 🎈 친구 및 참여자
 <details>
