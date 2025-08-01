@@ -1,11 +1,14 @@
 -- MileStone Query
 -- -------------------------------------------------------------- 
 -- MileStone 생성 기능
+DROP PROCEDURE CreateMilestone;
+
 DELIMITER //
 
 CREATE PROCEDURE CreateMilestone (
        IN p_title VARCHAR(255)
      , IN p_contents TEXT
+     , IN p_date datetime
      , IN p_end_date DATETIME
      , IN p_progress INT
      , IN p_bucket_id INT
@@ -23,7 +26,7 @@ BEGIN
           p_title
         , p_contents
         , NOW()                  -- 생성 시간은 현재 시간
-        , p_end_date			      -- 종료 시간은 default 0 
+        , p_end_date			      -- 
         , IFNULL(p_progress, 0)  -- 기본값 0
         , p_bucket_id
     );
@@ -38,11 +41,12 @@ SET @new_mid = 0;
 
 -- 마일스톤 생성 호출
 CALL CreateMilestone(
-    '마일스톤에 데이터 넣기4'
-  , '마일스톤 내용입니다4'
-  , NULL
-  , NULL
-  , 21        -- bucket_id
+    '세계여행 - 일본여행'
+  , '일본 여행중~'
+  , NOW()     -- 시작날짜
+  , NULL      -- 종료날짜
+  , NULL      -- 진행률
+  , 1        -- bucket_id
   , @new_mid
 );
 
@@ -51,6 +55,22 @@ SELECT *
   FROM milestone
  where milestone_id = @new_mid;
 
+SELECT 
+       b.bucket_id           AS '버킷번호'
+     , b.bucket_title        AS '버킷제목'
+     , m.milestone_title     AS '마일스톤제목'
+     , m.milestone_contents  AS '마일스톤내용'
+     , m.milestone_date      AS '시작일'
+     , m.milestone_end_date  AS '종료일'
+     , m.milestone_progress  AS '진행률'
+FROM 
+    BucketList b
+JOIN 
+    MileStone m ON b.bucket_id = m.bucket_id
+WHERE 
+    b.bucket_id = 1;  -- 보고 싶은 버킷리스트 ID
+
+SELECT * FROM milestone;
 -- -------------------------------------------------------------- 
 -- MileStone 조회 기능
 DELIMITER //
@@ -69,7 +89,7 @@ DELIMITER ;
 
 
 -- 1. 마일스톤 조회
-CALL GetMilestone(20);
+CALL GetMilestone(19);
  
 
 
@@ -100,13 +120,9 @@ DELIMITER ;
 -- 1. 마일스톤 제목,내용 수정하기
 CALL UpdateMilestone(
        22                        -- 수정할 milestone_id
-     , '마일스톤 제목 수정하기'
-     , '수정된 내용입니다.'
+     , '동아시아 여행 - 중국'
+     , '일본이 아니라 중국으로 여행을 갑니다~'
 );
-
--- 2. 수정된 제목과 내용 확인
-SELECT * FROM milestone WHERE milestone_id = 22;
-
 
 -- -------------------------------------------------------------
 -- MileStone 진행률 변경(기존보다 낮게 불가능, 0~100 사이의 값만 가능)
@@ -143,7 +159,8 @@ BEGIN
 
     -- 4. 기존보다 낮은 값이면 에러
     ELSEIF p_new_progress < v_current_progress THEN
-        SET v_error_message = CONCAT('진행률은 기존보다 낮을 수 없습니다. 현재 진행률: ', CAST(v_current_progress AS CHAR));
+        SET v_error_message = CONCAT('진행률은 기존보다 낮을 수 없습니다. 현재 진행률: '
+		                        , CAST(v_current_progress AS CHAR));
         SIGNAL SQLSTATE '45000'
         SET MESSAGE_TEXT = v_error_message;
 
@@ -169,10 +186,12 @@ DELIMITER ;
 
 
 -- 1. MileStone의 진행률 변경
-CALL UpdateMilestoneProgress(17, 100);  -- milestone_id=17 → 100%로 진행률 수정
+CALL UpdateMilestoneProgress(22, 58);  -- milestone_id / milestone_progress, 
 
--- 2. 버킷리스트의 MileStone 진행률 변경 확인
-SELECT * FROM bucketlist WHERE bucket_id = 6;
+-- 2. 기존 진행률보다 낮은 값 입력 -> error
+CALL UpdateMilestoneProgress(22, 40);  -- milestone_id / milestone_progress, 
+
+
 
 -- -------------------------------------------------------------- 
 -- MileStone 완료 기능(종료일, 진행도 100)
@@ -211,8 +230,7 @@ DELIMITER ;
 -- 1. MileStone 완료 처리
 CALL CompleteMilestoneSimple(22); 
 
--- 2. 버킷리스트의 마일스톤 진행률이 100인지 확인
-SELECT * FROM bucketlist WHERE bucket_id = 21;
+
 
 -- -------------------------------------------------------------- 
 -- MileStone 삭제 기능
@@ -240,7 +258,8 @@ DELIMITER ;
 
 -- 1. 마일스톤 삭제 실행
 CALL DeleteMilestone(22);
+-- 2. 삭제 여부 확인
+CALL GetMilestone(22);
 
--- -----------------------------
 
 
