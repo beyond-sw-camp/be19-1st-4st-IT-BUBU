@@ -1,8 +1,27 @@
-## BUBU  : "나의 꿈, 너의 도전, 우리의 BUBU"
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:70%;" />
-## 📌프로젝트 소개
+## BUBU  : 나의 꿈, 너의 도전, 우리의 BUBU
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:50%;" />
+
+## 📖 목차
+
+#### [📌 프로젝트 소개](#-프로젝트-소개)  <br>
+#### [🪣 프로젝트 배경](#-프로젝트-배경)  <br>
+#### [😊 조원 소개](#-조원-소개)  <br>
+#### [⭐ 주요 기능](#-주요-기능)  <br>
+#### [🛠️ 기술 스택](#🛠️-기술-스택)  <br>
+#### [📊 요구사항 명세서](#-요구사항-명세서)  <br>
+#### [🔗 UML](#-uml)  <br>
+#### [📊 테스트 CASE](#-테스트-case)<br>
+#### [📊 DB 설계](#-db-설계)  <br>
+#### [📑 테이블 정의서](#-테이블-정의서)  <br>
+#### [🔭 동료 평가](#-동료-평가)  <br>
+
+---
 
 
+
+## 📌 **프로젝트 소개**
+
+<br>
 
 
 **인생에서 꼭 이루고 싶은 소중한 목표들을 담아내는 버킷리스트 플랫폼입니다.**
@@ -31,9 +50,9 @@
 📅 **꾸준한 실천을 돕는 기능들**: 마일스톤 설정, 달성 체크, 타임라인 시각화 등으로 실천을 도와줍니다.<br>
 
 
+----
 
-
-# 🪣 프로젝트 배경
+## 🪣 프로젝트 배경
 <div style="display: flex; justify-content: center; gap: 20px;">
   <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%84%A4%EB%AC%B82.jpg" width="300" />
   <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%B0%B0%EA%B2%BD%20%EC%82%AC%EC%A7%84.jpg" width="300" />
@@ -51,6 +70,8 @@
 ## (3) 목표 달성 과정을 시각적으로 기록하고 공유하고 싶은 니즈
 - SNS가 생활의 중요한 부분이 되면서, 많은 사용자가 자신의 버킷리스트 도전 과정을 사진, 후기, 동영상 등 시각적인 형태로 기록하고 공유하기를 원합니다.
 - 단순한 목표 달성을 넘어, 그 과정 자체를 즐기고 다른 사람들과 소통하며 동기부여를 받는 문화가 확산되고 있습니다. 이에 따라, 사용자들이 쉽고 매력적으로 경험을 공유할 수 있는 플랫폼의 필요성이 증가하고 있습니다.
+
+---
 
 ## 😊 조원 소개
 <table style="width:100%;">
@@ -130,6 +151,8 @@
 </table>
 
 <br>
+
+---
 
 ## ⭐ 주요 기능
 
@@ -228,42 +251,361 @@
 <summary><b> &nbsp; 프로필 관리 </summary>
 <div markdown=1>
 
-- 닉네임, 사진, 한 줄 소개, 등급, 친구구 수 조회
+- 닉네임, 사진, 한 줄 소개, 등급, 친구 수 조회
 
 </div>
 </details>
 
+---
+
+## 🛠️ 기술 스택
+
+
+<img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/IntelliJIDEA-4CAF50.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
+
 
 
 ---
-## 🛠️ 기술 스택
-<img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/intellij-F08705?style=for-the-badge&logo=diagrams.net&logoColor=black" />
-
-## 📁 프로젝트 구조
-
 
 ## 📊 요구사항 명세서
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:85%;" />
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_2.png" style="width:85%;" />
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:70%;" />
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_2.png" style="width:70%;" />
 
  ▶︎ [요구사항 명세서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?gid=0#gid=0)
 
+---
 
-
-# 🔗 UML
+## 🔗 UML
 
 ## 유스케이스 다이어그램
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%82%AC%EC%A7%84.png" style="width:73%;" />
 
-## 📊 테스트 CASE
 
+---
+
+## 📋 테스트 케이스 정의서
+
+▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
+## 🧪 테스트 케이스 시연
+
+### 🙍‍♂️ 회원
+
+<details>
+  <summary><b>회원</b></summary>
+  <div markdown="1">
+
+  <details><summary>로그인</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/로그인.gif" width="600" />
+  </details>
+
+  <details><summary>회원가입</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원가입.gif" width="600" />
+  </details>
+
+  <details><summary>회원탈퇴</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원탈퇴.gif" width="600" />
+  </details>
+
+  <details><summary>회원정보수정</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원정보수정.gif" width="600" />
+  </details>
+
+  <details><summary>비밀번호찾기</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/비밀번호찾기.gif" width="600" />
+  </details>
+
+  <details><summary>아이디찾기</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/아이디찾기.gif" width="600" />
+  </details>
+
+  <details><summary>신고내역확인</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/신고내역확인.gif" width="600" />
+  </details>
+
+  <details><summary>회원블랙리스트조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원블랙리스트조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원블랙리스트수정</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원블랙리스트수정.gif" width="600" />
+  </details>
+
+  <details><summary>회원개인일정조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원개인일정조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원버킷신청목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원버킷신청목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원친구목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원친구목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성게시글조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성게시글조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성댓글조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성댓글조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성버킷리스트조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성버킷리스트조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성북마크목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성북마크목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성북마크조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성북마크조회.gif" width="600" />
+  </details>
+
+  <details><summary>북마크목록삭제</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/북마크목록삭제.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+
+### 🪣 버킷리스트
+<details>
+  <summary><b>버킷리스트</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>버킷리스트 작성</summary>
+    <img src ="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 생성 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 조회 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 추천</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 추천 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 북마크 등록</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 북마크 추가 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 북마크 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 북마크 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트에 댓글 작성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 작성 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트의 댓글 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트의 댓글 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 삭제 기능.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+<details>
+  <summary><b>마일스톤</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>마일스톤 생성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 추가 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 조회 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 진행률 변경</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 진행률 변경 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 완료 처리</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 완료처리 기능.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+### 🤝 친구 및 참여자
+<details>
+  <summary><b>친구</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>친구 추가, 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/친구%20추가,삭제.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>친구 상세정보 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/친구%20상세정보조회.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>친구 목록 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/친구%20목록%20조회.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유한 버킷리스트 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유한%20버킷리스트%20조회.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유 버킷리스트 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유%20버킷리스트%20수정.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유 버킷리스트 생성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유%20버킷리스트%20생성.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>공유 버킷리스트 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/친구/공유%20버킷리스트%20삭제.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+<details>
+  <summary><b>참여자</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>참여자 관리</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/신청,%20참여자/참여자%20관리.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>참여 신청</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/신청,%20참여자/참여%20신청.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>참여 승인 및 거절</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/친구,%20참여자/신청,%20참여자/참여%20승인%20및%20거절.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+### 📬 게시글
+<details>
+  <summary> <b>게시글</b></summary>
+<div markdown="1">
+  <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>
+  <details><summary> 게시글 카테고리 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/2.categoryselect.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 작성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/3.postinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 파일첨부</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/4.fileupload.gif", width="600"> </img>
+  </details>
+  <details><summary>  게시글 수정</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/5.postupdate.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/6.postdelete.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 검색</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/7.postsearch.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 신고조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/8.postreport.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 신고하기</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/9.postreportinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/10.postcommentselect.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글 작성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/11.postcommentinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/12.postcommentdelete.gif", width="600"> </img>
+</div>
+  </details>
+</details>
+
+### 🎈 개인일정
+<details>
+  <summary> <b>개인일정</b></summary>
+<div markdown="1">
+  
+  <details><summary> 개인일정 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C(check_schedule).gif ", width="600"> </img>
+  </details>
+  <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>  
+    <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>  
+    <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>
+</details>
+
+
+
+---
 
 ## 📊 DB 설계
+
+ ▶︎ [DA# 모델링](https://github.com/4st-IT/4st-IT/tree/feature/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95-sql/modeling)
 
 # 논리 ERD
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B0%94%EC%BB%A4%ED%91%9C%EA%B8%B0%EB%B2%95.png" style="width:85%;" />
+
+---
 
 # 물리 ERD
 
@@ -271,4 +613,57 @@
 
 <br/>
 
+---
+
 ## 📑 테이블 정의서
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%AC%BC%EB%A6%AC%EB%AA%A8%EB%8D%B8%EB%A7%81.png" style="width:65%;" />
+
+---
+
+## 🔭 동료 평가
+
+## 🏇 김윤지
+
+| 평가자 | 내용 |
+|--------|------|
+| 김진호 | *** |
+| 배태용 | *** |
+| 송형석 | 윤지님은 단순히 업무적으로 뛰어난 것뿐만 아니라, 항상 팀원들을 먼저 챙기며 따뜻한 분위기를 만들어주셨습니다. 피곤한 상황에서도 밝은 에너지로 팀원들을 격려해주시고, 작은 일도 귀찮아하지 않고 도와주셔서 큰 힘이 되었습니다. |
+| 허창훈 | *** |
+
+## 🏂 김진호
+
+| 평가자 | 내용 |
+|--------|------|
+| 김윤지 | *** |
+| 배태용 | *** |
+| 송형석 | 진호님은 팀의 개발 로직과 백엔드 구조를 누구보다 잘 이해하고 있는 핵심 멤버였습니다. 복잡한 데이터 흐름이나 쿼리 구조를 효율적으로 짜는 데 큰 도움을 주셨고, 팀원들의 질문에 친절히 설명해주는 모습도 인상 깊었습니다. 또한 책임감 있게 마감 기한을 지키는 모습은 저에게도 좋은 자극이 되었습니다. | 
+| 허창훈 | *** |
+
+## 🏌️ 배태용
+
+| 평가자 | 내용 |
+|--------|------|
+| 김윤지 | *** |
+| 김진호 | *** |
+| 송형석 | 태용님은 프로젝트에서 기술적인 부분뿐 아니라 팀 분위기까지 이끌어주는 동료입니다.  팀원들에게 늘 긍정적인 에너지를 주셔서 분위기를 좋게 만들어 주셨어요. 논의 중에도 항상 다양한 아이디어를 제안해주셔서 감사했습니다. |
+| 허창훈 | *** |
+
+## 🏄‍♂️ 송형석
+
+| 평가자 | 내용 |
+|--------|------|
+| 김윤지 | *** |
+| 김진호 | *** |
+| 배태용 | *** |
+| 허창훈 | *** |
+
+## 🤾‍♂️ 허창훈
+
+| 평가자 | 내용 |
+|--------|------|
+| 김윤지 | *** |
+| 김진호 | *** |
+| 배태용 | *** |
+| 송형석 | 창훈님은 언제나 묵묵히 자기 역할을 다해주는 믿음직한 동료입니다. 본인이 맡은 부분은 철저하게 책임지고 구현하셨고, 예기치 못한 문제 상황에서도 침착하게 해결 방안을 찾아주셨습니다. 특히 DB 구조의 전반적인 내용에서 도움을 주셨습니다. 꼼꼼하고 성실한 모습에 많이 배웠습니다.|
