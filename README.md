@@ -289,6 +289,88 @@
 ▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
 ## 🧪 테스트 케이스 시연
 
+### 회원
+
+<details>
+  <summary><b>회원</b></summary>
+  <div markdown="1">
+
+  <details><summary>로그인</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/로그인.gif" width="600" />
+  </details>
+
+  <details><summary>회원가입</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원가입.gif" width="600" />
+  </details>
+
+  <details><summary>회원탈퇴</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원탈퇴.gif" width="600" />
+  </details>
+
+  <details><summary>회원정보수정</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원정보수정.gif" width="600" />
+  </details>
+
+  <details><summary>비밀번호찾기</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/비밀번호찾기.gif" width="600" />
+  </details>
+
+  <details><summary>아이디찾기</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/아이디찾기.gif" width="600" />
+  </details>
+
+  <details><summary>신고내역확인</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/신고내역확인.gif" width="600" />
+  </details>
+
+  <details><summary>회원블랙리스트조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원블랙리스트조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원블랙리스트수정</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원블랙리스트수정.gif" width="600" />
+  </details>
+
+  <details><summary>회원개인일정조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원개인일정조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원버킷신청목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원버킷신청목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원친구목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원친구목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성게시글조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성게시글조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성댓글조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성댓글조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성버킷리스트조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성버킷리스트조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성북마크목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성북마크목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성북마크조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성북마크조회.gif" width="600" />
+  </details>
+
+  <details><summary>북마크목록삭제</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/북마크목록삭제.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+
 ### 🎈 버킷리스트
 <details>
   <summary><b>버킷리스트</b></summary>
