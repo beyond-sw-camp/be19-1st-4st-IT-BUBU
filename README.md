@@ -1,8 +1,10 @@
 ## BUBU  : "나의 꿈, 너의 도전, 우리의 BUBU"
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:70%;" />
-## 📌프로젝트 소개
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:50%;" />
 
 
+📌 **프로젝트 소개**
+
+<br>
 
 
 **인생에서 꼭 이루고 싶은 소중한 목표들을 담아내는 버킷리스트 플랫폼입니다.**
@@ -228,7 +230,7 @@
 <summary><b> &nbsp; 프로필 관리 </summary>
 <div markdown=1>
 
-- 닉네임, 사진, 한 줄 소개, 등급, 친구구 수 조회
+- 닉네임, 사진, 한 줄 소개, 등급, 친구 수 조회
 
 </div>
 </details>
@@ -237,7 +239,8 @@
 
 ---
 ## 🛠️ 기술 스택
-<img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/intellij-F08705?style=for-the-badge&logo=diagrams.net&logoColor=black" />
+<img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/IntelliJIDEA-4CAF50.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
+
 
 ## 📁 프로젝트 구조
 
@@ -275,6 +278,7 @@
 
 ## 📑 테이블 정의서
 
+
 ## 🔭 동료 평가
 
 ## 🏇 김윤지
@@ -290,10 +294,10 @@
 
 | 평가자 | 내용 |
 |--------|------|
-| 김윤지 | 현업에서 일했던 경험을 바탕으로 유지 보수 측면에서 팀원들의 코드가 문제를 일으키는 경우 해결하는 데 많은 역할을 하였음. 쿼리문으로 테스트케이스를 할 때 티가 나지 않는 부분에서도 반복적인 작업을 맡아서 하면서도 묵묵히 자기 역할을 다했음. 팀원들과의 관계에서도 융화적 역할을 함. 개인적으로 도움을 많이 받은 고마운 팀원. |
-| 배태용 | 수지님도 되게 어른이세요. 항상 밝은 모습이시고 남 생각 많이 하시는게 말과 행동에서 잘 드러나세요. 되게 좋은 분이십니다. 프로젝트 활동 때 막히는 부분에 대해서 쉽게 처리하시는 모습이 굉장히 멋져보였습니다. |
-| 송형석 | SQL 문법 오류도 잘 찾아주시고, 기획적으로 잘못된 방향으로 갈 때도 적극적으로 의견을 제시해주셔서 수지님 덕분에 프로젝트를 무사히 마무리할 수 있었습니다. 다른 팀원이 잘 못 해석해주시고 필요한 추가 작업도 먼저 나서서 해주셨습니다. 매일 핫팩과 간식을 사주셔서 덕분에 따뜻한 겨울을 보낼 수 있었습니다. ❤️ |
-| 허창훈 | 항상 제가 미처 생각하지 못한 곳에서 좋은 아이디어를 제안하고, 날카로운 질문을 통해 프로젝트의 질을 끌어 올려주었습니다. 게다가, 맡은 일을 너무 잘해주셔서 한층 더 좋은 결과를 얻을 수 있었던 것 같아요. |
+| 김윤지 |  |
+| 배태용 |  |
+| 송형석 | |
+| 허창훈 | |
 
 ## 🏌️ 배태용
 
