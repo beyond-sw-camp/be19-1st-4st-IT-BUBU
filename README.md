@@ -400,26 +400,24 @@
 </details>
 
 ### 🎈 개인일정
-
 <details>
-  <summary>개인일정 삭제</summary>
-  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20삭제(del_schedule).gif" width="600" />
+  <summary> <b>개인일정</b></summary>
+<div markdown="1">
+  
+  <details><summary> 개인일정 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C(check_schedule).gif ", width="600"> </img>
+  </details>
+  <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>  
+    <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>  
+    <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>
 </details>
 
-<details>
-  <summary>개인일정 생성</summary>
-  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20생성.gif" width="600" />
-</details>
-
-<details>
-  <summary>개인일정 수정</summary>
-  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20수정.gif" width="600" />
-</details>
-
-<details>
-  <summary>개인일정 조회</summary>
-  <img src="https://raw.githubusercontent.com/4st-IT/4st-IT/main/src/assets/gif/개인일정/개인일정%20조회(check_schedule).gif" width="600" />
-</details>
 
 
 ---
