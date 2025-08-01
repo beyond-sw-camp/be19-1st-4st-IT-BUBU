@@ -1,8 +1,23 @@
 ## BUBU  : 나의 꿈, 너의 도전, 우리의 BUBU
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:50%;" />
 
+## 🔖 목차
 
-📌 **프로젝트 소개**
+#### [📌 프로젝트 소개](#프로젝트-소개)  
+#### [🪣 프로젝트 배경](#프로젝트-배경)  
+#### [😊 조원 소개](#조원-소개)  
+#### [⭐ 주요 기능](#주요-기능)  
+#### [🛠️ 기술 스택](#기술-스택)  
+#### [📁 프로젝트 구조](#프로젝트-구조)  
+#### [📊 요구사항 명세서](#요구사항-명세서)  
+#### [🔗 UML](#uml)  
+#### [📊 테스트 CASE](#테스트-case)  
+#### [📊 DB 설계](#db-설계)  
+#### [📑 테이블 정의서](#테이블-정의서)  
+#### [🔭 동료 평가](#동료-평가)  
+
+
+##📌 **프로젝트 소개**
 
 <br>
 
@@ -35,7 +50,7 @@
 
 
 
-# 🪣 프로젝트 배경
+## 🪣 프로젝트 배경
 <div style="display: flex; justify-content: center; gap: 20px;">
   <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%84%A4%EB%AC%B82.jpg" width="300" />
   <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%B0%B0%EA%B2%BD%20%EC%82%AC%EC%A7%84.jpg" width="300" />
