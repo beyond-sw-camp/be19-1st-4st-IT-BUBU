@@ -1,13 +1,13 @@
 ## BUBU  : 나의 꿈, 너의 도전, 우리의 BUBU
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%A1%9C%EA%B3%A0.png" style="width:50%;" />
 
-## 🔖 목차
+## 📖 목차
 
 #### [📌 프로젝트 소개](#-프로젝트-소개)  <br>
 #### [🪣 프로젝트 배경](#-프로젝트-배경)  <br>
 #### [😊 조원 소개](#-조원-소개)  <br>
 #### [⭐ 주요 기능](#-주요-기능)  <br>
-#### [🛠️ 기술 스택](#-기술-스택)  <br>
+#### [🛠️ 기술 스택](#🛠️-기술-스택)  <br>
 #### [📁 프로젝트 구조](#-프로젝트-구조)  <br>
 #### [📊 요구사항 명세서](#-요구사항-명세서)  <br>
 #### [🔗 UML](#-uml)  <br>
@@ -15,6 +15,9 @@
 #### [📊 DB 설계](#-db-설계)  <br>
 #### [📑 테이블 정의서](#-테이블-정의서)  <br>
 #### [🔭 동료 평가](#-동료-평가)  <br>
+
+---
+
 
 
 ## 📌 **프로젝트 소개**
@@ -48,7 +51,7 @@
 📅 **꾸준한 실천을 돕는 기능들**: 마일스톤 설정, 달성 체크, 타임라인 시각화 등으로 실천을 도와줍니다.<br>
 
 
-
+----
 
 ## 🪣 프로젝트 배경
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -68,6 +71,8 @@
 ## (3) 목표 달성 과정을 시각적으로 기록하고 공유하고 싶은 니즈
 - SNS가 생활의 중요한 부분이 되면서, 많은 사용자가 자신의 버킷리스트 도전 과정을 사진, 후기, 동영상 등 시각적인 형태로 기록하고 공유하기를 원합니다.
 - 단순한 목표 달성을 넘어, 그 과정 자체를 즐기고 다른 사람들과 소통하며 동기부여를 받는 문화가 확산되고 있습니다. 이에 따라, 사용자들이 쉽고 매력적으로 경험을 공유할 수 있는 플랫폼의 필요성이 증가하고 있습니다.
+
+---
 
 ## 😊 조원 소개
 <table style="width:100%;">
@@ -147,6 +152,8 @@
 </table>
 
 <br>
+
+---
 
 ## ⭐ 주요 기능
 
@@ -250,15 +257,18 @@
 </div>
 </details>
 
-
-
 ---
+
 ## 🛠️ 기술 스택
+
+
 <img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/IntelliJIDEA-4CAF50.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
 
+---
 
 ## 📁 프로젝트 구조
 
+---
 
 ## 📊 요구사항 명세서
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:85%;" />
@@ -266,7 +276,7 @@
 
  ▶︎ [요구사항 명세서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?gid=0#gid=0)
 
-
+---
 
 ## 🔗 UML
 
@@ -274,8 +284,375 @@
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%82%AC%EC%A7%84.png" style="width:73%;" />
 
+
+---
+
 ## 📊 테스트 CASE
 
+## 📋 테스트 케이스 정의서
+
+
+## 🧪 테스트 케이스 시연
+
+
+### 🎈 QUERY
+<details>
+<summary><b>회원</b></summary>
+  <details>
+    <summary> 회원가입 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-001_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 로그인 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-002_%EB%A1%9C%EA%B7%B8%EC%9D%B8.gif?raw=true" width="600"> </img> 
+  </details>
+
+  <details>
+    <summary> 가입 허가 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-004_%EA%B0%80%EC%9E%85%ED%97%88%EA%B0%80.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 회원 탈퇴 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-005_%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 회원 정보 수정 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-006_%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 수료 여부 확인 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-007_%EC%88%98%EB%A3%8C%EC%97%AC%EB%B6%80%ED%99%95%EC%9D%B8%20.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 이메일 찾기 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-008_%EC%9D%B4%EB%A9%94%EC%9D%BC%EC%B0%BE%EA%B8%B0.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 비밀번호 찾기 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-009_%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%20%EC%B0%BE%EA%B8%B0.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 신고 내역 확인 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-010_%EC%8B%A0%EA%B3%A0%EB%82%B4%EC%97%AD%ED%99%95%EC%9D%B8.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 회원 블록리스트 등록 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-011_%ED%9A%8C%EC%9B%90%20%EB%B8%94%EB%A1%9D%20%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%93%B1%EB%A1%9D.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 회원 블록리스트 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-012_%ED%9A%8C%EC%9B%90%20%EB%B8%94%EB%A1%9D%20%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 작성 게시글 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-013_%EC%9E%91%EC%84%B1%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%A1%B0%ED%9A%8C%20.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 북마크 목록 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-014_%EB%B6%81%EB%A7%88%ED%81%AC%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 북마크 목록 삭제 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-015_%EB%B6%81%EB%A7%88%ED%81%AC%20%EB%AA%A9%EB%A1%9D%20%EC%82%AD%EC%A0%9C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 참여 스터디 목록 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-016_%EC%B0%B8%EC%97%AC%20%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 참여 멘토링 목록 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%ED%9A%8C%EC%9B%90/TEST-017_%EC%B0%B8%EC%97%AC%20%EB%A9%98%ED%86%A0%EB%A7%81%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+</details>
+
+<details>
+  <summary> <b>자유게시판</b></summary>
+  <details><summary> 자유 게시글 목록</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-018_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true ", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-019_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 작성</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-020_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%9E%91%EC%84%B1.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 수정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-021_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%88%98%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-022_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 검색</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-023_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EA%B2%80%EC%83%89.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 댓글 작성</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-024_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%9E%91%EC%84%B1.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 댓글 목록 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-025_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 댓글 수정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-026_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%88%98%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 댓글 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-027_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 신고</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-028_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%8B%A0%EA%B3%A0.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 자유 게시글 댓글 신고</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-029_%EC%9E%90%EC%9C%A0%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%8B%A0%EA%B3%A0.gif?raw=true", width="600"> </img>
+  </details>
+</details>
+
+<details>
+  <summary><b>취업 정보 게시판</b></summary>
+  <details><summary>취업 정보 게시글 목록 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-048_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-049_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 작성</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-050_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%9E%91%EC%84%B1.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 수정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-051_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%88%98%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-052_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 검색</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-053_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EA%B2%80%EC%83%89.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 북마크 등록</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-054_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%B6%81%EB%A7%88%ED%81%AC%20%EB%93%B1%EB%A1%9D.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 북마크 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-055_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%B6%81%EB%A7%88%ED%81%AC%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 댓글 작성</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-056_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%9E%91%EC%84%B1.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 댓글 목록 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-057_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 댓글 수정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-058_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%88%98%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 댓글 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-059_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 신고</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-060_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%8B%A0%EA%B3%A0.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary>취업 정보 게시글 댓글 신고</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-061_%EC%B7%A8%EC%97%85%20%EC%A0%95%EB%B3%B4%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%8B%A0%EA%B3%A0.gif?raw=true", width="600"> </img>
+  </details>
+</details>
+
+<details>
+  <summary><b>멘토링</b></summary>
+  <details><summary> 멘토링 등록</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-062_%EB%A9%98%ED%86%A0%EB%A7%81%20%EB%93%B1%EB%A1%9D.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 멘토링 목록</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-063_%EB%A9%98%ED%86%A0%EB%B0%A9%20%EB%AA%A9%EB%A1%9D.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 멘토링 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-064_%EB%A9%98%ED%86%A0%EB%B0%A9%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 멘토링 신청</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-065_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%8B%A0%EC%B2%AD.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 멘토링 요청 수락</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-066_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%9A%94%EC%B2%AD%20%EC%88%98%EB%9D%BD.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 멘토링 취소</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-067_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%B7%A8%EC%86%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 멘토링 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EB%A9%98%ED%86%A0%EB%A7%81/TEST-068_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+ </details>
+
+<details>
+  <summary><b>스터디 모집 게시판</b> </summary>
+  <details><summary> 스터디 모집 게시글 목록 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-032_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-033_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 작성</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-034_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%9E%91%EC%84%B1.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-035_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 수정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-036_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%88%98%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 검색</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-037_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EA%B2%80%EC%83%89.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 페이지 개설</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-038_%EC%8A%A4%ED%84%B0%EB%94%94%20%ED%8E%98%EC%9D%B4%EC%A7%80%20%EA%B0%9C%EC%84%A4.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 요청 수락</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-039_%EC%8A%A4%ED%84%B0%EB%94%94%20%EC%9A%94%EC%B2%AD%20%EC%88%98%EB%9D%BD.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 마감 설정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-041_%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%A7%88%EA%B0%90%20%EC%84%A4%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 신고</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-042_%EC%8A%A4%ED%84%B0%EB%94%94%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%8B%A0%EA%B3%A0.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 댓글 신고</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-043_%EC%8A%A4%ED%84%B0%EB%94%94%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%8B%A0%EA%B3%A0.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 댓글 작성</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-044_%EC%8A%A4%ED%84%B0%EB%94%94%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%9E%91%EC%84%B1.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 댓글 목록 조회</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-045_%EC%8A%A4%ED%84%B0%EB%94%94%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EB%AA%A9%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 댓글 수정</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-046_%EC%8A%A4%ED%84%B0%EB%94%94%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%88%98%EC%A0%95.gif?raw=true", width="600"> </img>
+  </details>
+  <details><summary> 스터디 모집 게시글 댓글 삭제</summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%AA%A8%EC%A7%91%20%EA%B2%8C%EC%8B%9C%ED%8C%90/TEST-047_%EC%8A%A4%ED%84%B0%EB%94%94%20%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EB%8C%93%EA%B8%80%20%EC%82%AD%EC%A0%9C.gif?raw=true", width="600"> </img>
+  </details>
+</details>
+
+<details>
+<summary><b>일정</b></summary>
+  <details>
+    <summary> 공식 일정 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-116_%EA%B3%B5%EC%8B%9D%20%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 공식 일정 검색 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-117_%EA%B3%B5%EC%8B%9D%20%EC%9D%BC%EC%A0%95%20%EA%B2%80%EC%83%89%20.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 공식 일정 작성 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-118_%EA%B3%B5%EC%8B%9D%20%EC%9D%BC%EC%A0%95%20%EC%9E%91%EC%84%B1.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 공식 일정 삭제 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-119_%EA%B3%B5%EC%8B%9D%20%EC%9D%BC%EC%A0%95%20%EC%82%AD%EC%A0%9C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 공식 일정 수정 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-120_%EA%B3%B5%EC%8B%9D%20%EC%9D%BC%EC%A0%95%20%EC%88%98%EC%A0%95%20.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 개인 일정 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-121_%EA%B0%9C%EC%9D%B8%20%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 개인 일정 검색 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-122_%EA%B0%9C%EC%9D%B8%20%EC%9D%BC%EC%A0%95%20%EA%B2%80%EC%83%89.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 개인 일정 작성 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-123_%EA%B0%9C%EC%9D%B8%20%EC%9D%BC%EC%A0%95%20%EC%9E%91%EC%84%B1%20.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 개인 일정 삭제 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-124_%EA%B0%9C%EC%9D%B8%20%EC%9D%BC%EC%A0%95%20%EC%82%AD%EC%A0%9C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 개인 일정 수정 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-125_%EA%B0%9C%EC%9D%B8%20%EC%9D%BC%EC%A0%95%20%EC%88%98%EC%A0%95%20.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 멘토링 일정 조회 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-126_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 멘토링 일정 검색 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-127_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%9D%BC%EC%A0%95%20%EA%B2%80%EC%83%89.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 멘토링 일정 작성 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-128_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%9D%BC%EC%A0%95%20%EC%9E%91%EC%84%B1.gif?raw=true" width="600"> </img>
+  </details>
+
+  <details>
+    <summary> 멘토링 일정 삭제 </summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/%EC%9D%BC%EC%A0%95%ED%91%9C/TEST-129_%EB%A9%98%ED%86%A0%EB%A7%81%20%EC%9D%BC%EC%A0%95%20%EC%82%AD%EC%A0%9C.gif?raw=true" width="600"> </img>
+  </details>
+</details>
+
+
+### 🎈 TRIGGER
+<details>
+  <summary><b>자유 게시글 파일 테이블에 파일 추가 시 게시글에 파일 첨부 표시</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Object/trigger_basic_file.gif?raw=true", width="600"> </img>
+</details>
+
+<details>
+  <summary><b>신고 5번 누적 시 블락리스트 추가</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Object/%EC%8B%A0%EA%B3%A0%205%EB%B2%88%EC%8B%9C%20%EB%B8%94%EB%9D%BD%EB%A6%AC%EC%8A%A4%ED%8A%B8.gif?raw=true", width="600"> </img>
+</details>
+
+### 🎈 INDEX
+  <details>
+	  <summary><b>게시판 인덱스</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Object/index.gif?raw=true", width="600"> </img>
+  </details>
+
+### 🎈 PROCEDURE
+  <details>
+	  <summary><b>게시글 조회 시 조회수 1 증가</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Object/procedure_view_increase_basic.gif?raw=true", width="600"> </img>
+  </details>
+
+### 🎈 CONSTRAINTS
+<details>
+  <summary><b>NOT NULL</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Constraint/not_null.gif?raw=true", width="600"> </img>
+</details>
+
+<details>
+  <summary><b>CHECK</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Constraint/check.gif?raw=true", width="600"> </img>
+</details>
+
+<details>
+  <summary><b>DATA TYPE</b></summary>
+    <img src = "https://github.com/beyond-SW-Camp-14th-5rE5/EveryBootCamp/blob/main/%ED%8C%8C%EC%9D%BC/GIF/Constraint/data_type.gif?raw=true", width="600"> </img>
+</details>
+
+---
 
 ## 📊 DB 설계
 
@@ -291,8 +668,11 @@
 
 <br/>
 
+---
+
 ## 📑 테이블 정의서
 
+---
 
 ## 🔭 동료 평가
 
