@@ -356,6 +356,48 @@
   </div>
 </details>
 
+### 🎈 게시글
+<details>
+  <summary> <b>게시글</b></summary>
+<div markdown="1">
+  <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>
+  <details><summary> 게시글 카테고리 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/2.categoryselect.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 작성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/3.postinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 파일첨부</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/4.fileupload.gif", width="600"> </img>
+  </details>
+  <details><summary>  게시글 수정</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/5.postupdate.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/6.postdelete.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 검색</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/7.postsearch.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 신고조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/8.postreport.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 신고하기</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/9.postreportinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/10.postcommentselect.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글 작성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/11.postcommentinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/12.postcommentdelete.gif", width="600"> </img>
+</div>
+  </details>
+</details>
 
 
 ---
