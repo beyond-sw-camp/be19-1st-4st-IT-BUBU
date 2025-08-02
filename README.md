@@ -13,6 +13,7 @@
 #### [📊 테스트 CASE](#-테스트-case)<br>
 #### [📊 DB 설계](#-db-설계)  <br>
 #### [📑 테이블 정의서](#-테이블-정의서)  <br>
+#### [🛠️ Replication](#-Replication)  <br>
 #### [🔭 동료 평가](#-동료-평가)  <br>
 
 ---
@@ -597,13 +598,13 @@
 
  ▶︎ [DA# 모델링](https://github.com/4st-IT/4st-IT/tree/feature/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95-sql/modeling)
 
-# 논리 ERD
+## 논리 ERD
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B0%94%EC%BB%A4%ED%91%9C%EA%B8%B0%EB%B2%95.png" style="width:85%;" />
 
 ---
 
-# 물리 ERD
+## 물리 ERD
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/ERDCLOUD%EC%A0%84%EC%B2%B4.png" style="width:85%;" />
 
@@ -614,6 +615,30 @@
 ## 📑 테이블 정의서
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%AC%BC%EB%A6%AC%EB%AA%A8%EB%8D%B8%EB%A7%81.png" style="width:65%;" />
+
+---
+
+## 🛠️ Replication
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/MySQL(Maria%20DB)%20Replication.jpg" style="width:85%;" />
+
+### Master-Slave 연동
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/01.%20%EB%A6%AC%EB%88%85%EC%8A%A4%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99.png" style="width:70%;" >
+
+### Intellij로 Master-Slave 연동
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/02.%20%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4%EB%A1%9C%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99%20%ED%99%95%EC%9D%B8.png" style="width:60%;" >
+
+### Master-Slave 실시간 동기화
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/03.%20master-slave%20%EB%8F%99%EA%B8%B0%ED%99%94%20%ED%99%95%EC%9D%B8.gif" style="width:70%;" >
+
+### Slave에서 Read-Only 확인
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/04.%20slave%EC%97%90%EC%84%9C%20read-only%20%EC%98%B5%EC%85%98%20%ED%99%95%EC%9D%B8.gif" style="width:70%;" >
+
+<br/>
 
 ---
 
