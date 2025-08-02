@@ -620,25 +620,65 @@
 
 ## 🛠️ Replication
 
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/MySQL(Maria%20DB)%20Replication.jpg" style="width:85%;" />
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/MySQL(Maria%20DB)%20Replication.jpg" width="800" > </img>
+<br>
 
-### Master-Slave 연동
 
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/01.%20%EB%A6%AC%EB%88%85%EC%8A%A4%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99.png" style="width:70%;" >
-
-### Intellij로 Master-Slave 연동
-
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/02.%20%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4%EB%A1%9C%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99%20%ED%99%95%EC%9D%B8.png" style="width:60%;" >
-
-### Master-Slave 실시간 동기화
-
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/03.%20master-slave%20%EB%8F%99%EA%B8%B0%ED%99%94%20%ED%99%95%EC%9D%B8.gif" style="width:70%;" >
-
-### Slave에서 Read-Only 확인
-
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/04.%20slave%EC%97%90%EC%84%9C%20read-only%20%EC%98%B5%EC%85%98%20%ED%99%95%EC%9D%B8.gif" style="width:70%;" >
+MySQL 또는 MariaDB는 Replication을 제공합니다.
 
 <br/>
+
+DB를 복제하는 것으로 2대 이상의 DBMS를 master와 slave(또는 다중 slave) 구조로 나누어 비동기 복제 방식으로 데이터를 저장합니다.
+
+<br/>
+
+master는 server-id를 1번으로 가지고 slave는 server-id를 2번 이상부터 가지게 되며 서로 고유하게 부여하여 작동 시켜야 합니다.
+
+<br/>
+
+Replication의 장점으로는 DB 서버의 부하를 분산시킬 수 있으며, 데이터 백업이 실시간으로 이루어진다는 점이 있습니다.
+
+<br/>
+
+> **master 서버** <br/>
+> : 데이터의 변경에 대한 처리를 담당하며 변경 발생시 binary log에 기록하고 slave 서버로 전달한다.
+> 
+> **slave 서버** <br/>
+> : master 서버로부터 전달 받은 binary log를 통해 DB에 반영하고 조회의 부담을 담당한다.
+> 
+> **binary log** <br/>
+> : DB에서 발생하는 모든 내역이 기록되는 파일로 default는 비활성이지만 활성화 시켜 활용할 수 있다.
+>
+
+
+<br/>
+
+<details>
+<summary><b>Master-Slave 연동 확인</b></summary>
+<div markdown="1">
+
+### (1) Master-Slave 연동
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/01.%20%EB%A6%AC%EB%88%85%EC%8A%A4%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99.png" width="800" > </img>
+<br>
+
+
+### (2) Intellij로 Master-Slave 연동
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/02.%20%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4%EB%A1%9C%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99%20%ED%99%95%EC%9D%B8.png" width="800" > </img>
+<br>
+
+### (3) Master-Slave 실시간 동기화
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/03.%20master-slave%20%EB%8F%99%EA%B8%B0%ED%99%94%20%ED%99%95%EC%9D%B8.gif" width="800" > </img>
+<br>
+
+### (4) Slave에서 Read-Only 확인
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/04.%20slave%EC%97%90%EC%84%9C%20read-only%20%EC%98%B5%EC%85%98%20%ED%99%95%EC%9D%B8.gif" width="800" > </img>
+<br/>
+
+</details>
 
 ---
 
