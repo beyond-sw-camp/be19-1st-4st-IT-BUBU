@@ -265,8 +265,8 @@
 ---
 
 ## 📊 요구사항 명세서
-<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:70%;" />
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_2.png" style="width:70%;" />
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:70%;" />
 
  ▶︎ [요구사항 명세서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?gid=0#gid=0)
 
@@ -576,17 +576,17 @@
   <summary> <b>개인일정</b></summary>
 <div markdown="1">
   
-  <details><summary> 개인일정 조회</summary>
-    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C(check_schedule).gif ", width="600"> </img>
+  <details><summary> 개인일정 생성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%83%9D%EC%84%B1.gif", width="600"> </img>
   </details>
-  <details><summary> 게시글 조회</summary>
-    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  <details><summary> 개인일정 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C(check_schedule).gif", width="600"> </img>
   </details>  
-    <details><summary> 게시글 조회</summary>
-    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+    <details><summary> 개인일정 수정</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%88%98%EC%A0%95.gif ", width="600"> </img>
   </details>  
-    <details><summary> 게시글 조회</summary>
-    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+    <details><summary> 개인일정 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%82%AD%EC%A0%9C(del_schedule).gif", width="600"> </img>
   </details>
 </details>
 
