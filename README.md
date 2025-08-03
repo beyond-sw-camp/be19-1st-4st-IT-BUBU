@@ -282,6 +282,8 @@
 
 ---
 
+## 📊 테스트 CASE
+
 ## 📋 테스트 케이스 정의서
 
 ▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
