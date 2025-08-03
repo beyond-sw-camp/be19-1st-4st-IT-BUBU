@@ -617,7 +617,7 @@
 ---
 
 ## 🛠️ Replication
-
+## 🛠️ Replication
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/MySQL(Maria%20DB)%20Replication.jpg" width="800" > </img>
 <br>
 
