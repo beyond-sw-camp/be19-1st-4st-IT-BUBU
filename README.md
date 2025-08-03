@@ -13,7 +13,7 @@
 #### [📋 테스트 CASE](#-테스트-case) <br>
 #### [📊 DB 설계](#-db-설계)  <br>
 #### [📑 테이블 정의서](#-테이블-정의서)  <br>
-#### [🛠️ Replication](#-Replication)  <br>
+#### [🛠️ Replication](#-replication)  <br>
 #### [🔭 동료 평가](#-동료-평가)  <br>
 
 ---
@@ -617,7 +617,9 @@
 ---
 
 ## 🛠️ Replication
+
 ## 🛠️ Replication
+
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/MySQL(Maria%20DB)%20Replication.jpg" width="800" > </img>
 <br>
 
