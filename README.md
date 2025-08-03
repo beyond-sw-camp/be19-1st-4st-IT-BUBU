@@ -10,7 +10,7 @@
 #### [🛠️ 기술 스택](#-기술-스택)  <br>
 #### [📊 요구사항 명세서](#-요구사항-명세서)  <br>
 #### [🔗 UML](#-uml)  <br>
-#### [📊 테스트케이스정의서](#-테스트-case) <br>
+#### [📊 테스트 CASE](#-테스트-case) <br>
 #### [📊 DB 설계](#-db-설계)  <br>
 #### [📑 테이블 정의서](#-테이블-정의서)  <br>
 #### [🛠️ Replication](#-Replication)  <br>
@@ -282,7 +282,7 @@
 
 ---
 
-## 📋 테스트케이스정의서
+## 📋 테스트 케이스 정의서
 
 ▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
 ## 🧪 테스트 케이스 시연
