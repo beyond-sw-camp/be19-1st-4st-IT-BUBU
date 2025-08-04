@@ -7,13 +7,13 @@
 #### [🪣 프로젝트 배경](#-프로젝트-배경)  <br>
 #### [😊 조원 소개](#-조원-소개)  <br>
 #### [⭐ 주요 기능](#-주요-기능)  <br>
-#### [🛠️ 기술 스택](#🛠️-기술-스택)  <br>
-#### [📁 프로젝트 구조](#-프로젝트-구조)  <br>
+#### [🛠️ 기술 스택](#-기술-스택)  <br>
 #### [📊 요구사항 명세서](#-요구사항-명세서)  <br>
 #### [🔗 UML](#-uml)  <br>
-#### [📊 테스트 CASE](#-테스트-case)<br>
+#### [📋 테스트 CASE](#-테스트-case) <br>
 #### [📊 DB 설계](#-db-설계)  <br>
 #### [📑 테이블 정의서](#-테이블-정의서)  <br>
+#### [🎞 Replication](#-replication)  <br>
 #### [🔭 동료 평가](#-동료-평가)  <br>
 
 ---
@@ -37,10 +37,6 @@
 <br>
 
 👥 **함께 만드는 커뮤니티**: 같이 할 친구들을 모집하거나, 다른 사람의 목표를 보며 영감을 얻고 공감할 수 있어요.<br>
-
-<br>
-
-📈 **참여 기반 랭킹 시스템**: 활동량, 달성률 등에 따라 랭킹이 부여되어 도전의 재미를 더합니다.<br>
 
 <br>
 
@@ -259,20 +255,19 @@
 
 ---
 
-## 🛠️ 기술 스택
+## 📡 기술 스택
 
 
 <img src="https://img.shields.io/badge/linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/mariadb-%23003545.svg?&style=for-the-badge&logo=mariadb&logoColor=white" /><img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?&style=for-the-badge&logo=ubuntu&logoColor=white" /><img src="https://img.shields.io/badge/github-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><img src="https://img.shields.io/badge/HeidiSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><img src="https://img.shields.io/badge/ERD_Cloud-4A90E2?style=for-the-badge&logo=cloud&logoColor=white" /><img src="https://img.shields.io/badge/DA%23MODELER-1D3557?style=for-the-badge&logo=diagram&logoColor=white" /><img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white" /><img src="https://img.shields.io/badge/IntelliJIDEA-4CAF50.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
 
----
 
-## 📁 프로젝트 구조
 
 ---
 
 ## 📊 요구사항 명세서
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_1.png" style="width:70%;" />
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%B6%84%EC%84%9D%EC%84%9C_2.png" style="width:70%;" />
+
 
  ▶︎ [요구사항 명세서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?gid=0#gid=0)
 
@@ -287,16 +282,186 @@
 
 ---
 
-## 📊 테스트 CASE
+## 📋 테스트 CASE
 
-## 📋 테스트 케이스 정의서
-
-
+▶︎ [테스트 케이스 정의서](https://docs.google.com/spreadsheets/d/1ENKv2vi6vVTl1KIzNlPYeKdr2AQ-NjAnE8UQDpPO9iQ/edit?pli=1&gid=208040166#gid=208040166)
 ## 🧪 테스트 케이스 시연
 
+### 🙍‍♂️ 회원
+
+<details>
+  <summary><b>회원</b></summary>
+  <div markdown="1">
+
+  <details><summary>로그인</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/로그인.gif" width="600" />
+  </details>
+
+  <details><summary>회원가입</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원가입.gif" width="600" />
+  </details>
+
+  <details><summary>회원탈퇴</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원탈퇴.gif" width="600" />
+  </details>
+
+  <details><summary>회원정보수정</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원정보수정.gif" width="600" />
+  </details>
+
+  <details><summary>비밀번호찾기</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/비밀번호찾기.gif" width="600" />
+  </details>
+
+  <details><summary>아이디찾기</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/아이디찾기.gif" width="600" />
+  </details>
+
+  <details><summary>신고내역확인</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/신고내역확인.gif" width="600" />
+  </details>
+
+  <details><summary>회원블랙리스트조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원블랙리스트조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원블랙리스트수정</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원블랙리스트수정.gif" width="600" />
+  </details>
+
+  <details><summary>회원개인일정조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원개인일정조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원버킷신청목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원버킷신청목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>회원친구목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/회원친구목록조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성게시글조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성게시글조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성댓글조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성댓글조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성버킷리스트조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성버킷리스트조회.gif" width="600" />
+  </details>
+
+  <details><summary>작성북마크목록조회</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/작성북마크목록조회.gif" width="600" />
+  </details>
 
 
-### 🎈 친구 및 참여자
+  <details><summary>북마크목록삭제</summary>
+  <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/회원/북마크목록삭제.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+
+### 🪣 버킷리스트
+<details>
+  <summary><b>버킷리스트</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>버킷리스트 작성</summary>
+    <img src ="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 생성 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 조회 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 추천</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 추천 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 북마크 등록</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 북마크 추가 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트 북마크 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 북마크 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트에 댓글 작성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 작성 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트의 댓글 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>버킷리스트의 댓글 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/버킷리스트 댓글 삭제 기능.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+<details>
+  <summary><b>마일스톤</b></summary>
+  <div markdown="1">
+
+  <details>
+    <summary>마일스톤 생성</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 추가 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 조회</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 조회 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 수정</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 수정 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 삭제</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 삭제 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 진행률 변경</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 진행률 변경 기능.gif" width="600" />
+  </details>
+
+  <details>
+    <summary>마일스톤 완료 처리</summary>
+    <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/버킷리스트/마일스톤 완료처리 기능.gif" width="600" />
+  </details>
+
+  </div>
+</details>
+
+### 🤝 친구 및 참여자
 <details>
   <summary><b>친구</b></summary>
   <div markdown="1">
@@ -361,6 +526,68 @@
   </div>
 </details>
 
+### 📬 게시글
+<details>
+  <summary> <b>게시글</b></summary>
+<div markdown="1">
+  <details><summary> 게시글 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/1.postselect.gif ", width="600"> </img>
+  </details>
+  <details><summary> 게시글 카테고리 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/2.categoryselect.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 작성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/3.postinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 파일첨부</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/4.fileupload.gif", width="600"> </img>
+  </details>
+  <details><summary>  게시글 수정</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/5.postupdate.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/6.postdelete.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 검색</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/7.postsearch.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 신고조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/8.postreport.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 신고하기</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/9.postreportinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/10.postcommentselect.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글 작성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/11.postcommentinsert.gif", width="600"> </img>
+  </details>
+  <details><summary> 게시글 댓글 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B2%8C%EC%8B%9C%EA%B8%80/12.postcommentdelete.gif", width="600"> </img>
+</div>
+  </details>
+</details>
+
+### 🎈 개인일정
+<details>
+  <summary> <b>개인일정</b></summary>
+<div markdown="1">
+  
+  <details><summary> 개인일정 생성</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%83%9D%EC%84%B1.gif", width="600"> </img>
+  </details>
+  <details><summary> 개인일정 조회</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%A1%B0%ED%9A%8C(check_schedule).gif", width="600"> </img>
+  </details>  
+    <details><summary> 개인일정 수정</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%88%98%EC%A0%95.gif ", width="600"> </img>
+  </details>  
+    <details><summary> 개인일정 삭제</summary>
+    <img src = "https://github.com/4st-IT/4st-IT/blob/main/src/assets/gif/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95%20%EC%82%AD%EC%A0%9C(del_schedule).gif", width="600"> </img>
+  </details>
+</details>
+
 
 
 ---
@@ -369,11 +596,13 @@
 
  ▶︎ [DA# 모델링](https://github.com/4st-IT/4st-IT/tree/feature/%EA%B0%9C%EC%9D%B8%EC%9D%BC%EC%A0%95-sql/modeling)
 
-# 논리 ERD
+## 논리 ERD
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B0%94%EC%BB%A4%ED%91%9C%EA%B8%B0%EB%B2%95.png" style="width:85%;" />
 
-# 물리 ERD
+---
+
+## 물리 ERD
 
 <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/ERDCLOUD%EC%A0%84%EC%B2%B4.png" style="width:85%;" />
 
@@ -383,6 +612,72 @@
 
 ## 📑 테이블 정의서
 
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%AC%BC%EB%A6%AC%EB%AA%A8%EB%8D%B8%EB%A7%81.png" style="width:65%;" />
+
+---
+
+## 🎞 Replication
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/MySQL(Maria%20DB)%20Replication.jpg" width="800" > </img>
+<br>
+
+
+MySQL 또는 MariaDB는 Replication을 제공합니다.
+
+<br/>
+
+DB를 복제하는 것으로 2대 이상의 DBMS를 master와 slave(또는 다중 slave) 구조로 나누어 비동기 복제 방식으로 데이터를 저장합니다.
+
+<br/>
+
+master는 server-id를 1번으로 가지고 slave는 server-id를 2번 이상부터 가지게 되며 서로 고유하게 부여하여 작동 시켜야 합니다.
+
+<br/>
+
+Replication의 장점으로는 DB 서버의 부하를 분산시킬 수 있으며, 데이터 백업이 실시간으로 이루어진다는 점이 있습니다.
+
+<br/>
+
+> **master 서버** <br/>
+> : 데이터의 변경에 대한 처리를 담당하며 변경 발생시 binary log에 기록하고 slave 서버로 전달한다.
+> 
+> **slave 서버** <br/>
+> : master 서버로부터 전달 받은 binary log를 통해 DB에 반영하고 조회의 부담을 담당한다.
+> 
+> **binary log** <br/>
+> : DB에서 발생하는 모든 내역이 기록되는 파일로 default는 비활성이지만 활성화 시켜 활용할 수 있다.
+>
+
+
+<br/>
+
+<details>
+<summary><b>Master-Slave 연동 확인</b></summary>
+<div markdown="1">
+
+### (1) Master-Slave 연동
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/01.%20%EB%A6%AC%EB%88%85%EC%8A%A4%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99.png" width="800" > </img>
+<br>
+
+
+### (2) Intellij로 Master-Slave 연동
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/02.%20%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4%EB%A1%9C%20%EC%84%9C%EB%B2%84%20%EC%97%B0%EB%8F%99%20%ED%99%95%EC%9D%B8.png" width="800" > </img>
+<br>
+
+### (3) Master-Slave 실시간 동기화
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/03.%20master-slave%20%EB%8F%99%EA%B8%B0%ED%99%94%20%ED%99%95%EC%9D%B8.gif" width="800" > </img>
+<br>
+
+### (4) Slave에서 Read-Only 확인
+
+<img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/04.%20slave%EC%97%90%EC%84%9C%20read-only%20%EC%98%B5%EC%85%98%20%ED%99%95%EC%9D%B8.gif" width="800" > </img>
+<br/>
+
+</details>
+
 ---
 
 ## 🔭 동료 평가
@@ -391,43 +686,43 @@
 
 | 평가자 | 내용 |
 |--------|------|
-| 김진호 | 현업에서 일했던 경험을 바탕으로 유지 보수 측면에서 팀원들의 코드가 문제를 일으키는 경우 해결하는 데 많은 역할을 하였음. 쿼리문으로 테스트케이스를 할 때 티가 나지 않는 부분에서도 반복적인 작업을 맡아서 하면서도 묵묵히 자기 역할을 다했음. 팀원들과의 관계에서도 융화적 역할을 함. 개인적으로 도움을 많이 받은 고마운 팀원. |
-| 배태용 | 수지님도 되게 어른이세요. 항상 밝은 모습이시고 남 생각 많이 하시는게 말과 행동에서 잘 드러나세요. 되게 좋은 분이십니다. 프로젝트 활동 때 막히는 부분에 대해서 쉽게 처리하시는 모습이 굉장히 멋져보였습니다. |
+| 김진호 | 프로젝트 전반에서 매우 꼼꼼하고 책임감 있는 모습을 보여주셨습니다. PPT 작성과 Notion 정리를 도맡아 주셔서 팀이 작업하면서 전체 흐름을 명확하게 파악할 수 있었습니다. 발표 자료 준비에도 많은 기여를 해주셔서 큰 도움이 되었고, 말수는 적지만 맡은 바를 정확히 해내는 모습이 매우 인상 깊었습니다. |
+| 배태용 | *** |
 | 송형석 | 윤지님은 단순히 업무적으로 뛰어난 것뿐만 아니라, 항상 팀원들을 먼저 챙기며 따뜻한 분위기를 만들어주셨습니다. 피곤한 상황에서도 밝은 에너지로 팀원들을 격려해주시고, 작은 일도 귀찮아하지 않고 도와주셔서 큰 힘이 되었습니다. |
-| 허창훈 | 항상 제가 미처 생각하지 못한 곳에서 좋은 아이디어를 제안하고, 날카로운 질문을 통해 프로젝트의 질을 끌어 올려주었습니다. 게다가, 맡은 일을 너무 잘해주셔서 한층 더 좋은 결과를 얻을 수 있었던 것 같아요. |
+| 허창훈 | 항상 침착하고 체계적으로 문제를 바라보는 시각이 인상 깊었습니다. ERD나 테이블 구조처럼 복잡한 논리를 다루는 부분에서 꼼꼼하게 확인하고 피드백을 주셔서 전체 흐름을 안정적으로 이끌어갔습니다 또한 PPT 작성에서도 시각적으로 정돈된 구성을 잘 해주셔서 발표 자료의 완성도를 높이는 데 큰 도움이 되었습니다. 협업 시 문서화도 깔끔하게 해주셔서, 함께 작업하기 수월했습니다. |
 
 ## 🏂 김진호
 
 | 평가자 | 내용 |
 |--------|------|
-| 김윤지 |  |
-| 배태용 |  |
+| 김윤지 | *** |
+| 배태용 | *** |
 | 송형석 | 진호님은 팀의 개발 로직과 백엔드 구조를 누구보다 잘 이해하고 있는 핵심 멤버였습니다. 복잡한 데이터 흐름이나 쿼리 구조를 효율적으로 짜는 데 큰 도움을 주셨고, 팀원들의 질문에 친절히 설명해주는 모습도 인상 깊었습니다. 또한 책임감 있게 마감 기한을 지키는 모습은 저에게도 좋은 자극이 되었습니다. | 
-| 허창훈 | |
+| 허창훈 | 기술적으로 어려운 부분도 빠르게 파악하고 해결하는 능력이 뛰어났습니다. 서버 연동이나 복잡한 DB 구조 설정 시에도 주도적으로 처리해주셨고, 항상 팀 전체 흐름을 고려하며 유연하게 대응하는 점이 돋보였습니다 또한 GitHub를 활용한 문서화 작업과 README 구성, 프로젝트 보드와 이슈를 통해 해야 할 작업을 정리한 부분은 협업 효율을 높이는 데 매우 큰 도움이 되었습니다. 조용하지만 핵심을 놓치지 않는 든든한 존재였습니다. |
 
 ## 🏌️ 배태용
 
 | 평가자 | 내용 |
 |--------|------|
-| 김윤지 | 현업에서 일했던 경험을 바탕으로 유지 보수 측면에서 팀원들의 코드가 문제를 일으키는 경우 해결하는 데 많은 역할을 하였음. 쿼리문으로 테스트케이스를 할 때 티가 나지 않는 부분에서도 반복적인 작업을 맡아서 하면서도 묵묵히 자기 역할을 다했음. 팀원들과의 관계에서도 융화적 역할을 함. 개인적으로 도움을 많이 받은 고마운 팀원. |
-| 김진호 | 수지님도 되게 어른이세요. 항상 밝은 모습이시고 남 생각 많이 하시는게 말과 행동에서 잘 드러나세요. 되게 좋은 분이십니다. 프로젝트 활동 때 막히는 부분에 대해서 쉽게 처리하시는 모습이 굉장히 멋져보였습니다. |
+| 김윤지 | *** |
+| 김진호 | 항상 유쾌하고 긍정적인 에너지를 주셔서 팀 분위기가 활기차게 유지될 수 있었습니다. 요구사항을 정리하거나 프로젝트의 전반적인 흐름을 잡는 데 강점을 보여주셨고, 데이터 흐름에 대한 논의에서도 적극적으로 참여해 주셨습니다. 덕분에 프로젝트가 지치지 않고 끝까지 잘 이어질 수 있었습니다. |
 | 송형석 | 태용님은 프로젝트에서 기술적인 부분뿐 아니라 팀 분위기까지 이끌어주는 동료입니다.  팀원들에게 늘 긍정적인 에너지를 주셔서 분위기를 좋게 만들어 주셨어요. 논의 중에도 항상 다양한 아이디어를 제안해주셔서 감사했습니다. |
-| 허창훈 | 항상 제가 미처 생각하지 못한 곳에서 좋은 아이디어를 제안하고, 날카로운 질문을 통해 프로젝트의 질을 끌어 올려주었습니다. 게다가, 맡은 일을 너무 잘해주셔서 한층 더 좋은 결과를 얻을 수 있었던 것 같아요. |
+| 허창훈 | 항상 디테일을 놓치지 않는 꼼꼼함이 강점이었습니다. 테스트 케이스나 서버 연동 과정에서 문제가 발생했을 때도 침착하게 원인을 분석하고 해결하려는 자세가 인상 깊었고, 항상 책임감 있게 본인의 역할을 다해주는 모습이 팀원들에게 신뢰를 주었습니다. |
 
 ## 🏄‍♂️ 송형석
 
 | 평가자 | 내용 |
 |--------|------|
-| 김윤지 | 현업에서 일했던 경험을 바탕으로 유지 보수 측면에서 팀원들의 코드가 문제를 일으키는 경우 해결하는 데 많은 역할을 하였음. 쿼리문으로 테스트케이스를 할 때 티가 나지 않는 부분에서도 반복적인 작업을 맡아서 하면서도 묵묵히 자기 역할을 다했음. 팀원들과의 관계에서도 융화적 역할을 함. 개인적으로 도움을 많이 받은 고마운 팀원. |
-| 김진호 | 수지님도 되게 어른이세요. 항상 밝은 모습이시고 남 생각 많이 하시는게 말과 행동에서 잘 드러나세요. 되게 좋은 분이십니다. 프로젝트 활동 때 막히는 부분에 대해서 쉽게 처리하시는 모습이 굉장히 멋져보였습니다. |
-| 배태용 | SQL 문법 오류도 잘 찾아주시고, 기획적으로 잘못된 방향으로 갈 때도 적극적으로 의견을 제시해주셔서 수지님 덕분에 프로젝트를 무사히 마무리할 수 있었습니다. 다른 팀원이 잘 못 해석해주시고 필요한 추가 작업도 먼저 나서서 해주셨습니다. 매일 핫팩과 간식을 사주셔서 덕분에 따뜻한 겨울을 보낼 수 있었습니다. ❤️ |
-| 허창훈 | 항상 제가 미처 생각하지 못한 곳에서 좋은 아이디어를 제안하고, 날카로운 질문을 통해 프로젝트의 질을 끌어 올려주었습니다. 게다가, 맡은 일을 너무 잘해주셔서 한층 더 좋은 결과를 얻을 수 있었던 것 같아요. |
+| 김윤지 | *** |
+| 김진호 | DA# 모델링, 레플리카 등 여러 부분에서 역할을 해 주셨고 발표 준비 및 실제 발표도 잘 해주셔서 큰 힘이 되었습니다. 무엇보다도 모르는 부분을 빠르게 습득하고자 하는 열정적인 학습 태도가 인상 깊었으며, 침착한 성격 덕분에 프로젝트가 안정적으로 마무리될 수 있었습니다. |
+| 배태용 | *** |
+| 허창훈 | 팀원 간 커뮤니케이션이 원활하도록 분위기를 부드럽게 이끌어주는 분이었습니다. 회의 중에도 논리적인 설명을 잘 해주셔서 이해하기 쉬웠고, 유스케이스 정리나 구조를 생각할 때도 사용자 중심의 시각을 잘 보여주셨습니다. 또한 발표 준비 과정에서도 팀 전체 흐름을 정리해주는 역할을 맡아 주셔서 덕분에 발표 시 내용 전달이 한층 명확해졌습니다. |
 
 ## 🤾‍♂️ 허창훈
 
 | 평가자 | 내용 |
 |--------|------|
-| 김윤지 | 현업에서 일했던 경험을 바탕으로 유지 보수 측면에서 팀원들의 코드가 문제를 일으키는 경우 해결하는 데 많은 역할을 하였음. 쿼리문으로 테스트케이스를 할 때 티가 나지 않는 부분에서도 반복적인 작업을 맡아서 하면서도 묵묵히 자기 역할을 다했음. 팀원들과의 관계에서도 융화적 역할을 함. 개인적으로 도움을 많이 받은 고마운 팀원. |
-| 김진호 | 수지님도 되게 어른이세요. 항상 밝은 모습이시고 남 생각 많이 하시는게 말과 행동에서 잘 드러나세요. 되게 좋은 분이십니다. 프로젝트 활동 때 막히는 부분에 대해서 쉽게 처리하시는 모습이 굉장히 멋져보였습니다. |
-| 배태용 | SQL 문법 오류도 잘 찾아주시고, 기획적으로 잘못된 방향으로 갈 때도 적극적으로 의견을 제시해주셔서 수지님 덕분에 프로젝트를 무사히 마무리할 수 있었습니다. 다른 팀원이 잘 못 해석해주시고 필요한 추가 작업도 먼저 나서서 해주셨습니다. 매일 핫팩과 간식을 사주셔서 덕분에 따뜻한 겨울을 보낼 수 있었습니다. ❤️ |
+| 김윤지 | *** |
+| 김진호 | 팀 내에서 가장 활발하게 GitHub 관리, 이슈 정리, 테이블 정의서 작성 등을 도맡아 주셨고, 프로젝트 전반의 진행 흐름을 잘 잡아주셨습니다. 정리력이 뛰어나 팀원들이 방향을 잃지 않고 작업할 수 있도록 도와주셨습니다. |
+| 배태용 | *** |
 | 송형석 | 창훈님은 언제나 묵묵히 자기 역할을 다해주는 믿음직한 동료입니다. 본인이 맡은 부분은 철저하게 책임지고 구현하셨고, 예기치 못한 문제 상황에서도 침착하게 해결 방안을 찾아주셨습니다. 특히 DB 구조의 전반적인 내용에서 도움을 주셨습니다. 꼼꼼하고 성실한 모습에 많이 배웠습니다.|
