@@ -4,7 +4,7 @@
 ## 📖 목차
 
 #### [📌 프로젝트 소개](#-프로젝트-소개)  <br>
-#### [🪣 프로젝트 배경](#-프로젝트-배경)  <br>
+#### [🧷 프로젝트 배경](#-프로젝트-배경)  <br>
 #### [😊 조원 소개](#-조원-소개)  <br>
 #### [⭐ 주요 기능](#-주요-기능)  <br>
 #### [🛠️ 기술 스택](#-기술-스택)  <br>
@@ -49,7 +49,7 @@
 
 ----
 
-## 🪣 프로젝트 배경
+## 🧷 프로젝트 배경
 <div style="display: flex; justify-content: center; gap: 20px;">
   <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%84%A4%EB%AC%B82.jpg" width="300" />
   <img src="https://github.com/4st-IT/4st-IT/blob/main/src/assets/img/%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%B0%B0%EA%B2%BD%20%EC%82%AC%EC%A7%84.jpg" width="300" />
